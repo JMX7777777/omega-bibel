@@ -144,3 +144,13 @@ def test_gesperrte_datei_wird_nicht_ueberschrieben(monkeypatch):
         bibel.notiz_setzen("JOH", 3, 17, "zweite", ue="luther")
     monkeypatch.setattr(Path, "read_text", echt)
     assert any("erste Notiz" in json.dumps(n, ensure_ascii=False) for n in bibel.notizen("JOH", 3, ue="luther"))
+
+
+def test_versfeld_scrollbar_und_einfuegefeld_sichtbar():
+    # Nutzertest 23.12.2026: in einem niedrigen Fenster lag „Speichern“ unerreichbar unter dem Fensterrand,
+    # und das Einfüge-Feld öffnete sich außerhalb des Sichtbaren
+    s = (Path(__file__).resolve().parents[1] / "app" / "omega.html").read_text(encoding="utf-8")
+    regel = s.split("#bbMark.offen{", 1)[1].split("}", 1)[0]
+    assert "overflow-y:auto" in regel and "max-height" in regel
+    ein = s.split("function kiEinfuegen", 1)[1].split("\n}", 1)[0]
+    assert "scrollIntoView" in ein
