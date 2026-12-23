@@ -1,0 +1,915 @@
+PRO 1:1 Dies sind die Sprüche Salomos, des Königs von Israel, des Sohnes Davids,
+PRO 1:2 um Weisheit und Zucht zu lernen und Verstand
+PRO 1:3 Klugheit, Gerechtigkeit, Recht und Redlichkeit anzunehmen;
+PRO 1:4 dass die Unverständigen klug und die Jünglinge vernünftig und vorsichtig werden.
+PRO 1:5 Wer weise ist, der hört zu und wird besser; wer verständig ist, der lässt sich raten,
+PRO 1:6 dass er die Sprüche und ihre Deutung verstehe, die Lehre der Weisen und ihre Rätselworte.
+PRO 1:7 Die Furcht des HERRN ist der Anfang der Erkenntnis. Die Ruchlosen verachten Weisheit und Zucht.
+PRO 1:8 Mein Kind, gehorche der Zucht deines Vaters und verlass nicht das Gebot deiner Mutter.
+PRO 1:9 Denn das ist ein schöner Schmuck für dein Haupt und eine Kette um deinen Hals.
+PRO 1:10 Mein Kind, wenn dich böse Buben locken, so folge ihnen nicht.
+PRO 1:11 Wenn sie sagen: „Geh mit uns! Wir wollen auf Blut lauern und dem Unschuldigen ohne Grund nachstellen;
+PRO 1:12 wir wollen sie lebendig verschlingen wie das Totenreich, die Frommen wie die, die in die Grube hinabfahren;
+PRO 1:13 wir werden großes Gut finden; wir wollen unsere Häuser mit Beute füllen;
+PRO 1:14 wage es mit uns! Wir alle sollen einen gemeinsamen Beutel haben!“:
+PRO 1:15 Mein Kind, geh den Weg nicht mit ihnen; halte deinen Fuß von ihrem Pfad zurück.
+PRO 1:16 Denn ihre Füße laufen zum Bösen und eilen, Blut zu vergießen.
+PRO 1:17 Denn vergeblich wird das Netz ausgeworfen vor den Augen der Vögel.
+PRO 1:18 Sie aber lauern auf ihr eigenes Blut und stellen sich selbst nach dem Leben.
+PRO 1:19 So geht es allen, die nach Gewinn gieren: Ihre Gier nimmt ihnen das Leben.
+PRO 1:20 Die Weisheit klagt draußen und lässt sich hören auf den Gassen;
+PRO 1:21 sie ruft am Eingang des Tores, vorn unter dem Volk; sie redet ihre Worte in der Stadt:
+PRO 1:22 Wie lange wollt ihr Unverständigen unverständig sein, und die Spötter Lust am Spott haben, und die Ruchlosen die Lehre hassen?
+PRO 1:23 Kehrt um auf meine Strafrede hin. Siehe, ich will euch meinen Geist hervorsprudeln lassen und euch meine Worte kundtun.
+PRO 1:24 Weil ich denn rufe und ihr euch weigert, ich meine Hand ausstrecke und niemand darauf achtet,
+PRO 1:25 und ihr allen meinen Rat fahren lasst und meine Strafe nicht wollt:
+PRO 1:26 so will auch ich lachen in eurem Unglück und euer spotten, wenn kommt, was ihr fürchtet,
+PRO 1:27 wenn wie ein Sturm über euch kommt, was ihr fürchtet, und euer Unglück wie ein Unwetter, wenn Angst und Not über euch kommen.
+PRO 1:28 Dann werden sie nach mir rufen, aber ich werde nicht antworten; sie werden mich suchen und nicht finden.
+PRO 1:29 Weil sie die Lehre hassten und die Furcht des HERRN nicht erwählen wollten,
+PRO 1:30 meinen Rat nicht wollten und alle meine Strafe lästerten:
+PRO 1:31 so sollen sie von den Früchten ihres Wandels essen und von ihren eigenen Plänen satt werden.
+PRO 1:32 Was die Unverständigen gelüstet, tötet sie, und das Glück der Ruchlosen bringt sie um.
+PRO 1:33 Wer aber auf mich hört, wird sicher wohnen, genug haben und kein Unglück fürchten.
+PRO 2:1 Mein Kind, wenn du meine Rede annehmen und meine Gebote bei dir bewahren willst,
+PRO 2:2 so dass dein Ohr auf die Weisheit achtet und du dein Herz mit Fleiß ihr zuneigst;
+PRO 2:3 ja, wenn du mit Fleiß nach ihr rufst und darum betest;
+PRO 2:4 wenn du sie suchst wie Silber und nach ihr forschst wie nach Schätzen:
+PRO 2:5 dann wirst du die Furcht des HERRN verstehen und die Erkenntnis Gottes finden.
+PRO 2:6 Denn der HERR gibt Weisheit, und aus seinem Mund kommen Erkenntnis und Verstand.
+PRO 2:7 Er lässt es den Aufrichtigen gelingen und beschirmt die Frommen,
+PRO 2:8 er behütet die, die recht tun, und bewahrt den Weg seiner Heiligen.
+PRO 2:9 Dann wirst du Gerechtigkeit und Recht und Frömmigkeit verstehen und jeden guten Weg.
+PRO 2:10 Denn Weisheit wird in dein Herz einziehen, so dass du gern lernst;
+PRO 2:11 guter Rat wird dich bewahren, und Verstand wird dich behüten,
+PRO 2:12 damit du nicht auf den Weg der Bösen gerätst noch unter die, die Verkehrtes reden,
+PRO 2:13 die die rechte Bahn verlassen und finstere Wege gehen,
+PRO 2:14 die sich freuen, Böses zu tun, und fröhlich sind in ihrem bösen, verkehrten Wesen,
+PRO 2:15 die ihren Weg verdrehen und ihren Abwegen folgen;
+PRO 2:16 damit du nicht an das Weib eines andern gerätst, an eine Fremde, die glatte Worte gibt,
+PRO 2:17 die den Freund ihrer Jugend verlässt und den Bund ihres Gottes vergisst
+PRO 2:18 (denn ihr Haus neigt sich zum Tod und ihre Pfade zu den Verlorenen;
+PRO 2:19 alle, die zu ihr eingehen, kommen nicht wieder und erreichen den Weg des Lebens nicht);
+PRO 2:20 damit du auf gutem Weg gehst und auf der rechten Bahn bleibst.
+PRO 2:21 Denn die Gerechten werden im Land wohnen, und die Frommen werden darin bleiben;
+PRO 2:22 aber die Gottlosen werden aus dem Land ausgerottet, und die Treulosen werden daraus vertilgt.
+PRO 3:1 Mein Kind, vergiss mein Gesetz nicht, und dein Herz bewahre meine Gebote.
+PRO 3:2 Denn sie werden dir langes Leben, gute Jahre und Frieden bringen.
+PRO 3:3 Gnade und Treue werden dich nicht verlassen. Binde sie dir um den Hals und schreibe sie auf die Tafel deines Herzens,
+PRO 3:4 so wirst du Gunst und Klugheit finden bei Gott und den Menschen.
+PRO 3:5 Verlass dich auf den HERRN von ganzem Herzen und verlass dich nicht auf deinen Verstand;
+PRO 3:6 sondern denke an ihn auf allen deinen Wegen, so wird er dich recht führen.
+PRO 3:7 Halte dich nicht selbst für weise, sondern fürchte den HERRN und meide das Böse.
+PRO 3:8 Das wird deinem Leib gesund sein und deine Gebeine erquicken.
+PRO 3:9 Ehre den HERRN mit deinem Gut und mit den Erstlingen all deines Einkommens,
+PRO 3:10 so werden deine Scheunen sich füllen und deine Kelter von Most überfließen.
+PRO 3:11 Mein Kind, verwirf die Zucht des HERRN nicht und werde nicht ungeduldig über seine Strafe.
+PRO 3:12 Denn wen der HERR liebt, den straft er, und er hat doch Wohlgefallen an ihm wie ein Vater an seinem Sohn.
+PRO 3:13 Wohl dem Menschen, der Weisheit findet, und dem Menschen, der Einsicht erlangt!
+PRO 3:14 Denn sie zu erwerben ist besser als Silber, und ihr Ertrag ist besser als Gold.
+PRO 3:15 Sie ist kostbarer als Perlen, und alles, was du wünschen magst, ist ihr nicht zu vergleichen.
+PRO 3:16 Langes Leben ist in ihrer rechten Hand, in ihrer Linken Reichtum und Ehre.
+PRO 3:17 Ihre Wege sind liebliche Wege, und alle ihre Pfade sind Frieden.
+PRO 3:18 Sie ist ein Baum des Lebens für alle, die sie ergreifen, und selig sind, die sie festhalten.
+PRO 3:19 Denn der HERR hat die Erde durch Weisheit gegründet und durch seinen Rat die Himmel bereitet.
+PRO 3:20 Durch seine Weisheit sind die Tiefen geteilt worden und die Wolken triefen von Tau.
+PRO 3:21 Mein Kind, lass sie nicht von deinen Augen weichen, so wirst du glückselig und klug werden.
+PRO 3:22 Das wird deiner Seele Leben sein und ein Schmuck für deinen Hals.
+PRO 3:23 Dann wirst du sicher gehen auf deinem Weg, und dein Fuß wird sich nicht stoßen.
+PRO 3:24 Wenn du dich niederlegst, wirst du dich nicht fürchten, sondern süß schlafen,
+PRO 3:25 sodass du dich nicht fürchten musst vor plötzlichem Schrecken noch vor dem Sturm der Gottlosen, wenn er kommt.
+PRO 3:26 Denn der HERR ist deine Zuversicht; er behütet deinen Fuß, dass er nicht gefangen werde.
+PRO 3:27 Weigere dich nicht, dem Bedürftigen Gutes zu tun, wenn deine Hand es von Gott her vermag.
+PRO 3:28 Sprich nicht zu deinem Nächsten: „Geh hin und komm wieder; morgen will ich dir geben“, wenn du es doch hast.
+PRO 3:29 Plane nichts Böses gegen deinen Nächsten, der arglos bei dir wohnt.
+PRO 3:30 Streite nicht mit jemandem ohne Ursache, wenn er dir kein Leid getan hat.
+PRO 3:31 Eifere nicht einem Frevler nach und erwähle keinen seiner Wege;
+PRO 3:32 denn der HERR hat Abscheu vor dem Abtrünnigen, und sein Geheimnis ist bei den Frommen.
+PRO 3:33 Im Haus des Gottlosen ist der Fluch des HERRN, aber das Haus der Gerechten segnet er.
+PRO 3:34 Er wird der Spötter spotten, aber den Elenden gibt er Gnade.
+PRO 3:35 Die Weisen werden Ehre erben, aber die Narren, wenn sie hochkommen, werden doch zuschanden.
+PRO 4:1 Hört, meine Kinder, die Unterweisung eures Vaters; gebt acht, damit ihr lernt und einsichtig werdet!
+PRO 4:2 Denn ich gebe euch eine gute Lehre; verlasst mein Gesetz nicht.
+PRO 4:3 Denn ich war meines Vaters Sohn, zart und der einzige vor meiner Mutter.
+PRO 4:4 Und er lehrte mich und sprach: Lass dein Herz meine Worte aufnehmen; halte meine Gebote, so wirst du leben.
+PRO 4:5 Erwirb Weisheit, erwirb Verstand; vergiss nicht die Rede meines Mundes und weiche nicht davon ab.
+PRO 4:6 Verlass sie nicht, so wird sie dich bewahren; liebe sie, so wird sie dich behüten.
+PRO 4:7 Denn der Weisheit Anfang ist, dass man sie gern hört und die Einsicht höher achtet als alle Güter.
+PRO 4:8 Halte sie hoch, so wird sie dich erhöhen und dich zu Ehren bringen, wenn du sie umarmst.
+PRO 4:9 Sie wird dein Haupt schön schmücken und dich mit einer prächtigen Krone zieren.
+PRO 4:10 So höre, mein Kind, und nimm meine Rede an, so werden deiner Lebensjahre viele werden.
+PRO 4:11 Ich will dich den Weg der Weisheit führen; ich will dich auf rechter Bahn leiten,
+PRO 4:12 damit dir, wenn du gehst, dein Schritt nicht beschwerlich werde, und wenn du läufst, du nicht anstößt.
+PRO 4:13 Fasse die Unterweisung, lass nicht von ihr ab; bewahre sie, denn sie ist dein Leben.
+PRO 4:14 Komm nicht auf den Pfad der Gottlosen und betritt nicht den Weg der Bösen.
+PRO 4:15 Lass ihn liegen und geh nicht darauf; weiche von ihm und geh vorüber.
+PRO 4:16 Denn sie schlafen nicht, es sei denn, sie haben Böses getan; und sie ruhen nicht, es sei denn, sie haben Schaden angerichtet.
+PRO 4:17 Denn sie nähren sich vom Brot der Gottlosigkeit und trinken vom Wein der Gewalttat.
+PRO 4:18 Aber der Pfad der Gerechten glänzt wie das Licht, das immer heller leuchtet bis zum vollen Tag.
+PRO 4:19 Der Weg der Gottlosen aber ist wie Finsternis; sie wissen nicht, worüber sie stürzen werden.
+PRO 4:20 Mein Sohn, merke auf meine Worte und neige dein Ohr meiner Rede zu.
+PRO 4:21 Lass sie nicht aus deinen Augen weichen, behalte sie in deinem Herzen.
+PRO 4:22 Denn sie sind Leben denen, die sie finden, und Heilung für ihren ganzen Leib.
+PRO 4:23 Behüte dein Herz mit allem Fleiß; denn von ihm geht das Leben aus.
+PRO 4:24 Tu den verkehrten Mund von dir und halte die Lästerzunge fern von dir.
+PRO 4:25 Lass deine Augen geradeaus sehen und deine Augenlider recht vor dich hin blicken.
+PRO 4:26 Lass deinen Fuß ebenen Weg nehmen, so gehst du sicher.
+PRO 4:27 Wanke weder nach rechts noch nach links; wende deinen Fuß vom Bösen ab.
+PRO 5:1 Mein Kind, merke auf meine Weisheit; neige dein Ohr meiner Lehre zu,
+PRO 5:2 damit du guten Rat bewahrst und dein Mund weiß, Unterschied zu machen.
+PRO 5:3 Denn die Lippen der Hure triefen von Honig, und ihre Kehle ist glatter als Öl,
+PRO 5:4 aber hernach ist sie bitter wie Wermut und scharf wie ein zweischneidiges Schwert.
+PRO 5:5 Ihre Füße laufen hinab zum Tod; ihre Schritte führen ins Grab.
+PRO 5:6 Sie geht nicht geradewegs auf dem Weg des Lebens; unstet sind ihre Tritte, sodass sie nicht weiß, wohin sie geht.
+PRO 5:7 So hört nun auf mich, meine Kinder, und weicht nicht von den Worten meines Mundes.
+PRO 5:8 Halte deine Wege fern von ihr und nähere dich nicht der Tür ihres Hauses,
+PRO 5:9 damit du nicht anderen deine Ehre gibst und deine Jahre dem Grausamen;
+PRO 5:10 damit sich nicht Fremde von deinem Vermögen sättigen und deine Mühe nicht in eines anderen Haus komme,
+PRO 5:11 und du hernach seufzen musst, wenn du Leib und Gut verzehrt hast,
+PRO 5:12 und sprichst: „Ach, wie habe ich die Zucht gehasst, und wie hat mein Herz die Zurechtweisung verschmäht!
+PRO 5:13 Wie habe ich der Stimme meiner Lehrer nicht gehorcht und mein Ohr nicht denen zugeneigt, die mich unterwiesen!
+PRO 5:14 Beinahe wäre ich in alles Unglück geraten mitten in der Gemeinde und vor dem ganzen Volk.“
+PRO 5:15 Trink Wasser aus deiner eigenen Zisterne und fließendes Wasser aus deinem Brunnen.
+PRO 5:16 Lass deine Quellen nach draußen fließen und die Wasserbäche auf die Straßen.
+PRO 5:17 Dir allein sollen sie gehören, und kein Fremder sei dabei.
+PRO 5:18 Deine Quelle sei gesegnet, und freue dich an der Frau deiner Jugend.
+PRO 5:19 Sie ist lieblich wie eine Hirschkuh und anmutig wie eine Gazelle. Lass dich ihre Liebe allezeit sättigen und ergötze dich allezeit an ihrer Liebe.
+PRO 5:20 Mein Kind, warum willst du dich an einer Fremden ergötzen und umarmst eine andere?
+PRO 5:21 Denn jedermanns Wege liegen offen vor dem HERRN, und er misst alle ihre Schritte.
+PRO 5:22 Die Missetat des Gottlosen wird ihn fangen, und er wird in den Fesseln seiner Sünde festgehalten werden.
+PRO 5:23 Er wird sterben, weil er sich nicht zurechtweisen lassen wollte; und um seiner großen Torheit willen wird es ihm nicht wohlergehen.
+PRO 6:1 Mein Kind, wenn du Bürge wirst für deinen Nächsten und deine Hand für einen Fremden verpfändet hast,
+PRO 6:2 so bist du verstrickt durch die Rede deines Mundes und gefangen durch die Worte deines Mundes.
+PRO 6:3 So tu doch dies, mein Kind, und rette dich, denn du bist deinem Nächsten in die Hände gefallen: Geh hin, dränge und bestürme deinen Nächsten.
+PRO 6:4 Lass deine Augen nicht schlafen und deine Augenlider nicht schlummern.
+PRO 6:5 Rette dich wie ein Reh aus der Hand des Jägers und wie ein Vogel aus der Hand des Vogelfängers.
+PRO 6:6 Geh hin zur Ameise, du Fauler; sieh ihr Tun an und lerne!
+PRO 6:7 Obwohl sie keinen Fürsten, keinen Hauptmann und keinen Herrn hat,
+PRO 6:8 bereitet sie doch im Sommer ihr Brot und sammelt in der Ernte ihre Speise.
+PRO 6:9 Wie lange liegst du da, du Fauler? Wann willst du von deinem Schlaf aufstehen?
+PRO 6:10 Ja, schlaf noch ein wenig, schlummere ein wenig, verschränke die Hände noch ein wenig zum Schlaf,
+PRO 6:11 so wird die Armut über dich kommen wie ein Wanderer und der Mangel wie ein bewaffneter Mann.
+PRO 6:12 Ein nichtsnutziger Mensch, ein schädlicher Mann geht einher mit verdrehtem Mund,
+PRO 6:13 er winkt mit den Augen, gibt Zeichen mit den Füßen, deutet mit den Fingern,
+PRO 6:14 er plant allezeit Böses und Verkehrtes in seinem Herzen und stiftet Streit an.
+PRO 6:15 Darum wird plötzlich sein Verderben über ihn kommen, und er wird schnell zerbrochen werden, ohne dass Hilfe da ist.
+PRO 6:16 Diese sechs Dinge hasst der HERR, und an sieben hat er einen Abscheu:
+PRO 6:17 hohe Augen, eine falsche Zunge, Hände, die unschuldiges Blut vergießen,
+PRO 6:18 ein Herz, das mit bösen Anschlägen umgeht, Füße, die schnell sind, Schaden anzurichten,
+PRO 6:19 ein falscher Zeuge, der frech Lügen redet, und wer Streit zwischen Brüdern anstiftet.
+PRO 6:20 Mein Kind, bewahre das Gebot deines Vaters und verlass nicht die Weisung deiner Mutter.
+PRO 6:21 Binde sie dir allezeit aufs Herz und hänge sie dir um den Hals,
+PRO 6:22 dass sie dich geleiten, wenn du gehst; dass sie dich bewahren, wenn du dich legst; dass sie zu dir sprechen, wenn du aufwachst.
+PRO 6:23 Denn das Gebot ist eine Leuchte und die Weisung ein Licht, und die Strafe der Zucht ist ein Weg des Lebens,
+PRO 6:24 damit du bewahrt wirst vor der bösen Frau, vor der glatten Zunge der Fremden.
+PRO 6:25 Lass dich nicht gelüsten nach ihrer Schönheit in deinem Herzen und verfange dich nicht in ihren Augenlidern.
+PRO 6:26 Denn eine Hure bringt einen ums Brot, aber die Frau eines anderen jagt dem edlen Leben nach.
+PRO 6:27 Kann jemand Feuer im Gewand tragen, ohne dass seine Kleider brennen?
+PRO 6:28 Oder kann jemand auf glühenden Kohlen gehen, ohne dass seine Füße verbrannt werden?
+PRO 6:29 So geht es dem, der zur Frau seines Nächsten geht; keiner bleibt ungestraft, der sie berührt.
+PRO 6:30 Man verachtet einen Dieb nicht so sehr, wenn er stiehlt, um seinen Hunger zu stillen,
+PRO 6:31 und wenn er ergriffen wird, gibt er es siebenfach zurück und gibt alles Gut seines Hauses her.
+PRO 6:32 Aber wer mit einer Frau die Ehe bricht, der ist ein Narr; wer so handelt, bringt sein Leben ins Verderben.
+PRO 6:33 Dazu trifft ihn Plage und Schande, und seine Schmach wird nicht ausgetilgt.
+PRO 6:34 Denn der Grimm des Mannes ist voller Eifersucht, und er schont nicht am Tag der Rache,
+PRO 6:35 er sieht auf keinen, der versöhnen will, und nimmt es nicht an, auch wenn du noch so viel schenken wolltest.
+PRO 7:1 Mein Kind, bewahre meine Rede und birg meine Gebote bei dir.
+PRO 7:2 Bewahre meine Gebote, so wirst du leben, und meine Weisung wie deinen Augapfel.
+PRO 7:3 Binde sie an deine Finger; schreibe sie auf die Tafel deines Herzens.
+PRO 7:4 Sprich zur Weisheit: „Du bist meine Schwester“, und nenne die Klugheit deine Freundin,
+PRO 7:5 damit du bewahrt wirst vor der fremden Frau, vor einer anderen, die glatte Worte gibt.
+PRO 7:6 Denn am Fenster meines Hauses schaute ich durch das Gitter
+PRO 7:7 und sah unter den Unverständigen und wurde gewahr unter den jungen Männern einen törichten Jüngling,
+PRO 7:8 der ging auf der Gasse an einer Ecke und schritt daher auf dem Weg zu ihrem Haus,
+PRO 7:9 in der Dämmerung, am Abend des Tages, als es Nacht wurde und dunkel war.
+PRO 7:10 Und siehe, da begegnete ihm eine Frau im Hurenschmuck, listig,
+PRO 7:11 wild und unbändig, sodass ihre Füße in ihrem Haus nicht bleiben können.
+PRO 7:12 Jetzt ist sie draußen, jetzt auf der Gasse, und sie lauert an allen Ecken.
+PRO 7:13 Und sie ergriff ihn und küsste ihn schamlos und sprach zu ihm:
+PRO 7:14 Ich hatte Dankopfer zu bringen; heute habe ich meine Gelübde bezahlt.
+PRO 7:15 Darum bin ich herausgegangen, dir zu begegnen, dein Angesicht zu suchen, und habe dich gefunden.
+PRO 7:16 Ich habe mein Bett schön geschmückt mit bunten Teppichen aus Ägypten.
+PRO 7:17 Ich habe mein Lager mit Myrrhe, Aloe und Zimt besprengt.
+PRO 7:18 Komm, lass uns bis an den Morgen in Liebe schwelgen und uns der Liebe hingeben.
+PRO 7:19 Denn der Mann ist nicht daheim; er ist auf einen fernen Weg gezogen.
+PRO 7:20 Den Geldbeutel hat er mit sich genommen; erst zum Fest wird er wieder heimkommen.
+PRO 7:21 Sie überredete ihn mit vielen Worten und gewann ihn mit ihrem glatten Mund.
+PRO 7:22 Er folgt ihr sogleich nach, wie ein Ochse zur Schlachtbank geführt wird, und wie zur Fessel, mit der man die Narren züchtigt,
+PRO 7:23 bis ihm der Pfeil die Leber spaltet; wie ein Vogel zur Schlinge eilt und nicht weiß, dass es ihn sein Leben kostet.
+PRO 7:24 So hört nun auf mich, meine Kinder, und achtet auf die Rede meines Mundes.
+PRO 7:25 Lass dein Herz nicht abweichen auf ihren Weg und lass dich nicht verführen auf ihre Bahn.
+PRO 7:26 Denn viele hat sie verwundet und zu Fall gebracht, und allerlei Mächtige sind von ihr erwürgt worden.
+PRO 7:27 Ihr Haus sind Wege zum Grab, auf denen man hinabfährt in die Kammern des Todes.
+PRO 8:1 Ruft nicht die Weisheit, und lässt die Klugheit nicht ihre Stimme hören?
+PRO 8:2 Öffentlich am Weg und an der Straße steht sie.
+PRO 8:3 An den Toren bei der Stadt, dort, wo man zur Tür eintritt, ruft sie laut:
+PRO 8:4 O ihr Männer, zu euch rufe ich und erhebe meine Stimme zu den Menschen.
+PRO 8:5 Merkt auf Klugheit, ihr Unverständigen, und ihr Toren, nehmt es zu Herzen!
+PRO 8:6 Hört, denn ich will reden, was edel ist, und lehren, was recht ist.
+PRO 8:7 Denn mein Mund soll die Wahrheit reden, und meine Lippen sollen verabscheuen, was gottlos ist.
+PRO 8:8 Alle Worte meines Mundes sind gerecht; nichts Verkehrtes und nichts Falsches ist darin.
+PRO 8:9 Sie sind alle gerade für den, der sie versteht, und richtig für die, die sie annehmen wollen.
+PRO 8:10 Nehmt meine Zucht an lieber als Silber, und achtet die Lehre höher als kostbares Gold.
+PRO 8:11 Denn Weisheit ist besser als Perlen, und nichts, was man sich wünschen mag, kann ihr gleichen.
+PRO 8:12 Ich, die Weisheit, wohne bei der Klugheit und weiß guten Rat zu geben.
+PRO 8:13 Die Furcht des HERRN hasst das Böse, die Hoffart, den Hochmut und den bösen Weg; und ich bin feind dem verkehrten Mund.
+PRO 8:14 Mein ist beides, Rat und Tat; ich habe Verstand und Macht.
+PRO 8:15 Durch mich regieren die Könige, und die Ratsherren setzen das Recht.
+PRO 8:16 Durch mich herrschen die Fürsten und alle Regenten auf Erden.
+PRO 8:17 Ich liebe, die mich lieben, und die mich früh suchen, finden mich.
+PRO 8:18 Reichtum und Ehre sind bei mir, bleibendes Gut und Gerechtigkeit.
+PRO 8:19 Meine Frucht ist besser als Gold, ja als feines Gold, und mein Ertrag besser als auserlesenes Silber.
+PRO 8:20 Ich wandle auf dem rechten Weg, auf der Straße des Rechts,
+PRO 8:21 damit ich die, die mich lieben, wohl versorge und ihre Schatzkammern fülle.
+PRO 8:22 Der HERR hat mich besessen am Anfang seiner Wege; ehe er etwas schuf, war ich da.
+PRO 8:23 Ich bin eingesetzt von Ewigkeit her, von Anfang an, vor der Erde.
+PRO 8:24 Als die Tiefen noch nicht waren, da war ich schon geboren, als die Quellen noch nicht mit Wasser sprudelten.
+PRO 8:25 Ehe die Berge eingesenkt waren, vor den Hügeln war ich geboren,
+PRO 8:26 als er die Erde noch nicht gemacht hatte und was darauf ist, noch die Schollen des Erdbodens.
+PRO 8:27 Als er die Himmel bereitete, war ich dort, als er der Tiefe ihre Grenze zog.
+PRO 8:28 Als er die Wolken droben befestigte, als er die Quellen der Tiefe stark machte,
+PRO 8:29 als er dem Meer sein Ziel setzte und den Wassern, dass sie seinen Befehl nicht überschreiten, als er den Grund der Erde legte:
+PRO 8:30 da war ich der Werkmeister bei ihm und hatte täglich meine Lust und spielte vor ihm allezeit
+PRO 8:31 und spielte auf seinem Erdboden, und meine Lust ist bei den Menschenkindern.
+PRO 8:32 So hört nun auf mich, meine Kinder. Wohl denen, die meine Wege einhalten!
+PRO 8:33 Hört die Zucht und werdet weise und lasst sie nicht fahren.
+PRO 8:34 Wohl dem Menschen, der auf mich hört, der täglich an meiner Tür wacht und an den Pfosten meiner Tür wartet.
+PRO 8:35 Wer mich findet, der findet das Leben und wird Wohlgefallen vom HERRN erlangen.
+PRO 8:36 Wer aber an mir sündigt, der verletzt seine Seele. Alle, die mich hassen, lieben den Tod.
+PRO 9:1 Die Weisheit hat ihr Haus gebaut und ihre sieben Säulen behauen.
+PRO 9:2 Sie hat ihr Vieh geschlachtet, ihren Wein gemischt und ihren Tisch gedeckt.
+PRO 9:3 Sie hat ihre Dienerinnen ausgesandt, um oben auf den Höhen der Stadt zu rufen:
+PRO 9:4 „Wer unverständig ist, der komme hierher!“ Und zum Toren spricht sie:
+PRO 9:5 „Kommt, esst von meinem Brot und trinkt von dem Wein, den ich eingeschenkt habe!
+PRO 9:6 Lasst ab vom unverständigen Wesen, so werdet ihr leben, und geht auf dem Weg der Klugheit!“
+PRO 9:7 Wer den Spötter zurechtweist, der muss Schande auf sich nehmen, und wer den Gottlosen tadelt, der muss Hohn ertragen.
+PRO 9:8 Tadle den Spötter nicht, sonst hasst er dich; tadle den Weisen, der wird dich lieben.
+PRO 9:9 Gib dem Weisen, so wird er noch weiser werden; lehre den Gerechten, so wird er an Einsicht zunehmen.
+PRO 9:10 Der Weisheit Anfang ist die Furcht des HERRN, und den Heiligen zu erkennen, das ist Verstand.
+PRO 9:11 Denn durch mich werden deiner Tage viele werden, und die Jahre deines Lebens werden sich mehren.
+PRO 9:12 Bist du weise, so bist du es dir selbst; bist du ein Spötter, so wirst du es allein tragen.
+PRO 9:13 Es ist aber eine törichte, wilde Frau, voller Geschwätz, und sie weiß nichts.
+PRO 9:14 Die sitzt vor der Tür ihres Hauses auf einem Stuhl, oben in der Stadt,
+PRO 9:15 um alle einzuladen, die vorübergehen und auf ihrem Weg geradeaus gehen:
+PRO 9:16 „Wer unverständig ist, der komme hierher!“ Und zum Toren spricht sie:
+PRO 9:17 „Gestohlenes Wasser ist süß, und heimlich gegessenes Brot schmeckt gut.“
+PRO 9:18 Er weiß aber nicht, dass dort die Toten sind und ihre Gäste in den Tiefen der Totenwelt.
+PRO 10:1 Dies sind die Sprüche Salomos. Ein weiser Sohn ist die Freude seines Vaters, aber ein törichter Sohn ist der Kummer seiner Mutter.
+PRO 10:2 Unrecht erworbenes Gut hilft nicht, aber Gerechtigkeit rettet vor dem Tod.
+PRO 10:3 Der HERR lässt die Seele des Gerechten nicht Hunger leiden, aber er stößt die Begierde der Gottlosen zurück.
+PRO 10:4 Eine lässige Hand macht arm, aber die Hand der Fleißigen macht reich.
+PRO 10:5 Wer im Sommer sammelt, ist klug; wer aber in der Ernte schläft, wird zuschanden.
+PRO 10:6 Segen kommt auf das Haupt des Gerechten, aber den Mund der Gottlosen wird ihr Frevel überfallen.
+PRO 10:7 Das Andenken der Gerechten bleibt im Segen, aber der Name der Gottlosen wird verwesen.
+PRO 10:8 Wer weise ist im Herzen, nimmt die Gebote an; wer aber ein Narrenmaul hat, wird geschlagen.
+PRO 10:9 Wer unschuldig lebt, der lebt sicher; wer aber auf verkehrten Wegen geht, wird offenbar werden.
+PRO 10:10 Wer mit den Augen zwinkert, richtet Kummer an; und wer ein Narrenmaul hat, wird geschlagen.
+PRO 10:11 Der Mund des Gerechten ist ein Brunnen des Lebens, aber den Mund der Gottlosen wird ihr Frevel überfallen.
+PRO 10:12 Hass erregt Streit, aber Liebe deckt alle Übertretungen zu.
+PRO 10:13 Auf den Lippen des Verständigen findet man Weisheit, aber auf den Rücken der Narren gehört eine Rute.
+PRO 10:14 Die Weisen bewahren die Erkenntnis, aber der Mund der Narren ist dem Verderben nahe.
+PRO 10:15 Das Vermögen des Reichen ist seine feste Stadt, aber die Armen macht ihre Armut verzagt.
+PRO 10:16 Der Gerechte verwendet sein Gut zum Leben, aber der Gottlose sein Einkommen zur Sünde.
+PRO 10:17 Wer die Zucht bewahrt, ist auf dem Weg zum Leben; wer aber die Zurechtweisung nicht beachtet, bleibt in der Irre.
+PRO 10:18 Falsche Lippen verbergen Hass, und wer verleumdet, ist ein Narr.
+PRO 10:19 Wo viele Worte sind, da fehlt es nicht an Sünde; wer aber seine Lippen im Zaum hält, ist klug.
+PRO 10:20 Die Zunge des Gerechten ist erlesenes Silber, aber das Herz der Gottlosen ist wie nichts.
+PRO 10:21 Die Lippen des Gerechten weiden viele, aber die Narren sterben an ihrer Torheit.
+PRO 10:22 Der Segen des HERRN macht reich, ohne dass Mühe etwas hinzufügt.
+PRO 10:23 Für den Narren ist es ein Spiel, Schändliches zu tun; aber der Mann ist weise, der darauf achtet.
+PRO 10:24 Was der Gottlose fürchtet, das wird ihm begegnen, und was die Gerechten begehren, wird ihnen gegeben.
+PRO 10:25 Der Gottlose ist wie ein Unwetter, das vorüberzieht und nicht mehr da ist; der Gerechte aber besteht ewiglich.
+PRO 10:26 Wie der Essig den Zähnen und der Rauch den Augen, so ist der Faule denen, die ihn senden.
+PRO 10:27 Die Furcht des HERRN mehrt die Tage, aber die Jahre der Gottlosen werden verkürzt.
+PRO 10:28 Das Warten der Gerechten wird zur Freude, aber die Hoffnung der Gottlosen wird zunichte.
+PRO 10:29 Der Weg des HERRN ist eine Zuflucht für den Frommen, aber den Übeltätern bringt er Schrecken.
+PRO 10:30 Der Gerechte wird niemals umgestoßen, aber die Gottlosen werden nicht im Land bleiben.
+PRO 10:31 Der Mund des Gerechten bringt Weisheit hervor, aber die Zunge der Verkehrten wird ausgerottet.
+PRO 10:32 Die Lippen der Gerechten wissen, was wohlgefällig ist, aber der Mund der Gottlosen ist verkehrt.
+PRO 11:1 Eine falsche Waage ist dem HERRN ein Gräuel, aber volles Gewicht gefällt ihm.
+PRO 11:2 Wo Stolz ist, da kommt auch Schande; aber bei den Demütigen ist Weisheit.
+PRO 11:3 Die Redlichkeit leitet die Frommen; aber die Falschheit der Treulosen richtet sie zugrunde.
+PRO 11:4 Besitz hilft nicht am Tag des Zorns; aber Gerechtigkeit rettet vom Tod.
+PRO 11:5 Die Gerechtigkeit des Frommen macht seinen Weg eben; aber der Gottlose fällt durch seine eigene Gottlosigkeit.
+PRO 11:6 Die Gerechtigkeit der Frommen rettet sie; aber die Treulosen werden in ihrer eigenen Bosheit gefangen.
+PRO 11:7 Wenn der gottlose Mensch stirbt, ist seine Hoffnung dahin, und das Warten des Ungerechten wird zunichte.
+PRO 11:8 Der Gerechte wird aus der Not befreit, und der Gottlose tritt an seine Stelle.
+PRO 11:9 Durch den Mund des Heuchlers wird sein Nächster verdorben; aber die Gerechten merken es und werden befreit.
+PRO 11:10 Eine Stadt freut sich, wenn es den Gerechten gut geht, und wenn die Gottlosen umkommen, jubelt man.
+PRO 11:11 Durch den Segen der Frommen wird eine Stadt erhöht; aber durch den Mund der Gottlosen wird sie niedergerissen.
+PRO 11:12 Wer seinen Nächsten verachtet, ist ein Narr; aber ein verständiger Mann schweigt.
+PRO 11:13 Ein Verleumder verrät, was er heimlich weiß; aber wer treuen Herzens ist, verbirgt es.
+PRO 11:14 Wo keine Führung ist, da geht das Volk unter; wo aber viele Ratgeber sind, da steht es gut.
+PRO 11:15 Wer für einen anderen Bürge wird, der wird Schaden haben; wer aber das Bürgen meidet, ist sicher.
+PRO 11:16 Eine liebenswürdige Frau erlangt Ehre, aber die Gewalttätigen erlangen Reichtum.
+PRO 11:17 Ein barmherziger Mann tut seiner eigenen Seele Gutes; aber ein Unbarmherziger bringt auch sein eigenes Fleisch in Not.
+PRO 11:18 Das Werk der Gottlosen schlägt fehl; aber wer Gerechtigkeit sät, hat sicheren Lohn.
+PRO 11:19 Gerechtigkeit führt zum Leben; aber wer dem Bösen nachjagt, kommt zu Tode.
+PRO 11:20 Der HERR hat einen Gräuel an verkehrten Herzen, aber Wohlgefallen an denen, die untadelig leben.
+PRO 11:21 Den Bösen hilft nichts, und täten sie auch alle die Hände zusammen; aber der Same der Gerechten wird errettet werden.
+PRO 11:22 Eine schöne Frau ohne Zucht ist wie ein goldener Ring im Rüssel einer Sau.
+PRO 11:23 Der Wunsch der Gerechten muss doch zum Guten geraten, aber das Hoffen der Gottlosen endet im Unheil.
+PRO 11:24 Einer teilt aus und bekommt immer mehr; ein anderer spart, wo er nicht sparen soll, und wird doch ärmer.
+PRO 11:25 Die Seele, die reichlich segnet, wird gelabt; und wer reichlich tränkt, der wird auch selbst getränkt werden.
+PRO 11:26 Wer Korn zurückhält, dem fluchen die Leute; aber Segen kommt über den, der es verkauft.
+PRO 11:27 Wer nach Gutem trachtet, dem widerfährt Gutes; wer aber nach Unglück strebt, den wird es treffen.
+PRO 11:28 Wer sich auf seinen Reichtum verlässt, der wird untergehen; aber die Gerechten werden grünen wie das Laub.
+PRO 11:29 Wer sein eigenes Haus in Unruhe bringt, wird Wind zum Erbteil haben; und ein Narr muss ein Knecht des Weisen sein.
+PRO 11:30 Die Frucht des Gerechten ist ein Baum des Lebens, und ein Weiser gewinnt die Herzen.
+PRO 11:31 Siehe, wenn der Gerechte auf Erden seine Vergeltung empfängt, wie viel mehr der Gottlose und der Sünder!
+PRO 12:1 Wer sich gern zurechtweisen lässt, der wird klug; wer aber Zurechtweisung hasst, der bleibt ein Narr.
+PRO 12:2 Wer fromm ist, erlangt Wohlgefallen beim HERRN; aber den Ruchlosen verurteilt er.
+PRO 12:3 Gottloses Wesen verhilft dem Menschen zu nichts; aber die Wurzel der Gerechten wird bleiben.
+PRO 12:4 Eine tüchtige Frau ist die Krone ihres Mannes; aber eine schändliche ist wie Fäulnis in seinen Gebeinen.
+PRO 12:5 Die Gedanken der Gerechten sind redlich; aber die Pläne der Gottlosen sind Trug.
+PRO 12:6 Die Reden der Gottlosen lauern auf Blutvergießen; aber der Mund der Frommen errettet.
+PRO 12:7 Die Gottlosen werden gestürzt und sind nicht mehr; aber das Haus der Gerechten bleibt stehen.
+PRO 12:8 Ein Mann wird gelobt nach dem Maß seiner Einsicht; aber wer verkehrten Herzens ist, wird zuschanden.
+PRO 12:9 Wer gering ist und doch für sich selbst sorgt, ist besser als einer, der groß sein will und Mangel an Brot hat.
+PRO 12:10 Der Gerechte erbarmt sich seines Viehs; aber das Herz der Gottlosen ist unbarmherzig.
+PRO 12:11 Wer seinen Acker bestellt, der wird Brot in Fülle haben; wer aber nichtigen Dingen nachgeht, der ist ein Narr.
+PRO 12:12 Den Gottlosen gelüstet es, Schaden anzurichten; aber die Wurzel der Gerechten wird Frucht bringen.
+PRO 12:13 Der Böse verfängt sich in den Lügen seiner Lippen; aber der Gerechte entgeht der Bedrängnis.
+PRO 12:14 Vom Ertrag seines Mundes wird ein Mann mit Gutem gesättigt, und dem Menschen wird vergolten, wie seine Hände es verdient haben.
+PRO 12:15 Dem Narren erscheint sein Weg richtig; aber wer auf Rat hört, der ist weise.
+PRO 12:16 Ein Narr zeigt seinen Zorn sogleich; aber wer Schmach verbirgt, ist klug.
+PRO 12:17 Wer die Wahrheit sagt, verkündet offen, was recht ist; aber ein falscher Zeuge betrügt.
+PRO 12:18 Mancher redet unbedacht und trifft wie Schwertstiche; aber die Zunge der Weisen bringt Heilung.
+PRO 12:19 Der Mund der Wahrheit besteht für immer; aber die Zunge der Lüge nur einen Augenblick.
+PRO 12:20 Trug ist im Herzen derer, die Böses planen; aber die zum Frieden raten, haben Freude.
+PRO 12:21 Dem Gerechten widerfährt kein Unheil; aber die Gottlosen sind voll Unglück.
+PRO 12:22 Falsche Lippen sind dem HERRN ein Gräuel; aber die treu handeln, gefallen ihm wohl.
+PRO 12:23 Ein verständiger Mann hält sein Wissen zurück; aber das Herz der Narren ruft seine Narrheit aus.
+PRO 12:24 Die fleißige Hand wird herrschen; die lässige aber muss Frondienst leisten.
+PRO 12:25 Sorge im Herzen beugt nieder; aber ein freundliches Wort erfreut.
+PRO 12:26 Der Gerechte weist seinem Nächsten den Weg; aber der Weg der Gottlosen führt sie in die Irre.
+PRO 12:27 Einem Lässigen gerät sein Wild nicht; aber ein fleißiger Mensch gelangt zu kostbarem Besitz.
+PRO 12:28 Auf dem Pfad der Gerechtigkeit ist Leben, und auf ihrem gebahnten Weg ist kein Tod.
+PRO 13:1 Ein weiser Sohn hört auf die Zucht seines Vaters; ein Spötter aber gehorcht der Strafe nicht.
+PRO 13:2 Von der Frucht seines Mundes genießt man Gutes; die Treulosen aber sinnen nur auf Gewalttat.
+PRO 13:3 Wer seinen Mund hütet, bewahrt sein Leben; wer aber den Mund aufreißt, gerät in Schrecken.
+PRO 13:4 Der Faule begehrt und bekommt doch nichts; die Fleißigen aber bekommen genug.
+PRO 13:5 Der Gerechte hasst die Lüge; der Gottlose aber handelt schändlich und bringt sich in Schmach.
+PRO 13:6 Die Gerechtigkeit behütet den, der unschuldig lebt; das gottlose Wesen aber stürzt den Sünder.
+PRO 13:7 Mancher stellt sich reich und hat doch nichts; und mancher stellt sich arm und hat großes Gut.
+PRO 13:8 Mit seinem Reichtum kann einer sein Leben retten; ein Armer aber hört keine Drohung.
+PRO 13:9 Das Licht der Gerechten brennt fröhlich; die Leuchte der Gottlosen aber wird verlöschen.
+PRO 13:10 Unter den Stolzen gibt es immer Streit; Weisheit aber ist bei denen, die sich raten lassen.
+PRO 13:11 Reichtum, der schnell vergeudet wird, schwindet dahin; wer aber sammelt und zusammenhält, wird groß.
+PRO 13:12 Hoffnung, die sich hinauszögert, ängstigt das Herz; wenn aber kommt, was man begehrt, ist es wie ein Baum des Lebens.
+PRO 13:13 Wer das Wort verachtet, richtet sich selbst zugrunde; wer aber das Gebot fürchtet, dem wird es vergolten.
+PRO 13:14 Die Lehre des Weisen ist eine Quelle des Lebens, um den Fallstricken des Todes zu entgehen.
+PRO 13:15 Gute Einsicht schafft Gunst; der Weg der Treulosen aber bringt Verderben.
+PRO 13:16 Ein Kluger handelt in allem mit Vernunft; ein Narr aber breitet Narrheit aus.
+PRO 13:17 Ein gottloser Bote stürzt in Unglück; ein treuer Bote aber bringt Heilung.
+PRO 13:18 Wer Zucht verwirft, dem kommen Armut und Schande; wer sich aber gern zurechtweisen lässt, wird zu Ehren kommen.
+PRO 13:19 Wenn erfüllt wird, was man begehrt, tut es der Seele wohl; das Böse zu meiden aber ist den Toren ein Gräuel.
+PRO 13:20 Wer mit den Weisen umgeht, wird weise; wer aber der Gefährte von Narren ist, dem wird es schlecht ergehen.
+PRO 13:21 Unglück verfolgt die Sünder; den Gerechten aber wird mit Gutem vergolten.
+PRO 13:22 Der Gute vererbt seinen Besitz auf Kindeskinder; das Gut des Sünders aber wird für den Gerechten aufgespart.
+PRO 13:23 Viel Nahrung gibt es im Ackerland der Armen; aber manche gehen aus Unrecht zugrunde.
+PRO 13:24 Wer seine Rute schont, hasst seinen Sohn; wer ihn aber liebhat, züchtigt ihn beizeiten.
+PRO 13:25 Der Gerechte isst, bis seine Seele satt wird; der Bauch der Gottlosen aber hat nie genug.
+PRO 14:1 Durch weise Frauen wird das Haus gebaut; die Törin aber reißt es mit ihren eigenen Händen nieder.
+PRO 14:2 Wer den HERRN fürchtet, der geht auf rechtem Weg; wer ihn aber verachtet, der geht in die Irre.
+PRO 14:3 In der Rede der Narren liegt herrische Gewalt; die Weisen aber bewahren ihren Mund.
+PRO 14:4 Wo keine Ochsen sind, da ist die Krippe sauber; wo aber der Ochse tätig ist, da ist reicher Ertrag.
+PRO 14:5 Ein treuer Zeuge lügt nicht; ein falscher Zeuge aber spricht dreist Lügen.
+PRO 14:6 Der Spötter sucht Weisheit und findet sie nicht; dem Verständigen aber fällt die Erkenntnis leicht.
+PRO 14:7 Geh weg von dem Narren; denn du lernst nichts von ihm.
+PRO 14:8 Das ist die Weisheit des Klugen, dass er auf seinen Weg achtet; die Torheit der Narren aber ist lauter Trug.
+PRO 14:9 Die Narren treiben Spott mit der Sünde; unter den Aufrichtigen aber herrscht Wohlwollen.
+PRO 14:10 Das Herz kennt sein eigenes Leid, und in seine Freude kann sich kein Fremder mischen.
+PRO 14:11 Das Haus der Gottlosen wird vertilgt; aber die Hütte der Aufrichtigen wird grünen.
+PRO 14:12 Mancher Weg erscheint dem Menschen recht; aber am Ende führt er ihn zum Tod.
+PRO 14:13 Auch beim Lachen kann das Herz trauern, und nach der Freude kommt Leid.
+PRO 14:14 Ein abtrünniges Herz wird satt von seinen Wegen; aber ein guter Mann von dem, was in ihm ist.
+PRO 14:15 Ein Unverständiger glaubt jedes Wort; ein Kluger aber achtet auf seinen Schritt.
+PRO 14:16 Ein Weiser fürchtet sich und meidet das Böse; ein Narr aber fährt trotzig hindurch.
+PRO 14:17 Ein Jähzorniger handelt töricht; ein Besonnener aber hasst solches.
+PRO 14:18 Die Unverständigen erben Narrheit; die Klugen aber krönt die Erkenntnis.
+PRO 14:19 Die Bösen müssen sich beugen vor den Guten und die Gottlosen vor den Toren des Gerechten.
+PRO 14:20 Einen Armen hassen sogar seine Nächsten; die Reichen aber haben viele Freunde.
+PRO 14:21 Wer seinen Nächsten verachtet, sündigt; wohl aber dem, der sich der Elenden erbarmt!
+PRO 14:22 Die auf Böses sinnen, werden in die Irre gehen; die aber Gutes planen, denen wird Güte und Treue zuteil.
+PRO 14:23 Wo man arbeitet, da ist Überfluss; wo man aber nur mit Worten umgeht, da ist Mangel.
+PRO 14:24 Den Weisen ist ihr Reichtum eine Krone; aber die Torheit der Narren bleibt Torheit.
+PRO 14:25 Ein treuer Zeuge rettet Leben; ein falscher aber ist ein Betrüger.
+PRO 14:26 Wer den HERRN fürchtet, hat eine sichere Festung, und auch seine Kinder werden beschirmt.
+PRO 14:27 Die Furcht des HERRN ist eine Quelle des Lebens, sodass man den Stricken des Todes entgeht.
+PRO 14:28 Wo ein König viel Volk hat, das ist seine Herrlichkeit; wo aber wenig Volk ist, da verzagt der Herrscher.
+PRO 14:29 Wer langmütig ist, der ist weise; wer aber jähzornig ist, der macht seine Torheit offenbar.
+PRO 14:30 Ein gelassenes Herz ist das Leben des Leibes; aber Neid ist Eiter in den Gebeinen.
+PRO 14:31 Wer dem Geringen Gewalt antut, der schmäht dessen Schöpfer; wer sich aber des Armen erbarmt, der ehrt Gott.
+PRO 14:32 Der Gottlose geht in seinem Unglück zugrunde; der Gerechte aber ist auch in seinem Tod getrost.
+PRO 14:33 Im Herzen des Verständigen ruht Weisheit, und unter den Narren wird sie offenbar.
+PRO 14:34 Gerechtigkeit erhöht ein Volk; aber die Sünde ist der Leute Verderben.
+PRO 14:35 Ein kluger Knecht gefällt dem König wohl; einem schändlichen Knecht aber ist er feind.
+PRO 15:1 Eine sanfte Antwort stillt den Zorn, aber ein hartes Wort erregt Grimm.
+PRO 15:2 Die Zunge der Weisen macht die Erkenntnis lieblich, aber der Mund der Narren sprudelt lauter Torheit.
+PRO 15:3 Die Augen des HERRN schauen an allen Orten, die Bösen wie die Guten.
+PRO 15:4 Eine heilsame Zunge ist ein Baum des Lebens, aber eine verlogene bringt Herzeleid.
+PRO 15:5 Der Narr verachtet die Zucht seines Vaters, wer aber Zurechtweisung annimmt, wird klug werden.
+PRO 15:6 Im Haus des Gerechten ist Besitz in Fülle, aber im Einkommen des Gottlosen ist Verderben.
+PRO 15:7 Der Mund der Weisen streut Erkenntnis aus, aber das Herz der Narren ist nicht aufrichtig.
+PRO 15:8 Das Opfer der Gottlosen ist dem HERRN ein Gräuel, aber das Gebet der Frommen ist ihm wohlgefällig.
+PRO 15:9 Der Weg des Gottlosen ist dem HERRN ein Gräuel, wer aber der Gerechtigkeit nachjagt, den liebt er.
+PRO 15:10 Wer den Weg verlässt, den trifft böse Züchtigung, und wer Zurechtweisung hasst, muss sterben.
+PRO 15:11 Totenreich und Abgrund liegen offen vor dem HERRN, wie viel mehr die Herzen der Menschen!
+PRO 15:12 Der Spötter liebt den nicht, der ihn zurechtweist, und er geht nicht zu den Weisen.
+PRO 15:13 Ein fröhliches Herz macht ein heiteres Angesicht, aber ist das Herz bekümmert, so sinkt auch der Mut.
+PRO 15:14 Ein verständiges Herz sucht Erkenntnis, aber der Mund der Narren geht mit Torheit um.
+PRO 15:15 Dem Betrübten ist jeder Tag schlecht, aber ein guter Mut ist ein beständiges Festmahl.
+PRO 15:16 Besser wenig mit der Furcht des HERRN als ein großer Schatz, in dem Unruhe ist.
+PRO 15:17 Besser ein Gericht Gemüse mit Liebe als ein gemästeter Ochse mit Hass.
+PRO 15:18 Ein zorniger Mann richtet Streit an, ein Geduldiger aber stillt den Zank.
+PRO 15:19 Der Weg des Faulen ist wie eine Dornenhecke, aber der Pfad der Aufrichtigen ist gebahnt.
+PRO 15:20 Ein weiser Sohn erfreut den Vater, aber ein törichter Mensch verachtet seine Mutter.
+PRO 15:21 Dem Toren ist die Torheit eine Freude, aber ein verständiger Mann geht geradeaus auf dem rechten Weg.
+PRO 15:22 Pläne scheitern, wo kein Rat ist, wo aber viele Ratgeber sind, haben sie Bestand.
+PRO 15:23 Es ist dem Mann eine Freude, wenn er die rechte Antwort gibt, und ein Wort zur rechten Zeit ist überaus lieblich.
+PRO 15:24 Der Weg des Lebens führt für den Klugen aufwärts, damit er dem Totenreich unten entgeht.
+PRO 15:25 Der HERR wird das Haus der Hochmütigen niederreißen und die Grenze der Witwe festmachen.
+PRO 15:26 Die Anschläge des Bösen sind dem HERRN ein Gräuel, aber freundlich reden die Reinen.
+PRO 15:27 Der Habgierige bringt sein eigenes Haus in Verwirrung, wer aber Geschenke hasst, wird leben.
+PRO 15:28 Das Herz des Gerechten überlegt, was es antworten soll, aber der Mund der Gottlosen sprudelt Böses.
+PRO 15:29 Der HERR ist fern von den Gottlosen, aber das Gebet der Gerechten erhört er.
+PRO 15:30 Ein freundlicher Blick erfreut das Herz, eine gute Nachricht erquickt die Gebeine.
+PRO 15:31 Das Ohr, das auf die Mahnung des Lebens hört, wird unter den Weisen wohnen.
+PRO 15:32 Wer sich nicht erziehen lässt, verachtet sein eigenes Leben, wer aber auf Zurechtweisung hört, gewinnt Verstand.
+PRO 15:33 Die Furcht des HERRN ist Zucht zur Weisheit, und ehe man zu Ehren kommt, muss man zuvor Demut lernen.
+PRO 16:1 Der Mensch legt sich in seinem Herzen vieles zurecht, doch vom HERRN kommt, was die Zunge antworten soll.
+PRO 16:2 Jedem erscheinen seine Wege rein, aber der HERR prüft die Geister.
+PRO 16:3 Befiehl dem HERRN deine Werke, so werden deine Pläne gelingen.
+PRO 16:4 Der HERR hat alles zu seinem Ziel gemacht, auch den Gottlosen für den Tag des Unheils.
+PRO 16:5 Ein stolzes Herz ist dem HERRN ein Gräuel und bleibt nicht ungestraft, auch wenn sich alle die Hände reichen.
+PRO 16:6 Durch Güte und Treue wird Schuld gesühnt, und durch die Furcht des HERRN meidet man das Böse.
+PRO 16:7 Wenn die Wege eines Menschen dem HERRN wohlgefallen, so versöhnt er auch seine Feinde mit ihm.
+PRO 16:8 Besser wenig mit Gerechtigkeit als großer Gewinn mit Unrecht.
+PRO 16:9 Das Herz des Menschen erdenkt sich seinen Weg, aber der HERR allein lässt seinen Schritt gelingen.
+PRO 16:10 Weissagung ist auf den Lippen des Königs; sein Mund fehlt nicht im Gericht.
+PRO 16:11 Richtige Waage und richtiges Gewicht kommen vom HERRN, und alle Gewichtssteine im Beutel sind sein Werk.
+PRO 16:12 Den Königen ist es ein Gräuel, Unrecht zu tun, denn durch Gerechtigkeit wird der Thron befestigt.
+PRO 16:13 Aufrichtiger Rat gefällt den Königen, und wer redlich spricht, wird geliebt.
+PRO 16:14 Der Zorn des Königs ist ein Bote des Todes, aber ein weiser Mann wird ihn besänftigen.
+PRO 16:15 Wenn das Angesicht des Königs freundlich ist, bedeutet das Leben, und seine Gnade ist wie ein Spätregen.
+PRO 16:16 Nimm die Weisheit an, denn sie ist besser als Gold, und Verstand zu haben ist edler als Silber.
+PRO 16:17 Der Weg der Frommen meidet das Böse, und wer auf seinen Weg achtet, bewahrt sein Leben.
+PRO 16:18 Wer zugrunde gehen soll, wird zuvor stolz, und Hochmut kommt vor dem Fall.
+PRO 16:19 Besser demütig sein mit den Elenden, als Beute teilen mit den Hochmütigen.
+PRO 16:20 Wer eine Sache klug führt, findet Glück, und wohl dem, der sich auf den HERRN verlässt!
+PRO 16:21 Ein Verständiger wird ein Weiser genannt, und freundliche Rede mehrt die Belehrung.
+PRO 16:22 Klugheit ist ein Brunnen des Lebens für den, der sie besitzt, aber die Züchtigung der Narren ist Narrheit.
+PRO 16:23 Ein weises Herz redet klug und mehrt die Belehrung auf seinen Lippen.
+PRO 16:24 Freundliche Reden sind wie Honigseim, sie trösten die Seele und erquicken die Gebeine.
+PRO 16:25 Mancher meint, sein Weg sei gut, aber zuletzt führt er ihn zum Tod.
+PRO 16:26 Mancher gerät durch seinen eigenen Mund ins große Unglück.
+PRO 16:27 Ein nichtswürdiger Mensch gräbt nach Unheil, und auf seinen Lippen brennt Feuer.
+PRO 16:28 Ein verkehrter Mensch richtet Streit an, und ein Verleumder entzweit Freunde.
+PRO 16:29 Ein Frevler verlockt seinen Nächsten und führt ihn auf keinen guten Weg.
+PRO 16:30 Wer mit den Augen zwinkert, sinnt nichts Gutes, und wer die Lippen zusammenpresst, vollbringt Böses.
+PRO 16:31 Graues Haar ist eine Krone der Ehre, die man auf dem Weg der Gerechtigkeit findet.
+PRO 16:32 Ein Geduldiger ist besser als ein Starker, und wer seinen Mut beherrscht, besser als einer, der Städte erobert.
+PRO 16:33 Das Los wird in den Schoß geworfen, aber es fällt, wie der HERR will.
+PRO 17:1 Besser ein trockener Bissen, mit dem man zufrieden ist, als ein Haus voll Schlachtfleisch mit Streit.
+PRO 17:2 Ein kluger Knecht wird über unwürdige Erben herrschen und wird mit den Brüdern das Erbe teilen.
+PRO 17:3 Wie das Feuer das Silber und der Ofen das Gold, so prüft der HERR die Herzen.
+PRO 17:4 Ein Böser hört auf böse Mäuler, und ein Falscher horcht auf schädliche Zungen.
+PRO 17:5 Wer den Armen verspottet, der verhöhnt dessen Schöpfer; und wer sich über das Unglück eines anderen freut, der wird nicht ungestraft bleiben.
+PRO 17:6 Die Krone der Alten sind Kindeskinder, und der Kinder Ehre sind ihre Väter.
+PRO 17:7 Einem Narren steht es nicht gut an, von hohen Dingen zu reden, viel weniger einem Fürsten, dass er gern lügt.
+PRO 17:8 Wer zu schenken hat, dem ist es wie ein Edelstein; wohin er sich wendet, gilt er als klug.
+PRO 17:9 Wer Verfehlung zudeckt, der stiftet Freundschaft; wer aber die Sache immer wieder aufrührt, der entzweit Freunde.
+PRO 17:10 Ein Tadel dringt tiefer beim Verständigen als hundert Schläge beim Narren.
+PRO 17:11 Ein bitterer Mensch trachtet nur danach, Schaden zu tun; aber ein grimmiger Bote wird über ihn kommen.
+PRO 17:12 Besser, einem Bären zu begegnen, dem die Jungen geraubt sind, als einem Narren in seiner Narrheit.
+PRO 17:13 Wer Gutes mit Bösem vergilt, von dessen Haus wird das Böse nicht weichen.
+PRO 17:14 Wer Streit anfängt, gleicht dem, der dem Wasser den Damm aufreißt. Lass ab vom Streit, ehe du hineingezogen wirst.
+PRO 17:15 Wer den Gottlosen gerechtspricht und den Gerechten verdammt, die sind beide dem HERRN ein Gräuel.
+PRO 17:16 Was soll dem Narren Geld in der Hand, Weisheit zu kaufen, da er doch keinen Verstand hat?
+PRO 17:17 Ein Freund liebt allezeit, und als Bruder wird er in der Not erprobt.
+PRO 17:18 Ein Narr ist, wer in die Hand verspricht und Bürge wird für seinen Nächsten.
+PRO 17:19 Wer Zank liebt, der liebt Sünde; und wer seine Tür hoch macht, strebt nach Einsturz.
+PRO 17:20 Ein verkehrtes Herz findet nichts Gutes; und wer eine verkehrte Zunge hat, wird ins Unglück fallen.
+PRO 17:21 Wer einen Narren zeugt, hat Kummer davon; und der Vater eines Narren hat keine Freude.
+PRO 17:22 Ein fröhliches Herz macht das Leben heiter; aber ein bedrückter Geist lässt die Gebeine verdorren.
+PRO 17:23 Der Gottlose nimmt heimlich gern Geschenke an, um den Weg des Rechts zu beugen.
+PRO 17:24 Ein Verständiger hat die Weisheit vor Augen; ein Narr aber lässt die Augen hin und her schweifen.
+PRO 17:25 Ein törichter Sohn ist der Kummer seines Vaters und die Betrübnis der Mutter, die ihn geboren hat.
+PRO 17:26 Es ist nicht gut, den Gerechten zu strafen, noch den Edlen zu schlagen, der recht handelt.
+PRO 17:27 Ein Vernünftiger zügelt seine Rede; und ein verständiger Mann bewahrt einen kühlen Sinn.
+PRO 17:28 Selbst ein Narr würde für weise gehalten, wenn er schwiege, und für verständig, wenn er den Mund hielte.
+PRO 18:1 Wer sich absondert, sucht, was ihn gelüstet, und stellt sich gegen alles, was gut ist.
+PRO 18:2 Ein Narr hat keine Lust am Verstand, sondern daran, kundzutun, was in seinem Herzen steckt.
+PRO 18:3 Wo der Gottlose hinkommt, da kommt Verachtung, und mit der Schande kommt der Hohn.
+PRO 18:4 Die Worte im Mund eines Mannes sind wie tiefe Wasser, und die Quelle der Weisheit ist ein strömender Bach.
+PRO 18:5 Es ist nicht gut, die Person des Gottlosen anzusehen und dadurch den Gerechten im Gericht zu beugen.
+PRO 18:6 Die Lippen des Narren bringen Streit, und sein Mund ruft nach Schlägen.
+PRO 18:7 Der Mund des Narren ist sein eigenes Verderben, und seine Lippen sind der Fallstrick seiner Seele.
+PRO 18:8 Die Worte des Verleumders sind wie Leckerbissen und dringen einem tief ins Herz.
+PRO 18:9 Wer lässig ist in seiner Arbeit, der ist ein Bruder dessen, der alles zugrunde richtet.
+PRO 18:10 Der Name des HERRN ist eine feste Burg; der Gerechte läuft dorthin und ist geborgen.
+PRO 18:11 Das Gut des Reichen ist ihm eine feste Stadt und wie eine hohe Mauer in seiner Einbildung.
+PRO 18:12 Bevor einer zugrunde geht, wird sein Herz stolz; und ehe man zu Ehren kommt, muss man zuvor Demut lernen.
+PRO 18:13 Wer antwortet, ehe er hört, dem ist es Torheit und Schande.
+PRO 18:14 Wer ein fröhliches Herz hat, weiß sich in seinem Leiden zu halten; wenn aber der Mut am Boden liegt, wer kann es tragen?
+PRO 18:15 Ein verständiges Herz erwirbt Einsicht, und das Ohr der Weisen sucht Erkenntnis.
+PRO 18:16 Das Geschenk eines Menschen schafft ihm Raum und bringt ihn vor die großen Herren.
+PRO 18:17 Ein jeder scheint in seiner Sache zuerst im Recht zu sein; kommt aber sein Nächster hinzu, so wird es erforscht.
+PRO 18:18 Das Los beendet den Streit und entscheidet zwischen den Mächtigen.
+PRO 18:19 Ein gekränkter Bruder ist unnachgiebiger als eine feste Stadt, und Streitigkeiten sind wie die Riegel einer Burg.
+PRO 18:20 Einem Mann wird vergolten nach dem, was sein Mund geredet hat, und er wird satt von der Frucht seiner Lippen.
+PRO 18:21 Tod und Leben stehen in der Gewalt der Zunge; wer sie liebt, wird ihre Frucht essen.
+PRO 18:22 Wer eine Ehefrau gefunden hat, der hat etwas Gutes gefunden und kann guter Dinge sein im HERRN.
+PRO 18:23 Ein Armer redet mit Flehen, ein Reicher antwortet hart.
+PRO 18:24 Ein treuer Freund liebt mehr und steht fester bei als ein Bruder.
+PRO 19:1 Besser ein Armer, der in seiner Frömmigkeit lebt, als einer, dessen Lippen verkehrt sind und der dazu noch ein Narr ist.
+PRO 19:2 Wo man ohne Verstand handelt, da geht es nicht gut zu; und wer hastig läuft, der kommt zu Schaden.
+PRO 19:3 Die Torheit eines Menschen verdirbt seinen Weg, und dennoch zürnt sein Herz gegen den HERRN.
+PRO 19:4 Besitz macht viele Freunde; aber der Arme wird von seinem Freund verlassen.
+PRO 19:5 Ein falscher Zeuge bleibt nicht ungestraft, und wer frech Lügen redet, wird nicht entrinnen.
+PRO 19:6 Viele schmeicheln dem Fürsten, und alle sind Freunde dessen, der Geschenke gibt.
+PRO 19:7 Den Armen hassen alle seine Brüder; wie viel mehr halten sich seine Freunde von ihm fern! Und wer sich auf Worte verlässt, dem bleibt nichts.
+PRO 19:8 Wer Verstand erwirbt, liebt sein Leben, und wer auf Einsicht achtet, findet Gutes.
+PRO 19:9 Ein falscher Zeuge bleibt nicht ungestraft, und wer frech Lügen redet, wird umkommen.
+PRO 19:10 Dem Narren steht es nicht an, gute Tage zu haben, viel weniger einem Knecht, über Fürsten zu herrschen.
+PRO 19:11 Wer geduldig ist, der ist ein kluger Mensch, und es ist ihm eine Ehre, dass er Verfehlung übersehen kann.
+PRO 19:12 Der Zorn des Königs ist wie das Brüllen eines jungen Löwen, aber seine Gunst ist wie der Tau auf dem Gras.
+PRO 19:13 Ein törichter Sohn ist seines Vaters Herzeleid, und eine zänkische Frau ist ein beständiges Tropfen.
+PRO 19:14 Haus und Gut erben die Kinder von den Eltern, aber eine verständige Frau kommt vom HERRN.
+PRO 19:15 Faulheit lässt in tiefen Schlaf sinken, und eine lässige Seele wird Hunger leiden.
+PRO 19:16 Wer das Gebot bewahrt, bewahrt sein Leben; wer aber auf seinen Weg nicht achtet, der wird sterben.
+PRO 19:17 Wer sich des Armen erbarmt, der leiht dem HERRN, und der wird ihm seine Wohltat vergelten.
+PRO 19:18 Züchtige deinen Sohn, solange noch Hoffnung ist, aber lass dich nicht dazu hinreißen, ihn zu töten.
+PRO 19:19 Wer großen Grimm hat, muss Strafe leiden; denn willst du ihn retten, so macht du ihn nur noch größer.
+PRO 19:20 Höre auf den Rat und nimm Zucht an, damit du am Ende weise seist.
+PRO 19:21 Viele Pläne sind im Herzen eines Mannes, aber der Ratschluss des HERRN besteht.
+PRO 19:22 Der Mensch hat Freude an seiner Güte, und ein Armer ist besser als ein Lügner.
+PRO 19:23 Die Furcht des HERRN führt zum Leben, und man bleibt satt, ohne dass ein Unglück einen heimsucht.
+PRO 19:24 Der Faule steckt seine Hand in die Schüssel und bringt sie nicht wieder zum Munde.
+PRO 19:25 Schlägt man den Spötter, so wird der Unverständige klug; weist man einen Verständigen zurecht, so gewinnt er Einsicht.
+PRO 19:26 Wer den Vater misshandelt und die Mutter verjagt, der ist ein schändliches und verfluchtes Kind.
+PRO 19:27 Lass ab, mein Sohn, auf Zucht zu hören, wenn du doch von vernünftiger Lehre abirren willst.
+PRO 19:28 Ein nichtswürdiger Zeuge spottet des Rechts, und der Mund der Gottlosen verschlingt das Unrecht.
+PRO 19:29 Den Spöttern sind Strafen bereitet und Schläge dem Rücken der Narren.
+PRO 20:1 Wein macht ausgelassen, und starkes Getränk macht wild; wer sich davon verführen lässt, wird nie weise.
+PRO 20:2 Das Schrecken des Königs ist wie das Brüllen eines jungen Löwen; wer ihn erzürnt, der sündigt gegen sein eigenes Leben.
+PRO 20:3 Es ist dem Mann eine Ehre, dem Streit fernzubleiben; aber alle, die gern streiten, sind allesamt Narren.
+PRO 20:4 Wegen der Kälte will der Faule nicht pflügen; so muss er in der Ernte betteln und bekommt nichts.
+PRO 20:5 Der Rat im Herzen eines Mannes ist wie tiefes Wasser; aber ein Verständiger weiß ihn zu schöpfen.
+PRO 20:6 Viele Menschen werden als fromm gerühmt; aber wer will einen finden, der wirklich zuverlässig ist?
+PRO 20:7 Ein Gerechter, der in seiner Frömmigkeit lebt – dessen Kindern wird es nach ihm wohlgehen.
+PRO 20:8 Ein König, der auf dem Richterstuhl sitzt, zerstreut alles Böse mit seinen Augen.
+PRO 20:9 Wer kann sagen: Ich bin rein in meinem Herzen und frei von meiner Sünde?
+PRO 20:10 Zweierlei Gewicht und zweierlei Maß sind beide dem HERRN ein Gräuel.
+PRO 20:11 Schon einen Knaben erkennt man an seinem Tun, ob er redlich und aufrichtig werden will.
+PRO 20:12 Ein hörendes Ohr und ein sehendes Auge – beide hat der HERR gemacht.
+PRO 20:13 Liebe den Schlaf nicht, damit du nicht verarmst; halte deine Augen offen, so wirst du Brot genug haben.
+PRO 20:14 „Schlecht, schlecht!“, sagt der Käufer, wenn er kauft; aber wenn er weggegangen ist, dann rühmt er sich.
+PRO 20:15 Es gibt Gold und viele Perlen; aber ein verständiger Mund ist ein kostbares Kleinod.
+PRO 20:16 Nimm dem sein Kleid, der für einen andern Bürge wird, und pfände ihn um des Fremden willen.
+PRO 20:17 Das gestohlene Brot schmeckt dem Mann gut; aber hernach wird ihm der Mund voll Kieselsteine sein.
+PRO 20:18 Pläne gelingen, wenn man sie mit Rat fasst; und Krieg soll man mit Überlegung führen.
+PRO 20:19 Lass dich nicht ein mit dem, der Geheimnisse ausplaudert, und mit dem Verleumder und mit dem, der den Mund aufsperrt.
+PRO 20:20 Wer seinem Vater und seiner Mutter flucht, dessen Leuchte wird mitten in der Finsternis erlöschen.
+PRO 20:21 Das Erbe, nach dem man anfangs gierig eilt, wird am Ende nicht gesegnet sein.
+PRO 20:22 Sprich nicht: Ich will Böses vergelten! Harre auf den HERRN, der wird dir helfen.
+PRO 20:23 Zweierlei Gewicht ist dem HERRN ein Gräuel, und eine falsche Waage ist nicht gut.
+PRO 20:24 Jedermanns Schritte kommen vom HERRN. Welcher Mensch versteht seinen Weg?
+PRO 20:25 Es ist dem Menschen ein Fallstrick, vorschnell etwas für heilig zu erklären und erst nach dem Gelübde zu überlegen.
+PRO 20:26 Ein weiser König zerstreut die Gottlosen und lässt das Rad über sie gehen.
+PRO 20:27 Eine Leuchte des HERRN ist der Geist des Menschen; sie durchforscht alle Kammern des Leibes.
+PRO 20:28 Güte und Wahrheit behüten den König, und sein Thron besteht durch Güte.
+PRO 20:29 Der Jünglinge Stärke ist ihr Ruhm, und graues Haar ist der Schmuck der Alten.
+PRO 20:30 Schläge, die Striemen machen, reinigen vom Bösen, und ernste Schläge treffen das Innerste des Leibes.
+PRO 21:1 Das Herz des Königs ist in der Hand des HERRN wie Wasserbäche; er lenkt es, wohin er will.
+PRO 21:2 Jedem erscheint sein Weg recht; aber der HERR prüft die Herzen.
+PRO 21:3 Gerechtigkeit und Recht zu üben ist dem HERRN lieber als Opfer.
+PRO 21:4 Hochmütige Augen und ein stolzes Herz, die Leuchte der Gottlosen, sind Sünde.
+PRO 21:5 Die Pläne eines Fleißigen führen zum Überfluss; wer aber übereilt handelt, dem wird es mangeln.
+PRO 21:6 Wer Schätze sammelt mit Lügen, der geht in die Irre und gehört zu denen, die den Tod suchen.
+PRO 21:7 Die Gewalttat der Gottlosen wird sie selbst erschrecken; denn sie wollten nicht tun, was recht war.
+PRO 21:8 Wer mit Schuld beladen ist, geht krumme Wege; wer aber rein ist, dessen Werk ist recht.
+PRO 21:9 Besser im Winkel auf dem Dach wohnen als bei einer zänkischen Frau in einem gemeinsamen Haus.
+PRO 21:10 Die Seele des Gottlosen begehrt Böses und gönnt seinem Nächsten nichts.
+PRO 21:11 Wenn der Spötter bestraft wird, werden die Unverständigen weise; und wenn man einen Weisen unterweist, so gewinnt er Einsicht.
+PRO 21:12 Der Gerechte achtet klug auf das Haus des Gottlosen; die Gottlosen aber sinnen nur darauf, Schaden zu tun.
+PRO 21:13 Wer seine Ohren verstopft vor dem Schreien des Armen, der wird auch selbst rufen und nicht erhört werden.
+PRO 21:14 Eine heimliche Gabe stillt den Zorn, und ein Geschenk im Gewand den heftigen Grimm.
+PRO 21:15 Für den Gerechten ist es eine Freude, zu tun, was recht ist, für die Übeltäter aber ein Schrecken.
+PRO 21:16 Ein Mensch, der vom Weg der Klugheit abirrt, wird in der Gemeinde der Toten bleiben.
+PRO 21:17 Wer gern im Genuss lebt, dem wird es mangeln; und wer Wein und Öl liebt, wird nicht reich.
+PRO 21:18 Der Gottlose muss als Lösegeld für den Gerechten gegeben werden und der Verächter für die Frommen.
+PRO 21:19 Besser im öden Land wohnen als bei einer zänkischen und zornigen Frau.
+PRO 21:20 Im Haus des Weisen ist ein kostbarer Schatz und Öl; aber ein Tor verschlingt es.
+PRO 21:21 Wer der Gerechtigkeit und Güte nachjagt, der findet Leben, Gerechtigkeit und Ehre.
+PRO 21:22 Ein Weiser erobert die Stadt der Starken und stürzt die Macht, auf die sie sich verlässt.
+PRO 21:23 Wer seinen Mund und seine Zunge bewahrt, der bewahrt seine Seele vor Angst.
+PRO 21:24 Wer stolz und vermessen ist, heißt ein Spötter; er handelt in maßlosem Zorn.
+PRO 21:25 Der Faule stirbt über seinem Wünschen; denn seine Hände wollen nichts tun.
+PRO 21:26 Den ganzen Tag begehrt er; aber der Gerechte gibt und hält nichts zurück.
+PRO 21:27 Das Opfer der Gottlosen ist ein Gräuel; denn es wird in Sünde dargebracht.
+PRO 21:28 Ein lügnerischer Zeuge wird umkommen; wer aber auf sich hören lässt, den lässt man auch immer wieder reden.
+PRO 21:29 Der Gottlose geht mit dem Kopf durch die Wand; wer aber aufrichtig ist, dessen Weg wird bestehen.
+PRO 21:30 Keine Weisheit, kein Verstand, kein Rat besteht gegen den HERRN.
+PRO 21:31 Rosse werden für den Tag der Schlacht gerüstet; aber der Sieg kommt vom HERRN.
+PRO 22:1 Ein guter Ruf ist kostbarer als großer Reichtum, und Ansehen besser als Silber und Gold.
+PRO 22:2 Reiche und Arme begegnen einander; der HERR hat sie alle gemacht.
+PRO 22:3 Der Kluge sieht das Unglück und verbirgt sich; die Unverständigen gehen hindurch und tragen Schaden davon.
+PRO 22:4 Der Lohn der Demut und der Furcht des HERRN ist Reichtum, Ehre und Leben.
+PRO 22:5 Stacheln und Schlingen liegen auf dem Weg des Verkehrten; wer sich aber davon fernhält, bewahrt sein Leben.
+PRO 22:6 Gewöhne einen Knaben an seinen Weg, so lässt er nicht davon ab, auch wenn er alt wird.
+PRO 22:7 Der Reiche herrscht über die Armen, und wer borgt, ist des Gläubigers Knecht.
+PRO 22:8 Wer Unrecht sät, wird Mühsal ernten und durch die Rute seiner Bosheit umkommen.
+PRO 22:9 Wer ein gütiges Auge hat, wird gesegnet; denn er gibt von seinem Brot den Armen.
+PRO 22:10 Treibe den Spötter hinaus, so weicht der Streit, und Hader und Schmähung hören auf.
+PRO 22:11 Wer ein treues Herz und freundliche Rede hat, dessen Freund ist der König.
+PRO 22:12 Die Augen des HERRN behüten die Erkenntnis; aber die Worte des Treulosen verkehrt er.
+PRO 22:13 Der Faule spricht: Draußen ist ein Löwe, ich könnte auf der Gasse erwürgt werden.
+PRO 22:14 Der Mund fremder Frauen ist eine tiefe Grube; wem der HERR zürnt, der fällt hinein.
+PRO 22:15 Torheit steckt im Herzen des Knaben; aber die Rute der Zucht treibt sie von ihm fern.
+PRO 22:16 Wer dem Armen Unrecht tut, um seinen Besitz zu mehren, der wird einem Reichen geben und Mangel leiden.
+PRO 22:17 Neige deine Ohren und höre die Worte der Weisen, und nimm meine Lehre zu Herzen.
+PRO 22:18 Denn es wird dir wohltun, wenn du sie im Sinn behältst und sie allesamt auf deinen Lippen bereit sind.
+PRO 22:19 Damit deine Hoffnung auf dem HERRN ruhe, erinnere ich dich heute daran, dir zum Guten.
+PRO 22:20 Habe ich dir nicht vielfältig aufgeschrieben, mit Rat und Lehren,
+PRO 22:21 um dir einen sicheren Grund der Wahrheit zu zeigen, damit du recht antworten kannst denen, die dich senden?
+PRO 22:22 Beraube den Armen nicht, weil er arm ist, und unterdrücke den Elenden nicht im Tor.
+PRO 22:23 Denn der HERR wird ihre Sache führen und ihre Unterdrücker unterdrücken.
+PRO 22:24 Geselle dich nicht zum Zornigen und halte dich nicht zu einem grimmigen Mann,
+PRO 22:25 damit du nicht seinen Weg lernst und deiner Seele Schaden nimmst.
+PRO 22:26 Sei nicht unter denen, die sich per Handschlag verpflichten und für Schulden Bürge werden;
+PRO 22:27 denn wenn du nichts hast, um zu bezahlen, wird man dir das Bett unter dir wegnehmen.
+PRO 22:28 Verrücke nicht die uralten Grenzen, die deine Väter gesetzt haben.
+PRO 22:29 Siehst du einen Mann, der tüchtig ist in seinem Geschäft, der wird vor Königen stehen und nicht vor Unedlen stehen.
+PRO 23:1 Wenn du mit einem Herrn zu Tisch sitzt und isst, so achte genau darauf, wen du vor dir hast,
+PRO 23:2 und setze dir ein Messer an die Kehle, wenn du gierig bist.
+PRO 23:3 Begehre nichts von seinen feinen Speisen; denn es ist trügerisches Brot.
+PRO 23:4 Bemühe dich nicht, reich zu werden, und lass ab von deiner eigenen Klugheit.
+PRO 23:5 Lass deine Augen nicht fliegen nach dem, was du nicht haben kannst; denn es macht sich Flügel wie ein Adler und fliegt zum Himmel.
+PRO 23:6 Iss nicht das Brot eines Neidischen und begehre nichts von seinen feinen Speisen.
+PRO 23:7 Denn wie ein Gespenst ist er im Innern; er sagt zu dir: Iss und trink!, und doch ist sein Herz nicht bei dir.
+PRO 23:8 Die Bissen, die du gegessen hast, musst du wieder ausspeien, und deine freundlichen Worte sind verloren.
+PRO 23:9 Rede nicht vor den Ohren eines Narren; denn er verachtet die Klugheit deiner Rede.
+PRO 23:10 Verrücke nicht die uralten Grenzen und gehe nicht auf den Acker der Waisen.
+PRO 23:11 Denn ihr Erlöser ist mächtig; der wird ihre Sache gegen dich führen.
+PRO 23:12 Gib dein Herz der Zucht hin und deine Ohren vernünftiger Rede.
+PRO 23:13 Lass nicht ab, den Knaben zu züchtigen; denn wenn du ihn mit der Rute schlägst, wird er nicht sterben.
+PRO 23:14 Du schlägst ihn mit der Rute, aber du rettest seine Seele vor dem Tod.
+PRO 23:15 Mein Sohn, wenn dein Herz weise ist, so freut sich auch mein Herz;
+PRO 23:16 und mein Innerstes jubelt, wenn deine Lippen reden, was recht ist.
+PRO 23:17 Dein Herz eifere nicht den Sündern nach, sondern bleibe täglich in der Furcht des HERRN.
+PRO 23:18 Denn es wird dir danach gut ergehen, und deine Hoffnung wird nicht trügen.
+PRO 23:19 Höre, mein Sohn, und sei weise, und lenke dein Herz auf den rechten Weg.
+PRO 23:20 Sei nicht unter den Trunkenbolden und Schlemmern;
+PRO 23:21 denn die Trunkenbolde und Schlemmer verarmen, und ein Schläfer muss zerrissene Kleider tragen.
+PRO 23:22 Gehorche deinem Vater, der dich gezeugt hat, und verachte deine Mutter nicht, wenn sie alt wird.
+PRO 23:23 Kaufe Wahrheit und verkaufe sie nicht, ebenso Weisheit, Zucht und Verstand.
+PRO 23:24 Der Vater eines Gerechten freut sich, und wer einen Weisen gezeugt hat, ist fröhlich darüber.
+PRO 23:25 Lass deinen Vater und deine Mutter sich freuen, und fröhlich sein, die dich geboren hat.
+PRO 23:26 Gib mir, mein Sohn, dein Herz, und lass deinen Augen meine Wege wohlgefallen.
+PRO 23:27 Denn eine Hure ist eine tiefe Grube, und eine Ehebrecherin ist ein enger Brunnen.
+PRO 23:28 Auch lauert sie wie ein Räuber, und die Treulosen unter den Menschen sammelt sie zu sich.
+PRO 23:29 Wo ist Weh? Wo ist Leid? Wo ist Zank? Wo ist Klagen? Wo sind Wunden ohne Ursache? Wo sind trübe Augen?
+PRO 23:30 Dort, wo man beim Wein sitzen bleibt und kommt, um auszutrinken, was eingeschenkt ist.
+PRO 23:31 Sieh den Wein nicht an, wie rot er ist und wie schön er im Glas steht. Er geht glatt ein;
+PRO 23:32 aber danach beißt er wie eine Schlange und sticht wie eine Otter.
+PRO 23:33 Dann werden deine Augen nach fremden Frauen sehen, und dein Herz wird verkehrte Dinge reden,
+PRO 23:34 und du wirst sein wie einer, der mitten im Meer schläft, und wie einer, der oben auf dem Mastbaum schläft.
+PRO 23:35 „Sie schlagen mich, aber es tut mir nicht weh; sie klopfen mich, aber ich fühle es nicht. Wann will ich aufwachen, dass ich weitertreibe?“
+PRO 24:1 Folge nicht bösen Menschen nach und wünsche nicht, bei ihnen zu sein;
+PRO 24:2 denn ihr Herz sinnt auf Gewalt, und ihre Lippen raten zu Unheil.
+PRO 24:3 Durch Weisheit wird ein Haus gebaut, und durch Verstand wird es erhalten.
+PRO 24:4 Durch kluges Haushalten werden die Kammern voll von allen kostbaren, lieblichen Gütern.
+PRO 24:5 Ein weiser Mann ist stark, und ein verständiger Mann hat große Kraft.
+PRO 24:6 Denn mit Rat muss man Krieg führen, und wo viele Ratgeber sind, da ist der Sieg.
+PRO 24:7 Weisheit ist dem Narren zu hoch; er darf seinen Mund im Tor nicht auftun.
+PRO 24:8 Wer sich vornimmt, Böses zu tun, den nennt man mit Recht einen Erzbösewicht.
+PRO 24:9 Das Trachten des Narren ist Sünde, und der Spötter ist den Menschen ein Gräuel.
+PRO 24:10 Wer in der Not nicht standhält, dessen Kraft ist gering.
+PRO 24:11 Rette die, die man zum Tod schleppt, und entziehe dich nicht denen, die man erwürgen will.
+PRO 24:12 Sprichst du: „Siehe, wir haben es nicht gewusst!“, meinst du nicht, der die Herzen prüft, merke es, und der auf deine Seele achtet, kenne es und vergelte dem Menschen nach seinem Werk?
+PRO 24:13 Iss, mein Sohn, Honig, denn er ist gut, und Honigseim ist süß in deinem Mund.
+PRO 24:14 So lerne die Weisheit für deine Seele. Wenn du sie findest, so wird es dir danach wohlergehen, und deine Hoffnung wird nicht zunichtewerden.
+PRO 24:15 Lauere nicht als Gottloser auf das Haus des Gerechten; zerstöre seine Ruhestätte nicht.
+PRO 24:16 Denn ein Gerechter fällt siebenmal und steht wieder auf, aber die Gottlosen versinken im Unglück.
+PRO 24:17 Freue dich nicht über den Fall deines Feindes, und dein Herz sei nicht froh über sein Unglück;
+PRO 24:18 der HERR könnte es sehen, und es könnte ihm missfallen, und er könnte seinen Zorn von ihm abwenden.
+PRO 24:19 Erzürne dich nicht über die Bösen und eifere nicht gegen die Gottlosen.
+PRO 24:20 Denn der Böse hat nichts zu hoffen, und die Leuchte der Gottlosen wird verlöschen.
+PRO 24:21 Mein Kind, fürchte den HERRN und den König und mische dich nicht unter die Aufrührer.
+PRO 24:22 Denn plötzlich wird ihr Verderben entstehen, und wer weiß, wann das Unglück der beiden kommt?
+PRO 24:23 Dies sind auch Worte von Weisen: Die Person ansehen im Gericht ist nicht gut.
+PRO 24:24 Wer zum Gottlosen spricht: „Du bist gerecht“, den verfluchen die Leute, und die Völker hassen ihn.
+PRO 24:25 Die aber strafen, denen geht es wohl, und reicher Segen kommt auf sie.
+PRO 24:26 Eine aufrichtige Antwort ist wie ein lieblicher Kuss.
+PRO 24:27 Richte draußen dein Geschäft aus und bestelle deinen Acker; danach baue dein Haus.
+PRO 24:28 Sei nicht ohne Grund Zeuge gegen deinen Nächsten und betrüge nicht mit deinem Mund.
+PRO 24:29 Sprich nicht: „Wie man mir tut, so will ich wieder tun und jedem sein Werk vergelten.“
+PRO 24:30 Ich ging am Acker des Faulen vorüber und am Weinberg des Narren;
+PRO 24:31 und siehe, da waren lauter Nesseln darauf, und er stand voller Disteln, und seine Mauer war eingefallen.
+PRO 24:32 Als ich das sah, nahm ich es mir zu Herzen, ich schaute und lernte daran.
+PRO 24:33 Du willst ein wenig schlafen und ein wenig schlummern und ein wenig die Hände zusammenlegen, um zu ruhen;
+PRO 24:34 aber deine Armut wird dir kommen wie ein Wanderer und dein Mangel wie ein gewappneter Mann.
+PRO 25:1 Dies sind auch Sprüche Salomos, die die Männer Hiskias, des Königs von Juda, zusammengetragen haben.
+PRO 25:2 Es ist Gottes Ehre, eine Sache zu verbergen; aber es ist der Könige Ehre, eine Sache zu erforschen.
+PRO 25:3 Der Himmel ist hoch und die Erde tief; aber das Herz der Könige ist unerforschlich.
+PRO 25:4 Man entferne die Schlacke vom Silber, so wird ein reines Gefäß daraus.
+PRO 25:5 Man entferne den Gottlosen vom König, so wird sein Thron durch Gerechtigkeit befestigt.
+PRO 25:6 Prahle nicht vor dem König und stelle dich nicht an den Platz der Großen.
+PRO 25:7 Denn es ist besser, dass man zu dir sagt: Komm hier herauf!, als dass du vor dem Fürsten erniedrigt wirst, so dass deine Augen es sehen müssen.
+PRO 25:8 Fahre nicht voreilig auf, um zu streiten; denn was willst du hernach tun, wenn dein Nächster dich beschämt hat?
+PRO 25:9 Führe deine Sache mit deinem Nächsten selbst, aber offenbare nicht das Geheimnis eines anderen,
+PRO 25:10 damit nicht der, der es hört, schlecht von dir redet und dein böser Ruf nie mehr weicht.
+PRO 25:11 Ein Wort, zu seiner Zeit gesprochen, ist wie goldene Äpfel in silbernen Schalen.
+PRO 25:12 Wer auf einen Weisen hört, der ihn zurechtweist, dem ist das wie ein goldener Stirnreif und ein goldenes Halsband.
+PRO 25:13 Wie die Kühle des Schnees zur Zeit der Ernte, so ist ein treuer Bote dem, der ihn gesandt hat; er erquickt die Seele seines Herrn.
+PRO 25:14 Wer viel verspricht und nicht hält, der ist wie Wolken und Wind ohne Regen.
+PRO 25:15 Durch Geduld wird ein Fürst umgestimmt, und eine sanfte Zunge bricht Härte.
+PRO 25:16 Hast du Honig gefunden, so iss davon, so viel dir genügt, damit du nicht zu satt wirst und ihn wieder ausspeist.
+PRO 25:17 Halte deinen Fuß fern vom Haus deines Nächsten, damit er deiner nicht überdrüssig wird und dir nicht gram wird.
+PRO 25:18 Wer gegen seinen Nächsten falsches Zeugnis redet, der ist wie eine Keule, ein Schwert und ein scharfer Pfeil.
+PRO 25:19 Die Hoffnung auf einen Treulosen zur Zeit der Not ist wie ein fauler Zahn und ein wankender Fuß.
+PRO 25:20 Wer einem betrübten Herzen Lieder singt, das ist, wie wenn einer am kalten Tag das Kleid ablegt, und wie Essig auf Natron.
+PRO 25:21 Hungert deinen Feind, so speise ihn mit Brot; dürstet ihn, so gib ihm Wasser zu trinken.
+PRO 25:22 Denn du wirst feurige Kohlen auf sein Haupt häufen, und der HERR wird es dir vergelten.
+PRO 25:23 Der Nordwind bringt Regen, und eine heimliche Zunge macht ein finsteres Gesicht.
+PRO 25:24 Es ist besser, in einem Winkel auf dem Dach zu wohnen, als bei einer zänkischen Frau in einem gemeinsamen Haus.
+PRO 25:25 Eine gute Botschaft aus fernen Landen ist wie kaltes Wasser für eine durstige Seele.
+PRO 25:26 Ein Gerechter, der vor einem Gottlosen wankt, ist wie ein getrübter Brunnen und eine verdorbene Quelle.
+PRO 25:27 Wer zu viel Honig isst, das ist nicht gut; und wer schwere Dinge erforscht, dem wird es zu schwer.
+PRO 25:28 Ein Mann, der seinen Geist nicht zügeln kann, ist wie eine offene Stadt ohne Mauern.
+PRO 26:1 Wie Schnee im Sommer und Regen in der Ernte, so passt dem Narren die Ehre nicht.
+PRO 26:2 Wie ein Vogel davonflattert und eine Schwalbe fliegt, so trifft ein unverdienter Fluch nicht ein.
+PRO 26:3 Dem Ross gehört eine Peitsche, dem Esel ein Zaum und dem Narren eine Rute auf den Rücken!
+PRO 26:4 Antworte dem Narren nicht nach seiner Narrheit, damit du ihm nicht selbst gleich wirst.
+PRO 26:5 Antworte aber dem Narren nach seiner Narrheit, damit er sich nicht für weise hält.
+PRO 26:6 Wer eine Angelegenheit durch einen törichten Boten ausrichten lässt, der ist wie einer, dem die Füße gelähmt sind, und er nimmt Schaden.
+PRO 26:7 Wie dem Gelähmten das Tanzen, so steht es dem Narren an, von Weisheit zu reden.
+PRO 26:8 Wer einem Narren Ehre erweist, der handelt, als würfe er einen edlen Stein auf den Rabenstein.
+PRO 26:9 Ein Spruch im Mund eines Narren ist wie ein Dornzweig, der in die Hand eines Betrunkenen sticht.
+PRO 26:10 Ein guter Meister vollbringt ein Werk recht; wer aber einen Stümper anstellt, dem wird es verdorben.
+PRO 26:11 Wie ein Hund wieder frisst, was er erbrochen hat, so ist der Narr, der seine Narrheit wiederholt.
+PRO 26:12 Wenn du einen siehst, der sich weise dünkt, so ist an einem Narren mehr Hoffnung als an ihm.
+PRO 26:13 Der Faule spricht: Ein junger Löwe ist auf dem Weg und ein Löwe auf den Gassen.
+PRO 26:14 Ein Fauler wendet sich im Bett wie die Tür in der Angel.
+PRO 26:15 Der Faule steckt seine Hand in die Schüssel, und es wird ihm zu mühsam, sie zum Mund zu führen.
+PRO 26:16 Ein Fauler hält sich für weiser als sieben, die verständig Antwort geben.
+PRO 26:17 Wer vorbeigeht und sich in fremden Streit einmischt, der ist wie einer, der einen Hund bei den Ohren packt.
+PRO 26:18 Wie ein Wahnsinniger mit Brandgeschossen und Pfeilen schießt und tötet,
+PRO 26:19 so handelt ein falscher Mensch an seinem Nächsten und spricht danach: Ich habe nur gescherzt.
+PRO 26:20 Wenn kein Holz mehr da ist, erlischt das Feuer; und wenn der Verleumder fort ist, hört der Streit auf.
+PRO 26:21 Wie Kohlen eine Glut und Holz ein Feuer, so facht ein zänkischer Mann den Streit an.
+PRO 26:22 Die Worte des Verleumders sind wie Schläge, und sie gehen durchs Herz.
+PRO 26:23 Glühende Lippen und ein böses Herz sind wie eine Tonscherbe, mit Silberschaum überzogen.
+PRO 26:24 Der Feind verstellt sich mit seiner Rede, aber in seinem Herzen ist er falsch.
+PRO 26:25 Wenn er seine Stimme freundlich macht, so glaube ihm nicht; denn sieben Gräuel sind in seinem Herzen.
+PRO 26:26 Wer den Hass heimlich hegt, um Schaden anzurichten, dessen Bosheit wird vor der Gemeinde offenbar werden.
+PRO 26:27 Wer eine Grube gräbt, der wird selbst hineinfallen; und wer einen Stein wälzt, auf den wird er zurückrollen.
+PRO 26:28 Eine falsche Zunge hasst den, der sie züchtigt; und ein heuchlerischer Mund richtet Verderben an.
+PRO 27:1 Rühme dich nicht des morgigen Tages; denn du weißt nicht, was der heutige Tag hervorbringen mag.
+PRO 27:2 Lass einen anderen dich loben und nicht deinen eigenen Mund, einen Fremden und nicht deine eigenen Lippen.
+PRO 27:3 Stein ist schwer und Sand ist eine Last; aber der Zorn des Narren ist schwerer als beide.
+PRO 27:4 Zorn ist grausam, und Grimm ist ein überflutender Strom; aber wer kann vor der Eifersucht bestehen?
+PRO 27:5 Offene Zurechtweisung ist besser als verborgene Liebe.
+PRO 27:6 Die Schläge eines Liebenden meinen es gut; aber die Küsse eines Hassers sind überreichlich.
+PRO 27:7 Eine satte Seele zertritt Honigseim; aber einer hungrigen Seele ist alles Bittere süß.
+PRO 27:8 Wie ein Vogel, der aus seinem Nest flieht, so ist ein Mann, der von seiner Stätte flieht.
+PRO 27:9 Das Herz erfreut sich an Salbe und Räucherwerk; aber die Freundschaft eines Freundes ist lieblich durch den Rat der Seele.
+PRO 27:10 Deinen Freund und den Freund deines Vaters verlass nicht, und geh nicht in das Haus deines Bruders, wenn es dir schlecht geht; denn ein Nachbar in der Nähe ist besser als ein Bruder in der Ferne.
+PRO 27:11 Sei weise, mein Sohn, so freut sich mein Herz, dann kann ich dem antworten, der mich schmäht.
+PRO 27:12 Ein Kluger sieht das Unglück und verbirgt sich; aber die Unverständigen gehen hindurch und leiden Schaden.
+PRO 27:13 Nimm dem sein Kleid, der für einen anderen Bürge geworden ist, und pfände ihn um der Fremden willen.
+PRO 27:14 Wenn einer seinen Nächsten am frühen Morgen mit lauter Stimme segnet, so wird ihm das als Fluch angerechnet.
+PRO 27:15 Ein beständiges Triefen am Tag des Regens und eine zänkische Frau werden einander gleichgeachtet.
+PRO 27:16 Wer sie aufhalten will, hält den Wind auf und will Öl mit der Hand fassen.
+PRO 27:17 Ein Eisen wetzt das andere, und ein Mann schärft den anderen.
+PRO 27:18 Wer seinen Feigenbaum pflegt, isst seine Früchte; und wer auf seinen Herrn achtet, wird geehrt.
+PRO 27:19 Wie im Wasser das Angesicht dem Angesicht entspricht, so entspricht das Herz des einen Menschen dem des anderen.
+PRO 27:20 Totenreich und Abgrund werden nie satt, und die Augen der Menschen sind ebenso unersättlich.
+PRO 27:21 Wie der Tiegel für das Silber und der Ofen für das Gold, so wird ein Mann durch den Mund dessen geprüft, der ihn lobt.
+PRO 27:22 Wenn du den Narren im Mörser zerstießest mit dem Stößel wie Grütze, so würde seine Narrheit doch nicht von ihm weichen.
+PRO 27:23 Auf deine Schafe habe acht und kümmere dich um deine Herden.
+PRO 27:24 Denn Besitz währt nicht ewig, und die Krone besteht nicht von Geschlecht zu Geschlecht.
+PRO 27:25 Das Heu ist weggeführt, und wieder zeigt sich junges Gras, und das Kraut der Berge wird gesammelt.
+PRO 27:26 Die Lämmer kleiden dich, und die Böcke geben dir den Preis für einen Acker.
+PRO 27:27 Du hast Ziegenmilch genug zu deiner Nahrung, zur Nahrung deines Hauses und zum Unterhalt deiner Mägde.
+PRO 28:1 Der Gottlose flieht, auch wenn niemand ihn jagt; der Gerechte aber ist zuversichtlich wie ein junger Löwe.
+PRO 28:2 Wegen der Sünde eines Landes gibt es viele Wechsel der Herrscher; aber durch Leute, die verständig und einsichtig sind, hat es lange Bestand.
+PRO 28:3 Ein armer Mann, der die Geringen unterdrückt, gleicht einem Platzregen, der die Frucht vernichtet.
+PRO 28:4 Wer das Gesetz verlässt, lobt den Gottlosen; wer es aber bewahrt, ist zornig auf sie.
+PRO 28:5 Böse Menschen verstehen nichts vom Recht; die aber nach dem HERRN fragen, verstehen alles.
+PRO 28:6 Besser ein Armer, der in seiner Redlichkeit lebt, als ein Reicher, der auf verkehrten Wegen geht.
+PRO 28:7 Wer das Gesetz bewahrt, ist ein verständiger Sohn; wer aber mit Verschwendern Umgang hat, bringt seinem Vater Schande.
+PRO 28:8 Wer sein Gut durch Wucher und Zins vermehrt, sammelt es für den, der sich der Armen erbarmt.
+PRO 28:9 Wer sein Ohr abwendet, das Gesetz zu hören, dessen Gebet ist ein Gräuel.
+PRO 28:10 Wer die Redlichen auf bösen Weg verführt, wird in seine eigene Grube fallen; aber die Unsträflichen werden Gutes erben.
+PRO 28:11 Ein Reicher hält sich für weise; aber ein verständiger Armer durchschaut ihn.
+PRO 28:12 Wenn die Gerechten die Oberhand haben, herrscht große Pracht; wenn aber Gottlose aufkommen, verbergen sich die Menschen.
+PRO 28:13 Wer seine Übertretungen verbirgt, dem wird es nicht gelingen; wer sie aber bekennt und lässt, wird Barmherzigkeit erlangen.
+PRO 28:14 Wohl dem Menschen, der sich allezeit fürchtet; wer aber sein Herz verhärtet, wird ins Unglück stürzen.
+PRO 28:15 Ein Gottloser, der über ein armes Volk herrscht, ist ein brüllender Löwe und ein gieriger Bär.
+PRO 28:16 Ein Fürst ohne Verstand übt viel Unrecht; wer aber die Habgier hasst, wird lange leben.
+PRO 28:17 Ein Mensch, der mit dem Blut einer Seele beladen ist, wird auf der Flucht sein bis zur Grube; niemand halte ihn auf.
+PRO 28:18 Wer redlich lebt, dem wird geholfen; wer aber auf verkehrten Wegen geht, wird plötzlich fallen.
+PRO 28:19 Wer seinen Acker bebaut, wird Brot genug haben; wer aber dem Müßiggang nachgeht, wird Armut genug haben.
+PRO 28:20 Ein treuer Mann wird reich gesegnet; wer aber eilt, reich zu werden, bleibt nicht ungestraft.
+PRO 28:21 Die Person anzusehen ist nicht gut; und mancher handelt schon um ein Stück Brot unrecht.
+PRO 28:22 Wer nach Reichtum eilt und missgünstig ist, der weiß nicht, dass Mangel über ihn kommen wird.
+PRO 28:23 Wer einen Menschen zurechtweist, wird danach mehr Gunst finden als der, der mit der Zunge schmeichelt.
+PRO 28:24 Wer seinem Vater oder seiner Mutter etwas raubt und spricht, es sei keine Sünde, der ist ein Geselle des Verderbers.
+PRO 28:25 Ein Habgieriger erregt Streit; wer aber auf den HERRN vertraut, wird gelabt.
+PRO 28:26 Wer auf sein eigenes Herz vertraut, ist ein Narr; wer aber in Weisheit geht, wird entrinnen.
+PRO 28:27 Wer dem Armen gibt, dem wird es nicht mangeln; wer aber seine Augen abwendet, auf dem liegt viel Fluch.
+PRO 28:28 Wenn die Gottlosen aufkommen, verbergen sich die Menschen; wenn sie aber umkommen, werden der Gerechten viele.
+PRO 29:1 Wer gegen Zurechtweisung halsstarrig bleibt, wird plötzlich zerbrechen, und es gibt keine Rettung.
+PRO 29:2 Wenn die Gerechten zahlreich sind, freut sich das Volk; wenn aber der Gottlose herrscht, seufzt das Volk.
+PRO 29:3 Wer die Weisheit liebt, erfreut seinen Vater; wer aber mit Huren Umgang hat, bringt sein Vermögen durch.
+PRO 29:4 Ein König richtet das Land auf durch das Recht; wer aber Geschenke eintreibt, richtet es zugrunde.
+PRO 29:5 Wer seinem Nächsten schmeichelt, der breitet ein Netz aus für seine Schritte.
+PRO 29:6 Wenn ein Böser sündigt, verstrickt er sich selbst; ein Gerechter aber jubelt und freut sich.
+PRO 29:7 Der Gerechte kennt das Anliegen der Armen; der Gottlose hat dafür kein Verständnis.
+PRO 29:8 Spötter bringen eine Stadt in Aufruhr; die Weisen aber stillen den Zorn.
+PRO 29:9 Wenn ein Weiser mit einem Narren rechtet, so mag dieser zürnen oder lachen – er findet keine Ruhe.
+PRO 29:10 Die Blutgierigen hassen den Frommen; die Gerechten aber suchen sein Wohl.
+PRO 29:11 Ein Narr lässt seinem Geist freien Lauf; ein Weiser aber hält ihn zurück.
+PRO 29:12 Wenn ein Herrscher auf Lügen hört, sind alle seine Diener gottlos.
+PRO 29:13 Arme und Reiche begegnen einander: Beiden erleuchtet der HERR die Augen.
+PRO 29:14 Ein König, der die Armen treu richtet, dessen Thron wird für immer bestehen.
+PRO 29:15 Rute und Zurechtweisung geben Weisheit; ein Knabe aber, der sich selbst überlassen bleibt, bringt seiner Mutter Schande.
+PRO 29:16 Wo viele Gottlose sind, da mehrt sich die Sünde; aber die Gerechten werden ihren Sturz erleben.
+PRO 29:17 Züchtige deinen Sohn, so wird er dir Freude machen und deiner Seele Ruhe schenken.
+PRO 29:18 Wo keine Weissagung ist, verwildert das Volk; wohl aber dem, der das Gesetz bewahrt!
+PRO 29:19 Ein Knecht lässt sich durch Worte nicht erziehen; denn obwohl er sie versteht, nimmt er sie sich doch nicht zu Herzen.
+PRO 29:20 Siehst du einen, der schnell ist mit seinen Worten – für einen Narren ist mehr Hoffnung als für ihn.
+PRO 29:21 Wenn ein Knecht von Jugend auf verwöhnt wird, so will er hernach ein Herr sein.
+PRO 29:22 Ein zorniger Mann richtet Streit an, und ein Grimmiger begeht viel Sünde.
+PRO 29:23 Die Hochmut des Menschen wird ihn stürzen; der Demütige aber wird Ehre empfangen.
+PRO 29:24 Wer mit einem Dieb teilt, hasst sein eigenes Leben: Er hört den Fluch und sagt nichts an.
+PRO 29:25 Menschenfurcht bringt zu Fall; wer aber auf den HERRN vertraut, wird beschützt.
+PRO 29:26 Viele suchen das Angesicht eines Fürsten; aber das Recht für jeden kommt vom HERRN.
+PRO 29:27 Ein ungerechter Mann ist den Gerechten ein Gräuel; und wer auf rechtem Weg geht, ist dem Gottlosen ein Gräuel.
+PRO 30:1 Dies sind die Worte Agurs, des Sohnes Jakes. Lehre und Rede des Mannes: Ich habe mich gemüht, o Gott; ich habe mich gemüht, o Gott, und musste ablassen.
+PRO 30:2 Denn ich bin der allergrößte Narr, und Menschenverstand ist nicht bei mir;
+PRO 30:3 ich habe Weisheit nicht gelernt, sodass ich den Heiligen erkennen könnte.
+PRO 30:4 Wer ist hinaufgefahren gen Himmel und herab? Wer hat den Wind in seine Hände gefasst? Wer hat die Wasser in ein Kleid gebunden? Wer hat alle Enden der Welt festgesetzt? Wie heißt er? Und wie heißt sein Sohn? Weißt du das?
+PRO 30:5 Alle Worte Gottes sind geläutert; er ist ein Schild denen, die auf ihn vertrauen.
+PRO 30:6 Füge nichts zu seinen Worten hinzu, damit er dich nicht zurechtweist und du als Lügner erfunden wirst.
+PRO 30:7 Zweierlei bitte ich von dir; das wolle mir nicht verweigern, ehe ich sterbe:
+PRO 30:8 Falschheit und Lüge lass fern von mir sein; Armut und Reichtum gib mir nicht, lass mich aber mein bescheiden zugemessenes Teil an Speise empfangen.
+PRO 30:9 Sonst könnte ich, wenn ich zu satt würde, dich verleugnen und sagen: Wer ist der HERR? Oder wenn ich zu arm würde, könnte ich stehlen und mich am Namen meines Gottes vergreifen.
+PRO 30:10 Verleumde den Knecht nicht bei seinem Herrn, damit er dir nicht flucht und du die Schuld tragen musst.
+PRO 30:11 Es gibt ein Geschlecht, das seinem Vater flucht und seine Mutter nicht segnet;
+PRO 30:12 ein Geschlecht, das sich rein dünkt und ist doch von seinem Unrat nicht gewaschen;
+PRO 30:13 ein Geschlecht, das seine Augen hoch trägt und seine Augenlider emporhält;
+PRO 30:14 ein Geschlecht, das Schwerter als Zähne hat und Messer als Backenzähne und die Elenden im Land verzehrt und die Armen unter den Menschen.
+PRO 30:15 Der Blutegel hat zwei Töchter: Gib her, gib her! Drei Dinge sind nicht zu sättigen, und das vierte spricht nicht: Es ist genug:
+PRO 30:16 das Totenreich, der verschlossene Mutterschoß, die Erde, die des Wassers nicht satt wird, und das Feuer, das nicht spricht: Es ist genug.
+PRO 30:17 Ein Auge, das den Vater verspottet und verachtet, der Mutter zu gehorchen, das müssen die Raben am Bach aushacken und die jungen Adler fressen.
+PRO 30:18 Drei Dinge sind mir zu wunderbar, und das vierte verstehe ich nicht:
+PRO 30:19 des Adlers Weg am Himmel, der Schlange Weg auf einem Felsen, des Schiffes Weg mitten im Meer und eines Mannes Weg bei einer jungen Frau.
+PRO 30:20 So ist auch der Weg der Ehebrecherin: Sie verschlingt, wischt sich den Mund und spricht: Ich habe nichts Böses getan.
+PRO 30:21 Ein Land wird durch dreierlei erschüttert, und das vierte kann es nicht ertragen:
+PRO 30:22 einen Knecht, wenn er König wird; einen Narren, wenn er zu satt ist;
+PRO 30:23 eine Verschmähte, wenn sie geheiratet wird; und eine Magd, wenn sie die Erbin ihrer Herrin wird.
+PRO 30:24 Vier sind klein auf Erden und doch klüger als die Weisen:
+PRO 30:25 die Ameisen, ein schwaches Volk, und doch schaffen sie im Sommer ihre Speise;
+PRO 30:26 die Klippdachse, ein schwaches Volk, und doch bauen sie ihr Haus in den Felsen;
+PRO 30:27 die Heuschrecken haben keinen König, und doch ziehen sie alle geordnet in Scharen aus;
+PRO 30:28 die Spinne, sie arbeitet mit ihren Händen und ist doch in der Könige Schlössern.
+PRO 30:29 Dreierlei haben einen stattlichen Gang, und das vierte schreitet wohl einher:
+PRO 30:30 der Löwe, mächtig unter den Tieren, der vor niemandem umkehrt;
+PRO 30:31 ein Windhund mit gutem Hüftbau, und ein Widder, und ein König, gegen den sich niemand erheben darf.
+PRO 30:32 Bist du ein Narr gewesen und hast dich zu hoch erhoben und Böses im Sinn gehabt, so lege die Hand auf den Mund.
+PRO 30:33 Wenn man Milch stößt, macht man Butter daraus; und wer die Nase hart schnäuzt, presst Blut heraus; und wer den Zorn reizt, presst Streit heraus.
+PRO 31:1 Dies sind die Worte des Königs Lamuel, die Lehre, die seine Mutter ihn lehrte.
+PRO 31:2 Ach, mein Auserwählter, ach, du Sohn meines Leibes, ach, mein ersehnter Sohn,
+PRO 31:3 gib den Frauen nicht deine Kraft, und geh nicht die Wege, auf denen die Könige zugrunde gehen!
+PRO 31:4 O nicht den Königen, Lamuel, nicht den Königen ziemt es, Wein zu trinken, noch den Fürsten, starkes Getränk zu begehren!
+PRO 31:5 Sie könnten trinken und das Recht vergessen und die Sache aller Elenden verdrehen.
+PRO 31:6 Gebt starkes Getränk denen, die am Umkommen sind, und Wein den betrübten Seelen,
+PRO 31:7 dass sie trinken und ihres Elends vergessen und ihres Unglücks nicht mehr gedenken.
+PRO 31:8 Tu deinen Mund auf für die Stummen und für die Sache all derer, die verlassen sind.
+PRO 31:9 Tu deinen Mund auf und richte gerecht, und schaffe Recht dem Elenden und Armen.
+PRO 31:10 Wem eine tüchtige Frau beschert ist, die ist weit kostbarer als die köstlichsten Perlen.
+PRO 31:11 Das Herz ihres Mannes darf sich auf sie verlassen, und an Nahrung wird es ihm nicht fehlen.
+PRO 31:12 Sie tut ihm Gutes und nichts Böses, solange sie lebt.
+PRO 31:13 Sie geht mit Wolle und Flachs um und arbeitet gern mit ihren Händen.
+PRO 31:14 Sie gleicht einem Kaufmannsschiff, das seine Nahrung aus der Ferne bringt.
+PRO 31:15 Sie steht auf, noch ehe es Tag wird, und gibt Speise ihrem Haus und ihren Mägden ihr Teil.
+PRO 31:16 Sie sinnt auf einen Acker und kauft ihn und pflanzt einen Weinberg von den Früchten ihrer Hände.
+PRO 31:17 Sie gürtet ihre Lenden mit Kraft und stärkt ihre Arme.
+PRO 31:18 Sie merkt, dass ihr Erwerb gut ist; ihre Leuchte erlischt auch des Nachts nicht.
+PRO 31:19 Sie streckt ihre Hand nach dem Spinnrocken aus, und ihre Finger fassen die Spindel.
+PRO 31:20 Sie breitet ihre Hände aus zu dem Armen und reicht ihre Hand dem Bedürftigen.
+PRO 31:21 Sie fürchtet für ihr Haus den Schnee nicht; denn ihr ganzes Haus hat doppelte Kleider.
+PRO 31:22 Sie macht sich selbst Decken; feines Leinen und Purpur sind ihr Gewand.
+PRO 31:23 Ihr Mann ist bekannt in den Toren, wenn er bei den Ältesten des Landes sitzt.
+PRO 31:24 Sie macht ein Untergewand und verkauft es; einen Gürtel gibt sie dem Händler.
+PRO 31:25 Kraft und Anmut sind ihr Gewand, und sie lacht des kommenden Tages.
+PRO 31:26 Sie öffnet ihren Mund mit Weisheit, und auf ihrer Zunge ist freundliche Lehre.
+PRO 31:27 Sie achtet darauf, wie es in ihrem Haus zugeht, und isst ihr Brot nicht mit Faulheit.
+PRO 31:28 Ihre Söhne stehen auf und preisen sie glücklich; ihr Mann lobt sie:
+PRO 31:29 „Viele Töchter verhalten sich tüchtig; du aber übertriffst sie alle.“
+PRO 31:30 Lieblich und schön zu sein ist nichts; eine Frau, die den HERRN fürchtet, soll man loben.
+PRO 31:31 Sie wird gerühmt werden für die Früchte ihrer Hände, und ihre Werke werden sie loben in den Toren.

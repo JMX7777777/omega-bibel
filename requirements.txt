@@ -1,0 +1,3 @@
+pywebview
+pysword==0.2.8
+pytest
