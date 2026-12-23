@@ -10,10 +10,10 @@ import server    # noqa: E402
 
 def main():
     import webview
-    try:
+    try:                                   # Daten aus Walter einmal übernehmen – Fehler dürfen den Start nie verhindern
         import uebernahme
         uebernahme.einmal()
-    except ImportError:
+    except Exception:                      # noqa: BLE001
         pass
     srv, url = server.starten()
     webview.create_window("Omega-Bibel", url, width=1100, height=900)
