@@ -7,6 +7,7 @@ Notizen oder Lektionen.
 import hashlib
 import json
 import secrets
+import socket
 import threading
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -19,6 +20,7 @@ import module
 import schule
 
 HIER = Path(__file__).resolve().parent
+WUNSCH_PORT = 47616                  # fester Port: localStorage (Einstellungen) gilt je Port – so bleibt es beim nächsten Start
 MAX_ANFRAGE = 20 * 1024 * 1024      # eingefügte Übersetzungen und Lektionen sind groß, aber nie 20 MB
 _SPERRE = threading.Lock()
 
@@ -65,13 +67,18 @@ def _fassungen():
     return [[k, v["titel"], v["gruppe"]] for k, v in bibel.FASSUNGEN.items() if k != "walter" or hat_omega]
 
 
+def _parallel_fassungen(ue):
+    """Omega, Menge, Luther (vollständig) und – falls anders – die gerade gewählte Bibel."""
+    da = {f[0] for f in _fassungen()}
+    return [u for u in dict.fromkeys(("walter", "menge", "luther", ue)) if u in da]
+
+
 AKTIONEN = {
     "bibel_inhalt": lambda d: {"buecher": bibel.inhalt(_ue(d)), "uebersetzung": _ue(d), "fassungen": _fassungen()},
     "bibel_kapitel": _kapitel,
     "bibel_springen": lambda d: bibel.springen(_s(d, "text")) or {"error": "Diese Stelle kenne ich nicht."},
     "bibel_querverweise": lambda d: {"verweise": bibel.querverweise(_s(d, "code"), _i(d, "kapitel"), _i(d, "vers"), _ue(d))},
-    "bibel_parallel": lambda d: bibel.parallel(_s(d, "code"), _i(d, "kapitel"), _ue(d),
-                                               [k for k, _ in _fassungen()][:6]),
+    "bibel_parallel": lambda d: bibel.parallel(_s(d, "code"), _i(d, "kapitel"), _ue(d), _parallel_fassungen(_ue(d))),
     "bibel_grundtext": lambda d: bibel.grundtext(_s(d, "code"), _i(d, "kapitel"), _i(d, "vers"), _ue(d)),
     "bibel_lexikon": lambda d: bibel.lexikon(_s(d, "strong"), _ue(d), _i(d, "anzahl", 60)),
     "bibel_lexsuche": lambda d: {"treffer": bibliothek.suche(_s(d, "text"))},
@@ -132,10 +139,14 @@ def _handler(eintritte, sitzungen):
             except (ConnectionAbortedError, ConnectionResetError, BrokenPipeError):
                 pass
 
+        def _cookie_name(self):
+            # Cookies gelten für alle Ports von 127.0.0.1 -> Name je Port, sonst überschreibt ein zweites Fenster das erste
+            return f"omega_sitzung_{self.server.server_address[1]}"
+
         def _angemeldet(self):
             for teil in (self.headers.get("Cookie") or "").split(";"):
                 k, _, v = teil.strip().partition("=")
-                if k == "omega_sitzung" and v and sitzungen.get(_h(v), 0) > time.time():
+                if k == self._cookie_name() and v and sitzungen.get(_h(v), 0) > time.time():
                     return True
             return False
 
@@ -150,7 +161,7 @@ def _handler(eintritte, sitzungen):
                 token = secrets.token_urlsafe(32)
                 sitzungen[_h(token)] = time.time() + 12 * 3600
                 return self._antwort(302, b"", "text/plain", {"Location": "/", "Set-Cookie":
-                                     f"omega_sitzung={token}; Path=/; Max-Age={12 * 3600}; HttpOnly; SameSite=Strict"})
+                                     f"{self._cookie_name()}={token}; Path=/; Max-Age={12 * 3600}; HttpOnly; SameSite=Strict"})
             if not self._angemeldet():
                 return self._antwort(401, {"error": "Bitte die Omega-Bibel über das Startmenü öffnen."})
             if pfad in DATEIEN:
@@ -188,10 +199,23 @@ def _handler(eintritte, sitzungen):
     return Handler
 
 
+class _Server(ThreadingHTTPServer):
+    allow_reuse_address = False                   # unter Windows hieße True: zwei Server auf demselben Port
+    daemon_threads = True
+
+    def server_bind(self):
+        if hasattr(socket, "SO_EXCLUSIVEADDRUSE"):
+            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        super().server_bind()
+
+
 def starten():
     """Server auf 127.0.0.1 mit freiem Port starten -> (server, Einmal-Adresse fürs Fenster)."""
     eintritte, sitzungen = {}, {}
-    srv = ThreadingHTTPServer(("127.0.0.1", 0), _handler(eintritte, sitzungen))
+    try:
+        srv = _Server(("127.0.0.1", WUNSCH_PORT), _handler(eintritte, sitzungen))
+    except OSError:                               # schon belegt (zweites Fenster) -> irgendein freier Port
+        srv = _Server(("127.0.0.1", 0), _handler(eintritte, sitzungen))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     t = secrets.token_urlsafe(32)
     eintritte[_h(t)] = time.time() + 60

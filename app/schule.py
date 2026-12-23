@@ -217,17 +217,83 @@ def lektion_vorlage(eingabe, zielgruppe="Erwachsene in der Bibelschule", dauer=6
                     f"{mat or '(kein Material gefunden – nutze dein Bibelwissen)'}"}
 
 
+MAX_EINFUEGEN = 300_000      # eine Lektion ist meist 10–30 000 Zeichen; mehr ist kein KI-Text mehr
+
+# Aufbau einer Lektion: Antworten fremder KIs (ChatGPT, Gemini …) weichen oft davon ab -> einmal aufräumen
+_TEXTE = ("titel", "bibelstelle", "ziel", "merkvers", "einstieg", "hintergrund", "meine_notizen")
+_LISTEN = ("anwendung",)
+_TABELLEN = {"zeitplan": ("minuten", "teil"), "abschnitte": ("ueberschrift", "stellen", "erklaerung"),
+             "querverweise": ("stelle", "warum"), "gespraech": ("frage", "hinweis"), "wiederholung": ("frage", "antwort"),
+             "grundtext": ("wort", "strong", "bedeutung", "erklaerung"), "folien": ("titel", "punkte", "stelle")}
+
+
+def _text(v):
+    if v is None:
+        return ""
+    if isinstance(v, (list, tuple)):
+        return " ".join(_text(x) for x in v if x is not None).strip()
+    if isinstance(v, dict):
+        return " ".join(_text(x) for x in v.values()).strip()
+    return str(v)
+
+
+def _textliste(v):
+    if v is None:
+        return []
+    if not isinstance(v, (list, tuple)):
+        v = [v]
+    return [t for t in (_text(x) for x in v) if t]
+
+
+def _aufraeumen(lek):
+    """Felder in die erwartete Form bringen: Texte als Text, Listen als Listen, Tabellen als Listen von Einträgen."""
+    for k in _TEXTE:
+        if k in lek:
+            lek[k] = _text(lek[k])
+    for k in _LISTEN:
+        if k in lek:
+            lek[k] = _textliste(lek[k])
+    for k, spalten in _TABELLEN.items():
+        if k not in lek:
+            continue
+        roh = lek[k] if isinstance(lek[k], list) else [lek[k]]
+        zeilen = []
+        for e in roh:
+            if e is None:
+                continue
+            if not isinstance(e, dict):
+                e = {spalten[0]: e}
+            z = {s: _text(e.get(s)) for s in spalten}
+            z.update({str(x): _text(y) for x, y in e.items() if x not in spalten and not isinstance(y, (dict, list))})
+            if "punkte" in spalten:
+                z["punkte"] = _textliste(e.get("punkte"))
+            if "minuten" in spalten:
+                try:
+                    z["minuten"] = int(float(str(e.get("minuten") or 0).replace(",", ".")))
+                except ValueError:
+                    z["minuten"] = 0
+            zeilen.append(z)
+        lek[k] = zeilen
+    if "arbeitsblatt" in lek:
+        ab = lek["arbeitsblatt"] if isinstance(lek["arbeitsblatt"], dict) else {"lueckentext": lek["arbeitsblatt"]}
+        lek["arbeitsblatt"] = {"lueckentext": _text(ab.get("lueckentext")), "loesungen": _textliste(ab.get("loesungen")),
+                               "aufgaben": _textliste(ab.get("aufgaben"))}
+    return lek
+
+
 def _lektion_aus(text):
     text = (text or "").strip()
     if not text:
         return None, {"error": "Bitte zuerst die Antwort deiner KI einfügen."}
+    if len(text) > MAX_EINFUEGEN:
+        return None, {"error": "Der eingefügte Text ist viel zu lang für eine Lektion – bitte nur die Antwort der KI einfügen."}
     try:
         lek = _json_aus(text)
     except ValueError:
         return None, {"error": "In der eingefügten Antwort steht keine Lektion (JSON). Bitte die ganze Antwort der KI einfügen."}
-    if not isinstance(lek, dict) or not lek.get("titel"):
+    if not isinstance(lek, dict) or not _text(lek.get("titel")).strip():
         return None, {"error": "Die eingefügte Lektion hat keinen Titel – bitte die ganze Antwort der KI einfügen."}
-    return lek, None
+    return _aufraeumen(lek), None
 
 
 def lektion_einfuegen(text, eingabe="", zielgruppe="", dauer=60):
@@ -285,6 +351,7 @@ def lektion_speichern(lek_id, neu):
         return {"error": "Ungültige Lektion."}
     alt = json.loads(p.read_text(encoding="utf-8"))
     _alte_fassung(p)
+    neu = _aufraeumen(dict(neu))
     for k in FELDER:
         if k in neu:
             alt[k] = neu[k]
@@ -533,10 +600,7 @@ def _tag_text(tag):
 
 
 def _plan_laden():
-    try:
-        return json.loads(PLAN_DATEI.read_text(encoding="utf-8"))
-    except Exception:
-        return {}
+    return orte.json_lesen(PLAN_DATEI, {})
 
 
 def _plan_speichern(d):

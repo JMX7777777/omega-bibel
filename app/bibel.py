@@ -347,11 +347,7 @@ _SPERRE = __import__("threading").Lock()
 
 
 def _json_laden(datei):
-    import json
-    try:
-        return json.loads(Path(datei).read_text(encoding="utf-8"))
-    except Exception:
-        return []
+    return orte.json_lesen(datei, [])
 
 
 def _json_speichern(datei, daten):

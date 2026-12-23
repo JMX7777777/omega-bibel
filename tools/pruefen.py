@@ -4,6 +4,7 @@ Aufruf:  python tools/pruefen.py   -> Exit 0 = alles frei, Exit 1 = Funde (werde
 """
 import fnmatch
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -12,7 +13,9 @@ FREI = ("gemeinfrei", "public domain", "cc0", "cc by 4.0", "cc by-sa 4.0", "cc b
 
 def _frei(lizenz):
     l = lizenz.lower()
-    return any(l.startswith(f) for f in FREI) and "nc" not in l.replace("cc0", "").split() and "nicht-kommerziell" not in l
+    if re.search(r"\b(nc|nd)\b|non-?commercial|nicht[- ]?kommerziell|no ?deriv|copyright", l):   # "-" zählt als Grenze
+        return False
+    return any(l.startswith(f) for f in FREI)
 
 
 def unbekannte_dateien(wurzel):

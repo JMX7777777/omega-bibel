@@ -55,7 +55,7 @@ def test_seite_wird_ausgeliefert():
         r = c.getresponse()
         assert r.status == 200 and r.getheader("Content-Type").startswith("text/html") and b"Omega-Bibel" in r.read()
     finally:
-        srv.shutdown()
+        srv.shutdown(); srv.server_close()
 
 
 def test_seite_hat_zusatzmodule():

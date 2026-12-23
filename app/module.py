@@ -5,6 +5,7 @@ NICHT Teil der Omega-Bibel. Der Nutzer lädt sie selbst bei CrossWire, nachdem e
 Gespeichert wird nur im eigenen Nutzer-Ordner: %LOCALAPPDATA%\\OmegaBibel\\module\\<id>\\
 """
 import gzip
+import http.client
 import io
 import json
 import re
@@ -14,6 +15,7 @@ import threading
 import urllib.error
 import urllib.request
 import zipfile
+import zlib
 from pathlib import Path
 
 import bibel
@@ -135,6 +137,12 @@ def holen(mod_id, bestaetigt):
         return {"error": "Bitte Lizenz bestätigen: nur für den persönlichen Gebrauch."}
     try:
         daten = _herunterladen(mod_id)
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return {"error": "Dieses Modul gibt es bei CrossWire nicht mehr (umbenannt oder entfernt)."}
+        return {"error": f"CrossWire antwortet gerade nicht richtig (Fehler {e.code}) – später noch einmal versuchen."}
+    except http.client.HTTPException:
+        return {"error": "Der Download wurde abgebrochen – bitte noch einmal versuchen."}
     except (urllib.error.URLError, OSError, TimeoutError):
         return {"error": "Keine Verbindung zu CrossWire – später noch einmal versuchen."}
     basis = _ordner()
@@ -146,7 +154,7 @@ def holen(mod_id, bestaetigt):
         try:
             zipfile.ZipFile(io.BytesIO(daten)).extractall(tmp)
             conf = sword.conf_lesen(next((tmp / "mods.d").glob("*.conf")))
-        except (zipfile.BadZipFile, StopIteration, OSError):
+        except (zipfile.BadZipFile, StopIteration, OSError, zlib.error, EOFError):
             return {"error": "Der Download war unvollständig – bitte noch einmal versuchen."}
         if conf.get("DistributionLicense", "").strip() != m["lizenz"]:
             return {"error": f"Die Lizenz bei CrossWire hat sich geändert („{conf.get('DistributionLicense')}“) – nicht geladen."}

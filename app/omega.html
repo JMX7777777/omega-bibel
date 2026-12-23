@@ -378,7 +378,11 @@ async function bbInhaltLaden() {
   $("#bbTitel").textContent = (r.fassungen.find(f => f[0] === BB.ue) || ["", ""])[1];
 }
 async function bbLese(code, kap, vers) {
-  const b = bbBuch(code); if (!b) return;
+  let b = bbBuch(code);
+  if (!b) {                                      // Buch fehlt in dieser Bibel (Teil-Bibel, z. B. nur Evangelien) -> erstes Buch
+    b = (BB.inhalt || [])[0]; if (!b) return;
+    code = b.code; kap = 1; vers = 1;
+  }
   kap = Math.max(1, Math.min(kap, b.verse.length));
   const r = await hx("bibel_kapitel", {code, kapitel: kap, uebersetzung: BB.ue});
   if (!r || r.error) { $("#bbText").textContent = (r && r.error) || "Keine Verbindung."; return; }

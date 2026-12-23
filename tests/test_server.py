@@ -22,7 +22,7 @@ def laufend():
     srv, url = server.starten()
     port = srv.server_address[1]
     yield port, url[url.index(str(port)) + len(str(port)):]
-    srv.shutdown()
+    srv.shutdown(); srv.server_close()
 
 
 def _anmelden(port, pfad):
@@ -64,8 +64,8 @@ def test_zwei_server_gleichzeitig():
             ck = _anmelden(port, url[url.index(str(port)) + len(str(port)):])
             assert _req(port, "POST", "/api/bibel_inhalt", {}, ck)[0] == 200
     finally:
-        a.shutdown()
-        b.shutdown()
+        a.shutdown(); a.server_close()
+        b.shutdown(); b.server_close()
 
 
 def test_unbekannte_aktion_404(laufend):

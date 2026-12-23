@@ -57,10 +57,7 @@ def _komm(kid):
 
 
 def _lesen(p):
-    try:
-        return json.loads(p.read_text(encoding="utf-8"))
-    except Exception:
-        return {}
+    return orte.json_lesen(p, {})
 
 
 def _de_laden():
