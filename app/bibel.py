@@ -17,7 +17,7 @@ import orte
 ORDNER = orte.INHALT / "bibel"
 DATEI = {"menge": "menge1939.txt.gz", "luther": "luther1912.txt.gz"}
 TITEL = {"menge": "Menge-Bibel 1939", "luther": "Lutherbibel 1912", "walter": "Omega-Bibel (nach Luther 1912)"}   # Name seit 22.12.2026 auf Jims Wunsch: Omega
-# Walter-Fassung (bibel_modern.py): wächst Buch für Buch, liegt in den Daten (je Buch eine .txt), nicht im Programm
+# Omega-Bibel: je Buch eine .txt in daten/bibel/omega
 OMEGA_ORDNER = ORDNER / "omega"            # Omega-Bibel (interner Schlüssel bleibt "walter")
 WALTER_ORDNER = OMEGA_ORDNER
 STANDARD = "menge"
@@ -798,7 +798,7 @@ NAME = TOOL["function"]["name"]
 
 def werkzeug(args):
     wahl = (args.get("uebersetzung") or STANDARD).lower()
-    if wahl == "omega":                      # Omega-Bibel = intern weiter "walter" (Ordner bibel_modern)
+    if wahl == "omega":                      # Omega-Bibel = intern weiter "walter"
         wahl = "walter"
     if wahl == "beide":
         return "\n\n".join(werkzeug({**args, "uebersetzung": u}) for u in ("menge", "luther"))
