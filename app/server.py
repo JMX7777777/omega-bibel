@@ -103,9 +103,7 @@ AKTIONEN = {
     "schule_aendern_einfuegen": lambda d: schule.aenderung_einfuegen(_s(d, "id"), _s(d, "text")),
 }
 
-DATEIEN = {"/": ("omega.html", "text/html; charset=utf-8"), "/ueber": ("ueber.html", "text/html; charset=utf-8"),
-           "/markdown.js": ("markdown.js", "text/javascript; charset=utf-8"),
-           "/logo.png": ("assets/omega-logo.png", "image/png")}
+DATEIEN = {"/": ("omega.html", "text/html; charset=utf-8"), "/ueber": ("ueber.html", "text/html; charset=utf-8")}
 
 
 def _handler(eintritte, sitzungen):
