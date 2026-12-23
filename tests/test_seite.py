@@ -1,0 +1,58 @@
+"""Oberfläche omega.html: ohne Walter-Reste, mit EN|DE-Schalter, gültiges JavaScript, wird ausgeliefert."""
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+import pytest
+
+SEITE = Path(__file__).resolve().parent.parent / "app" / "omega.html"
+
+
+def _text():
+    return SEITE.read_text(encoding="utf-8")
+
+
+def test_seite_ohne_walter_reste():
+    t = _text()
+    for rest in ("bibel_uebersetzen", "obAntwort", "serviceWorker", "Walter übersetzt", "/api/handy/", "fingerBestaetigen",
+                 "schule_omega", "schule_nacht", "zeigeLogin"):
+        assert rest not in t, rest
+
+
+def test_seite_hat_schalter():
+    t = _text()
+    assert 'id="bbSprache"' in t and "omega_sprache" in t and "Omega-Bibel" in t
+
+
+def test_js_syntax():
+    if not shutil.which("node"):
+        pytest.skip("node fehlt")
+    import tempfile
+    js = Path(tempfile.mkdtemp(prefix="omega-js-")) / "seite.js"     # ohne tmp_path: der war unter Windows einmal gesperrt
+    js.write_text("\n;\n".join(re.findall(r"<script>(.*?)</script>", _text(), re.S)), encoding="utf-8")
+    r = subprocess.run(["node", "--check", str(js)], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+
+
+def test_alle_aufgerufenen_aktionen_gibt_es():
+    import server
+    aufrufe = set(re.findall(r'hx\("([a-z_]+)"', _text()))
+    assert aufrufe and aufrufe <= set(server.AKTIONEN), aufrufe - set(server.AKTIONEN)
+
+
+def test_seite_wird_ausgeliefert():
+    import http.client
+    import server
+    srv, url = server.starten()
+    port = srv.server_address[1]
+    try:
+        c = http.client.HTTPConnection("127.0.0.1", port)
+        c.request("GET", url.split(str(port))[1])
+        r = c.getresponse(); r.read()
+        ck = r.getheader("Set-Cookie").split(";")[0]
+        c.request("GET", "/", headers={"Cookie": ck})
+        r = c.getresponse()
+        assert r.status == 200 and r.getheader("Content-Type").startswith("text/html") and b"Omega-Bibel" in r.read()
+    finally:
+        srv.shutdown()
