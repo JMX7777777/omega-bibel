@@ -105,4 +105,6 @@ def test_kein_claude_mehr():
     import pathlib
     for f in (pathlib.Path(__file__).resolve().parent.parent / "app").glob("*.py"):
         t = f.read_text(encoding="utf-8")
-        assert "bibel_modern" not in t and "Watson" not in t, f.name
+        assert "bibel_modern" not in t, f.name
+        if f.name != "uebernahme.py":          # nur die einmalige Übernahme darf Walters Datenordner kennen
+            assert "Watson" not in t, f.name

@@ -61,3 +61,13 @@ def test_seite_wird_ausgeliefert():
 def test_seite_hat_zusatzmodule():
     t = _text()
     assert 'data-r="module"' in t and "module_holen" in t and "bestaetigt" in t and "r.kautz" in t
+
+
+def test_ueber_im_selben_fenster():
+    # ein neues Fenster (target=_blank) hätte kein Sitzungs-Cookie -> 401
+    assert 'target="_blank"' not in _text()
+    assert 'href="/"' in (SEITE.parent / "ueber.html").read_text(encoding="utf-8")
+
+
+def test_keine_popup_fenster():
+    assert "window.open" not in _text()

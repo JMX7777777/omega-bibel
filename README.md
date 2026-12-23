@@ -12,8 +12,13 @@ Eine freie Bibel-App für Windows, die **offline** läuft und **kein Konto** bra
 
 ## Installieren
 
-1. Python 3.12 installieren (python.org).
-2. `installer\installieren.ps1` ausführen. Danach steht „Omega-Bibel“ im Startmenü.
+1. `OmegaBibel-Setup-<Version>.zip` herunterladen und entpacken.
+2. `Installieren.cmd` doppelklicken. Python und alles Nötige werden selbst geladen (einmalig, Internet nötig,
+   keine Administrator-Rechte). Danach steht „Omega-Bibel“ im Startmenü.
+
+Entfernen: Einstellungen → Apps → Omega-Bibel. Deine Notizen, Markierungen und Lektionen bleiben dabei erhalten.
+
+Das Installationspaket baut `installer\bauen.ps1` (prüft vorher mit `tools\pruefen.py` alle Lizenzen).
 
 Zum Ausprobieren ohne Installation: `python -m venv .venv`, `.venv\Scripts\pip install -r requirements.txt`,
 `.venv\Scripts\python omega.py`.

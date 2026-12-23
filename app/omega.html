@@ -321,7 +321,7 @@ input[type=checkbox]{width:22px!important;height:22px;accent-color:var(--accent)
 </head>
 <body>
 <div id="bibelSeite">
-  <header><span style="font-size:26px;font-weight:700;color:var(--accent2,#8ab4ff);width:34px;text-align:center">Ω</span><b>Omega-Bibel<small id="bbTitel">…</small></b><a id="bbUeber" href="/ueber" target="_blank" class="ghost small" title="Quellen und Lizenzen">ⓘ</a></header>
+  <header><span style="font-size:26px;font-weight:700;color:var(--accent2,#8ab4ff);width:34px;text-align:center">Ω</span><b>Omega-Bibel<small id="bbTitel">…</small></b><a id="bbUeber" href="/ueber" class="ghost small" title="Quellen und Lizenzen">ⓘ</a></header>
   <div id="bbLeiste">
     <button class="ghost pfeil" id="bbZurueck" title="Voriges Kapitel">‹</button>
     <button id="bbOrt" title="Buch, Kapitel und Vers wählen">…</button>
@@ -632,12 +632,19 @@ function toast(text) {                       // kurzer Hinweis unten (verschwind
 }
 // Stufe 4: Bibelschule – Lektionen (Lehrer-Seite, Arbeitsblatt, Folien) und Lesepläne
 function skOeffnen(aktion, daten) {
-  const w = window.open("", "_blank");            // sofort öffnen (sonst blockt das Handy das Fenster)
-  if (w) w.document.write('<p style="font:16px system-ui;padding:20px">Die Seite wird gebaut …</p>');
+  // In der App gibt es keine Pop-up-Fenster: Lektion, Arbeitsblatt und Folien in einer Ansicht über der Bibel zeigen
   hx(aktion, daten).then(r => {
-    if (!r || r.error) { if (w) w.close(); toast((r && r.error) || "Keine Verbindung."); return; }
-    const url = URL.createObjectURL(new Blob([r.html], {type: "text/html"}));
-    if (w) w.location.href = url; else location.href = url;
+    if (!r || r.error) { toast((r && r.error) || "Keine Verbindung."); return; }
+    let o = document.getElementById("skAnsicht");
+    if (!o) {
+      o = document.createElement("div"); o.id = "skAnsicht";
+      o.style.cssText = "position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;background:#fff";
+      o.innerHTML = '<div style="display:flex;gap:8px;padding:8px;background:#1d212b"><button id="skDrucken">🖨 Drucken</button><button id="skZu" class="ghost">Schließen</button></div><iframe style="flex:1;border:0;background:#fff"></iframe>';
+      document.body.appendChild(o);
+      o.querySelector("#skZu").onclick = () => { o.style.display = "none"; };
+      o.querySelector("#skDrucken").onclick = () => o.querySelector("iframe").contentWindow.print();
+    }
+    o.querySelector("iframe").srcdoc = r.html; o.style.display = "flex";
   });
 }
 function skHerunterladen(aktion, daten) {
