@@ -287,7 +287,7 @@ def _zuordnung(ue="menge"):
     if ue not in _ZUORDNUNG:
         hin, her = {}, {}
         try:
-            text = gzip.decompress((ORDNER / f"{ue}_zuordnung.txt.gz").read_bytes()).decode("utf-8")
+            text = gzip.decompress(_zdatei(ue).read_bytes()).decode("utf-8")
         except OSError:
             text = ""
         for z in text.splitlines():
@@ -309,8 +309,13 @@ def _zuordnung(ue="menge"):
     return _ZUORDNUNG[ue]
 
 
+def _zdatei(ue):
+    """Datei mit der Zuordnung zur Luther-Zählung (selbst geladene Bibeln: im eigenen Modul-Ordner)."""
+    return Path(FASSUNGEN.get(ue, {}).get("zuordnung") or ORDNER / f"{ue}_zuordnung.txt.gz")
+
+
 def _hat_zuordnung(ue):
-    return ue in DATEI and ue not in ("luther",) and (ORDNER / f"{ue}_zuordnung.txt.gz").exists()
+    return ue in DATEI and ue not in ("luther",) and _zdatei(ue).exists()
 
 
 def nach_luther(ue, code, kap, vers):
@@ -710,6 +715,24 @@ def _lex_de():
     return _LEX_DE["d"]
 
 
+ZUSATZ_LEXIKA = {}     # selbst geladene Lexika: {"kautz": Pfad zu lexikon.json.gz} (module.py trägt sie ein)
+_C_ZUSATZ = {}
+
+
+def _zusatz_lexikon(name, strong):
+    """Eintrag aus einem selbst geladenen Lexikon (Schlüssel dort fünfstellig, z. B. G0025 -> "00025")."""
+    pfad = ZUSATZ_LEXIKA.get(name)
+    m = re.match(r"G0*(\d+)", strong or "")
+    if not pfad or not m:
+        return ""
+    if name not in _C_ZUSATZ:
+        try:
+            _C_ZUSATZ[name] = json.loads(gzip.decompress(Path(pfad).read_bytes()))
+        except (OSError, ValueError):
+            _C_ZUSATZ[name] = {}
+    return _C_ZUSATZ[name].get(f"{int(m.group(1)):05d}", "")
+
+
 def lexikon(strong, ue=None, anzahl=60):
     """Ein Grundwort: Lexikon-Eintrag + Konkordanz (alle Stellen mit diesem Wort, Text in ue).
     -> {"strong", "grundform", "umschrift", "bedeutung", "englisch", "erklaerung", "anzahl", "stellen": [...]}"""
@@ -732,7 +755,7 @@ def lexikon(strong, ue=None, anzahl=60):
     return {"strong": s, "grundform": unicodedata.normalize("NFC", lex[0]), "umschrift": lex[1], "wortart": grammatik(lex[2].split(":")[-1]
             if not lex[2].startswith("H") else lex[2].replace(":", "")) if lex[2] else "",
             "bedeutung": g["de"].get(s, ""), "englisch": lex[3], "erklaerung": _lex_de().get(s) or lex[4],
-            "erklaerung_deutsch": bool(_lex_de().get(s)), "anzahl": len(alle),
+            "erklaerung_deutsch": bool(_lex_de().get(s)), "anzahl": len(alle), "kautz": _zusatz_lexikon("kautz", s),
             "stellen": stellen}
 
 

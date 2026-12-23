@@ -8,6 +8,7 @@ Deutsche Namen: bibel/namen_de.json.gz.
 """
 import gzip
 import json
+from pathlib import Path
 import os
 import re
 import threading
@@ -32,14 +33,26 @@ def _json(name):
     return _C[name]
 
 
+ZUSATZ_KOMMENTARE = {}      # vom Nutzer selbst geladene Kommentare (module.py trägt sie ein)
+
+
 def verzeichnis():
     try:
-        return json.loads((KOMM_ORDNER / "verzeichnis.json").read_text(encoding="utf-8"))
+        mit = json.loads((KOMM_ORDNER / "verzeichnis.json").read_text(encoding="utf-8"))
     except OSError:
-        return []
+        mit = []
+    return mit + [{k: v for k, v in m.items() if k != "pfad"} for m in ZUSATZ_KOMMENTARE.values()]
 
 
 def _komm(kid):
+    if kid in ZUSATZ_KOMMENTARE:
+        schluessel = f"zusatz:{kid}"
+        if schluessel not in _C:
+            try:
+                _C[schluessel] = json.loads(gzip.decompress(Path(ZUSATZ_KOMMENTARE[kid]["pfad"]).read_bytes()))
+            except (OSError, ValueError):
+                _C[schluessel] = {}
+        return _C[schluessel]
     return _json(f"kommentare/{kid}.json.gz")
 
 

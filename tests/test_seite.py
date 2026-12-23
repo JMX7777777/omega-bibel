@@ -56,3 +56,8 @@ def test_seite_wird_ausgeliefert():
         assert r.status == 200 and r.getheader("Content-Type").startswith("text/html") and b"Omega-Bibel" in r.read()
     finally:
         srv.shutdown()
+
+
+def test_seite_hat_zusatzmodule():
+    t = _text()
+    assert 'data-r="module"' in t and "module_holen" in t and "bestaetigt" in t and "r.kautz" in t

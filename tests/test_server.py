@@ -92,3 +92,12 @@ def test_zu_grosse_anfrage_413(laufend):
     c.putheader("Content-Length", str(30 * 1024 * 1024))
     c.endheaders()
     assert c.getresponse().status == 413
+
+
+def test_module_aktionen(laufend):
+    port, pfad = laufend
+    ck = _anmelden(port, pfad)
+    d = json.loads(_req(port, "POST", "/api/module_liste", {}, ck)[2])
+    assert {m["id"] for m in d["module"]} >= {"GerKingComments", "GerStrongsGreek"}
+    d = json.loads(_req(port, "POST", "/api/module_holen", {"id": "GerKingComments"}, ck)[2])
+    assert "Lizenz" in d["error"]          # ohne Bestätigung nichts laden

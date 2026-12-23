@@ -15,6 +15,7 @@ from urllib.parse import parse_qs, urlparse
 
 import bibel
 import bibliothek
+import module
 import schule
 
 HIER = Path(__file__).resolve().parent
@@ -102,6 +103,9 @@ AKTIONEN = {
                                                            _i(d, "dauer", 60)),
     "schule_aendern_vorlage": lambda d: schule.aendern_vorlage(_s(d, "id"), _s(d, "wunsch")),
     "schule_aendern_einfuegen": lambda d: schule.aenderung_einfuegen(_s(d, "id"), _s(d, "text")),
+    "module_liste": lambda d: {"module": module.liste()},
+    "module_holen": lambda d: module.holen(_s(d, "id"), d.get("bestaetigt") is True),
+    "module_entfernen": lambda d: module.entfernen(_s(d, "id")),
 }
 
 DATEIEN = {"/": ("omega.html", "text/html; charset=utf-8"), "/ueber": ("ueber.html", "text/html; charset=utf-8")}
