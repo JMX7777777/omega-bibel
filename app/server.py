@@ -18,6 +18,7 @@ import bibliothek
 import schule
 
 HIER = Path(__file__).resolve().parent
+MAX_ANFRAGE = 20 * 1024 * 1024      # eingefügte Übersetzungen und Lektionen sind groß, aber nie 20 MB
 _SPERRE = threading.Lock()
 
 
@@ -60,7 +61,7 @@ def _kapitel(d):
 
 def _fassungen():
     hat_omega = bibel.OMEGA_ORDNER.is_dir() and any(bibel.OMEGA_ORDNER.glob("*.txt"))
-    return [[k, v] for k, v in bibel.TITEL.items() if k != "walter" or hat_omega]
+    return [[k, v["titel"], v["gruppe"]] for k, v in bibel.FASSUNGEN.items() if k != "walter" or hat_omega]
 
 
 AKTIONEN = {
@@ -156,6 +157,15 @@ def _handler(eintritte, sitzungen):
             return self._antwort(404, {"error": "Nicht gefunden"})
 
         def do_POST(self):
+            # Anfrage immer erst ganz lesen: antwortet der Server vorher, bricht Windows die Verbindung sonst ab (WinError 10053)
+            try:
+                laenge = int(self.headers.get("Content-Length") or 0)
+            except ValueError:
+                laenge = 0
+            if laenge > MAX_ANFRAGE:
+                self.close_connection = True
+                return self._antwort(413, {"error": "Anfrage zu groß."})
+            roh = self.rfile.read(laenge) if laenge > 0 else b""
             if not self._angemeldet():
                 return self._antwort(401, {"error": "Bitte die Omega-Bibel über das Startmenü öffnen."})
             pfad = urlparse(self.path).path
@@ -163,8 +173,7 @@ def _handler(eintritte, sitzungen):
             if aktion not in AKTIONEN:
                 return self._antwort(404, {"error": "Unbekannte Aktion."})
             try:
-                laenge = int(self.headers.get("Content-Length") or 0)
-                d = json.loads(self.rfile.read(laenge) or b"{}") if laenge else {}
+                d = json.loads(roh or b"{}")
                 if not isinstance(d, dict):
                     d = {}
                 return self._antwort(200, AKTIONEN[aktion](d))

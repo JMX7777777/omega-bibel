@@ -15,8 +15,26 @@ from pathlib import Path
 
 import orte
 ORDNER = orte.INHALT / "bibel"
-DATEI = {"menge": "menge1939.txt.gz", "luther": "luther1912.txt.gz"}
-TITEL = {"menge": "Menge-Bibel 1939", "luther": "Lutherbibel 1912", "walter": "Omega-Bibel (nach Luther 1912)"}   # Name seit 22.12.2026 auf Jims Wunsch: Omega
+# Alle mitgelieferten Bibeln (23.12.2026: elf weitere freie deutsche Bibeln von CrossWire, tools/bibeln_holen.py).
+# Gruppen für die Auswahl: heute / klassisch / katholisch (später "selbst geladen" für Zusatz-Module).
+FASSUNGEN = {
+    "walter": {"titel": "Omega-Bibel (nach Luther 1912)", "datei": None, "gruppe": "heute"},
+    "menge": {"titel": "Menge-Bibel 1939", "datei": "menge1939.txt.gz", "gruppe": "heute"},
+    "zuercher": {"titel": "Zürcher Bibel 1931", "datei": "zuercher.txt.gz", "gruppe": "heute"},
+    "albrecht": {"titel": "Albrecht (NT und Psalmen)", "datei": "albrecht.txt.gz", "gruppe": "heute"},
+    "offenebibel": {"titel": "Offene Bibel, Studienfassung (unvollständig)", "datei": "offenebibel.txt.gz", "gruppe": "heute"},
+    "luther": {"titel": "Lutherbibel 1912", "datei": "luther1912.txt.gz", "gruppe": "klassisch"},
+    "luther1545": {"titel": "Luther 1545 (heutige Rechtschreibung)", "datei": "luther1545.txt.gz", "gruppe": "klassisch"},
+    "elb1871": {"titel": "Elberfelder 1871", "datei": "elb1871.txt.gz", "gruppe": "klassisch"},
+    "elb1905": {"titel": "Elberfelder 1905 (unrevidiert)", "datei": "elb1905.txt.gz", "gruppe": "klassisch"},
+    "textbibel": {"titel": "Textbibel 1906", "datei": "textbibel.txt.gz", "gruppe": "klassisch"},
+    "tafel": {"titel": "Tafelbibel 1911", "datei": "tafel.txt.gz", "gruppe": "klassisch"},
+    "reinhardt": {"titel": "Reinhardt (Evangelien)", "datei": "reinhardt.txt.gz", "gruppe": "klassisch"},
+    "allioli": {"titel": "Allioli 1839 (katholisch)", "datei": "allioli.txt.gz", "gruppe": "katholisch"},
+    "gruenewald": {"titel": "Grünewald 1924 (katholisch)", "datei": "gruenewald.txt.gz", "gruppe": "katholisch"},
+}
+DATEI = {k: v["datei"] for k, v in FASSUNGEN.items() if v["datei"]}
+TITEL = {k: v["titel"] for k, v in FASSUNGEN.items()}
 # Omega-Bibel: je Buch eine .txt in daten/bibel/omega
 OMEGA_ORDNER = ORDNER / "omega"            # Omega-Bibel (interner Schlüssel bleibt "walter")
 WALTER_ORDNER = OMEGA_ORDNER
@@ -264,11 +282,12 @@ def springen(text):
 _ZUORDNUNG = {}
 
 
-def _zuordnung():
-    if not _ZUORDNUNG:
+def _zuordnung(ue="menge"):
+    """Zuordnung der Fassung ue zur Luther-Zählung aus <ue>_zuordnung.txt.gz (Menge: menge_zuordnung.txt.gz)."""
+    if ue not in _ZUORDNUNG:
         hin, her = {}, {}
         try:
-            text = gzip.decompress((ORDNER / "menge_zuordnung.txt.gz").read_bytes()).decode("utf-8")
+            text = gzip.decompress((ORDNER / f"{ue}_zuordnung.txt.gz").read_bytes()).decode("utf-8")
         except OSError:
             text = ""
         for z in text.splitlines():
@@ -281,29 +300,32 @@ def _zuordnung():
             kb, vb = map(int, rb.split(":"))
             hin[(ca, ka, va)] = (cb, kb, vb)
             her.setdefault((cb, kb, vb), []).append((ca, ka, va))
-        menge = {(v["buch"], v["kapitel"], v["vers"]) for v in laden(uebersetzung="menge")} if her else set()
-        for s, liste in her.items():      # gleiche Nummer ohne Eintrag = Menge-Vers zeigt auf sich selbst
-            if s not in hin and s in menge:
+        eigene = {(v["buch"], v["kapitel"], v["vers"]) for v in laden(uebersetzung=ue)} if her else set()
+        for s, liste in her.items():      # gleiche Nummer ohne Eintrag = Vers zeigt auf sich selbst
+            if s not in hin and s in eigene:
                 liste.append(s)
             liste.sort()
-        _ZUORDNUNG["hin"], _ZUORDNUNG["her"] = hin, her
-        _ZUORDNUNG["belegt"] = set(hin)
-    return _ZUORDNUNG
+        _ZUORDNUNG[ue] = {"hin": hin, "her": her, "belegt": set(hin)}
+    return _ZUORDNUNG[ue]
+
+
+def _hat_zuordnung(ue):
+    return ue in DATEI and ue not in ("luther",) and (ORDNER / f"{ue}_zuordnung.txt.gz").exists()
 
 
 def nach_luther(ue, code, kap, vers):
     """Stelle in der Zählung von ue -> (code, kap, vers) in Luther-Zählung."""
-    if ue != "menge":
+    if not _hat_zuordnung(ue):
         return code, int(kap), int(vers)
-    return _zuordnung()["hin"].get((code, int(kap), int(vers)), (code, int(kap), int(vers)))
+    return _zuordnung(ue)["hin"].get((code, int(kap), int(vers)), (code, int(kap), int(vers)))
 
 
 def von_luther(ue, code, kap, vers):
     """Stelle in Luther-Zählung -> Liste von (code, kap, vers) in der Zählung von ue (meist genau eine)."""
     s = (code, int(kap), int(vers))
-    if ue != "menge":
+    if not _hat_zuordnung(ue):
         return [s]
-    z = _zuordnung()
+    z = _zuordnung(ue)
     if s in z["her"]:
         return z["her"][s]
     if s in z["belegt"]:          # diese Menge-Nummer ist anderswo hin verschoben -> Luther-Vers liegt woanders

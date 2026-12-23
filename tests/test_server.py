@@ -73,3 +73,22 @@ def test_unbekannte_aktion_404(laufend):
     ck = _anmelden(port, pfad)
     assert _req(port, "POST", "/api/gibtsnicht", {}, ck)[0] == 404
     assert _req(port, "POST", "/api/bibel_uebersetzen", {}, ck)[0] == 404     # Walter-Funktion gibt es hier nicht
+
+
+def test_fassungen_mit_gruppen(laufend):
+    port, pfad = laufend
+    ck = _anmelden(port, pfad)
+    d = json.loads(_req(port, "POST", "/api/bibel_inhalt", {}, ck)[2])
+    gruppen = {f[0]: f[2] for f in d["fassungen"]}
+    assert gruppen["zuercher"] == "heute" and gruppen["elb1905"] == "klassisch" and gruppen["allioli"] == "katholisch"
+
+
+def test_zu_grosse_anfrage_413(laufend):
+    port, pfad = laufend
+    ck = _anmelden(port, pfad)
+    c = http.client.HTTPConnection("127.0.0.1", port, timeout=30)
+    c.putrequest("POST", "/api/bibel_inhalt")
+    c.putheader("Cookie", ck)
+    c.putheader("Content-Length", str(30 * 1024 * 1024))
+    c.endheaders()
+    assert c.getresponse().status == 413

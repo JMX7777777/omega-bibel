@@ -371,8 +371,10 @@ async function bbInhaltLaden() {
   const r = await hx("bibel_inhalt", {uebersetzung: BB.ue});
   if (!r || r.error) { $("#bbText").textContent = (r && r.error) || "Keine Verbindung."; return; }
   BB.inhalt = r.buecher; BB.ue = r.uebersetzung;
-  const kurz = {walter: "Omega", menge: "Menge", luther: "Luther"};
-  $("#bbFassung").innerHTML = r.fassungen.map(([k, n]) => `<option value="${k}" ${k === BB.ue ? "selected" : ""}>${esc(kurz[k] || n)}</option>`).join("");
+  const kurz = {walter: "Omega", menge: "Menge", luther: "Luther 1912"}, gruppen = {heute: "Heutiges Deutsch", klassisch: "Klassisch", katholisch: "Katholisch", "selbst geladen": "Selbst geladen"};
+  const opt = ([k, n]) => `<option value="${k}" ${k === BB.ue ? "selected" : ""}>${esc(kurz[k] || n)}</option>`;
+  $("#bbFassung").innerHTML = Object.keys(gruppen).map(g => { const f = r.fassungen.filter(x => (x[2] || "heute") === g);
+    return f.length ? `<optgroup label="${gruppen[g]}">${f.map(opt).join("")}</optgroup>` : ""; }).join("");
   $("#bbTitel").textContent = (r.fassungen.find(f => f[0] === BB.ue) || ["", ""])[1];
 }
 async function bbLese(code, kap, vers) {

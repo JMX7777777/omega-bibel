@@ -11,6 +11,19 @@ Alles, was mit der Omega-Bibel ausgeliefert wird, ist **gemeinfrei** oder steht 
 | Omega-Bibel (Lutherbibel 1912 in heutigem Deutsch) | eigene Übertragung | CC BY-SA 4.0 |
 | Lutherbibel 1912 | eBible.org (`deu1912_vpl.zip`) | gemeinfrei |
 | Menge-Bibel 1939 | github.com/renehamburger/Menge-Bibel | CC0 1.0 |
+| Zürcher Bibel 1931 | CrossWire SWORD-Modul GerZurcher (crosswire.org) | gemeinfrei (laut CrossWire) |
+| Albrecht (NT und Psalmen) | CrossWire SWORD-Modul GerAlbrecht (crosswire.org) | gemeinfrei |
+| Offene Bibel, Studienfassung | CrossWire SWORD-Modul GerOffBiSt (crosswire.org) | CC BY-SA 4.0 |
+| Luther 1545 (heutige Rechtschreibung) | CrossWire SWORD-Modul GerBoLut (crosswire.org) | gemeinfrei |
+| Elberfelder 1871 | CrossWire SWORD-Modul GerElb1871 (crosswire.org) | gemeinfrei |
+| Elberfelder 1905 (unrevidiert) | CrossWire SWORD-Modul GerElb1905 (crosswire.org) | gemeinfrei |
+| Textbibel 1906 | CrossWire SWORD-Modul GerTextbibel (crosswire.org) | gemeinfrei |
+| Tafelbibel 1911 | CrossWire SWORD-Modul GerTafel (crosswire.org) | gemeinfrei |
+| Reinhardt (Evangelien) | CrossWire SWORD-Modul GerReinhardt (crosswire.org) | gemeinfrei |
+| Allioli 1839 | CrossWire SWORD-Modul GerAllioli1839 (crosswire.org) | gemeinfrei |
+| Grünewald 1924 | CrossWire SWORD-Modul GerGruenewald (crosswire.org) | gemeinfrei |
+
+Die Verszählung der CrossWire-Bibeln wurde selbst auf die Luther-Zählung abgeglichen (`tools/bibeln_holen.py`), damit Notizen und Querverweise in jeder Bibel an derselben Stelle stehen.
 
 ## Grundtext, Lexikon, Querverweise
 

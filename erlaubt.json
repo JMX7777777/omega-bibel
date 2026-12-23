@@ -1,27 +1,190 @@
 {
-  "app/daten/bibel/QUELLE.txt": {"quelle": "Eigene Arbeit (Quellenliste)", "lizenz": "Eigene Arbeit"},
-  "app/daten/bibel/luther1912.txt.gz": {"quelle": "eBible.org, Lutherbibel 1912", "lizenz": "Gemeinfrei"},
-  "app/daten/bibel/menge1939.txt.gz": {"quelle": "github.com/renehamburger/Menge-Bibel", "lizenz": "CC0 1.0"},
-  "app/daten/bibel/menge_zuordnung.txt.gz": {"quelle": "Selbst berechnet (Menge -> Luther)", "lizenz": "Eigene Arbeit"},
-  "app/daten/bibel/omega/*.txt": {"quelle": "Omega-Bibel, eigene Übertragung der Lutherbibel 1912", "lizenz": "CC BY-SA 4.0"},
-  "app/daten/bibel/jesus_omega.json": {"quelle": "Worte Jesu, übertragen aus eBible.org KJV (gemeinfrei)", "lizenz": "CC BY-SA 4.0"},
-  "app/daten/bibel/jesus_kjv.json.gz": {"quelle": "eBible.org eng-kjv2006", "lizenz": "Gemeinfrei"},
-  "app/daten/bibel/jesus_luther.json.gz": {"quelle": "Worte Jesu, übertragen aus eBible.org KJV", "lizenz": "Gemeinfrei"},
-  "app/daten/bibel/jesus_menge.json.gz": {"quelle": "Worte Jesu, übertragen aus eBible.org KJV", "lizenz": "Gemeinfrei"},
-  "app/daten/bibel/querverweise.txt.gz": {"quelle": "OpenBible.info Cross References", "lizenz": "CC BY 4.0"},
-  "app/daten/bibel/grundtext.txt.gz": {"quelle": "STEPBible-Data (Tyndale House, Cambridge)", "lizenz": "CC BY 4.0"},
-  "app/daten/bibel/lexikon.json.gz": {"quelle": "STEPBible-Data TBESH/TBESG", "lizenz": "CC BY 4.0"},
-  "app/daten/bibel/lexikon_de.json.gz": {"quelle": "Übersetzung von STEPBible-Data", "lizenz": "CC BY 4.0"},
-  "app/daten/uebersetzt/lexikon_de.json": {"quelle": "Übersetzung von STEPBible-Data", "lizenz": "CC BY 4.0"},
-  "app/daten/bibel/namen_de.json.gz": {"quelle": "Deutsche Namen zu Theographic Bible Metadata", "lizenz": "CC BY-SA 4.0"},
-  "app/daten/bibel/personen_orte.json.gz": {"quelle": "Theographic Bible Metadata (Robert Rouse), Easton 1897", "lizenz": "CC BY-SA 4.0"},
-  "app/daten/uebersetzt/bibliothek_de.json": {"quelle": "Übersetzung von Easton's Bible Dictionary aus Theographic", "lizenz": "CC BY-SA 4.0"},
-  "app/daten/bibel/karte.json.gz": {"quelle": "Natural Earth 1:10m", "lizenz": "Gemeinfrei"},
-  "app/daten/bibel/kommentare/verzeichnis.json": {"quelle": "Eigene Arbeit (Verzeichnis)", "lizenz": "Eigene Arbeit"},
-  "app/daten/bibel/kommentare/rieger.json.gz": {"quelle": "CrossWire / bible.helloao.org, Rieger", "lizenz": "Gemeinfrei"},
-  "app/daten/bibel/kommentare/mak.json.gz": {"quelle": "CrossWire / bible.helloao.org, Matthias Ansorg", "lizenz": "Gemeinfrei (laut CrossWire)"},
-  "app/daten/bibel/kommentare/matthew-henry.json.gz": {"quelle": "bible.helloao.org, Matthew Henry", "lizenz": "Gemeinfrei"},
-  "app/daten/bibel/kommentare/jamieson-fausset-brown.json.gz": {"quelle": "bible.helloao.org, Jamieson-Fausset-Brown", "lizenz": "Gemeinfrei"},
-  "app/daten/bibel/kommentare/keil-delitzsch.json.gz": {"quelle": "bible.helloao.org, Keil & Delitzsch", "lizenz": "Gemeinfrei"},
-  "app/daten/bibel/kommentare/tyndale.json.gz": {"quelle": "Tyndale Open Study Notes", "lizenz": "CC BY-SA 4.0"}
+  "app/daten/bibel/QUELLE.txt": {
+    "quelle": "Eigene Arbeit (Quellenliste)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/luther1912.txt.gz": {
+    "quelle": "eBible.org, Lutherbibel 1912",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/menge1939.txt.gz": {
+    "quelle": "github.com/renehamburger/Menge-Bibel",
+    "lizenz": "CC0 1.0"
+  },
+  "app/daten/bibel/menge_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (Menge -> Luther)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/omega/*.txt": {
+    "quelle": "Omega-Bibel, eigene Übertragung der Lutherbibel 1912",
+    "lizenz": "CC BY-SA 4.0"
+  },
+  "app/daten/bibel/jesus_omega.json": {
+    "quelle": "Worte Jesu, übertragen aus eBible.org KJV (gemeinfrei)",
+    "lizenz": "CC BY-SA 4.0"
+  },
+  "app/daten/bibel/jesus_kjv.json.gz": {
+    "quelle": "eBible.org eng-kjv2006",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/jesus_luther.json.gz": {
+    "quelle": "Worte Jesu, übertragen aus eBible.org KJV",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/jesus_menge.json.gz": {
+    "quelle": "Worte Jesu, übertragen aus eBible.org KJV",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/querverweise.txt.gz": {
+    "quelle": "OpenBible.info Cross References",
+    "lizenz": "CC BY 4.0"
+  },
+  "app/daten/bibel/grundtext.txt.gz": {
+    "quelle": "STEPBible-Data (Tyndale House, Cambridge)",
+    "lizenz": "CC BY 4.0"
+  },
+  "app/daten/bibel/lexikon.json.gz": {
+    "quelle": "STEPBible-Data TBESH/TBESG",
+    "lizenz": "CC BY 4.0"
+  },
+  "app/daten/bibel/lexikon_de.json.gz": {
+    "quelle": "Übersetzung von STEPBible-Data",
+    "lizenz": "CC BY 4.0"
+  },
+  "app/daten/uebersetzt/lexikon_de.json": {
+    "quelle": "Übersetzung von STEPBible-Data",
+    "lizenz": "CC BY 4.0"
+  },
+  "app/daten/bibel/namen_de.json.gz": {
+    "quelle": "Deutsche Namen zu Theographic Bible Metadata",
+    "lizenz": "CC BY-SA 4.0"
+  },
+  "app/daten/bibel/personen_orte.json.gz": {
+    "quelle": "Theographic Bible Metadata (Robert Rouse), Easton 1897",
+    "lizenz": "CC BY-SA 4.0"
+  },
+  "app/daten/uebersetzt/bibliothek_de.json": {
+    "quelle": "Übersetzung von Easton's Bible Dictionary aus Theographic",
+    "lizenz": "CC BY-SA 4.0"
+  },
+  "app/daten/bibel/karte.json.gz": {
+    "quelle": "Natural Earth 1:10m",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/kommentare/verzeichnis.json": {
+    "quelle": "Eigene Arbeit (Verzeichnis)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/kommentare/rieger.json.gz": {
+    "quelle": "CrossWire / bible.helloao.org, Rieger",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/kommentare/mak.json.gz": {
+    "quelle": "CrossWire / bible.helloao.org, Matthias Ansorg",
+    "lizenz": "Gemeinfrei (laut CrossWire)"
+  },
+  "app/daten/bibel/kommentare/matthew-henry.json.gz": {
+    "quelle": "bible.helloao.org, Matthew Henry",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/kommentare/jamieson-fausset-brown.json.gz": {
+    "quelle": "bible.helloao.org, Jamieson-Fausset-Brown",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/kommentare/keil-delitzsch.json.gz": {
+    "quelle": "bible.helloao.org, Keil & Delitzsch",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/kommentare/tyndale.json.gz": {
+    "quelle": "Tyndale Open Study Notes",
+    "lizenz": "CC BY-SA 4.0"
+  },
+  "app/daten/bibel/elb1871.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerElb1871",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/elb1871_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerElb1871 -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/elb1905.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerElb1905",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/elb1905_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerElb1905 -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/textbibel.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerTextbibel",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/textbibel_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerTextbibel -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/tafel.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerTafel",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/tafel_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerTafel -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/zuercher.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerZurcher",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/zuercher_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerZurcher -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/albrecht.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerAlbrecht",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/albrecht_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerAlbrecht -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/luther1545.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerBoLut",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/luther1545_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerBoLut -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/reinhardt.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerReinhardt",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/reinhardt_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerReinhardt -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/allioli.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerAllioli1839",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/allioli_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerAllioli1839 -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/gruenewald.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerGruenewald",
+    "lizenz": "Gemeinfrei"
+  },
+  "app/daten/bibel/gruenewald_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerGruenewald -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/offenebibel.txt.gz": {
+    "quelle": "CrossWire SWORD-Modul GerOffBiSt",
+    "lizenz": "CC BY-SA 4.0"
+  },
+  "app/daten/bibel/offenebibel_zuordnung.txt.gz": {
+    "quelle": "Selbst berechnet (GerOffBiSt -> Luther-Zählung)",
+    "lizenz": "Eigene Arbeit"
+  }
 }
