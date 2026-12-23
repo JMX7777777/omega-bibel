@@ -83,7 +83,7 @@ def _herkunft():
         return {}
 
 
-KOPIER_ANWEISUNG = """Übersetze den folgenden Abschnitt aus einem gemeinfreien christlichen Bibelkommentar bzw. Bibellexikon
+KOPIER_ANWEISUNG = """Übersetze den folgenden Abschnitt aus einem frei verfügbaren christlichen Bibelkommentar bzw. Bibellexikon
 treu und vollständig vom Englischen ins Deutsche.
 - Nichts weglassen, nichts hinzufügen, keine eigene Meinung.
 - Verständliches, würdiges heutiges Deutsch; Gliederung (I., 1., (1) usw.) und Absätze beibehalten.
