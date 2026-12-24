@@ -1035,7 +1035,7 @@ async function bbRegister(g) {
   });
 }
 async function bbWortSuche(text, bereich) {
-  BB.themaModus = false;
+  bbThemaAus();
   text = (text ?? $("#bbEingabe").value).trim(); if (!text) return;
   BB.vtText = text; BB.vtBereich = bereich || "";
   if (!$("#bbWahl").classList.contains("offen")) bbWahl("buch");
@@ -1056,48 +1056,55 @@ async function bbWortSuche(text, bereich) {
   g.querySelectorAll("[data-b]").forEach(k => k.onclick = () => bbWortSuche(BB.vtText, k.dataset.b));
   g.querySelectorAll("[data-t]").forEach(k => k.onclick = () => { const t = r.treffer[+k.dataset.t]; BB.wahlCode = ""; BB.zurueck = null; bbWahlZu(); bbLese(t.code, t.kap, t.vers); });
 }
+let bbThemaWarte;
+function bbThemaAus() { BB.themaModus = false; BB.thNr = (BB.thNr || 0) + 1; clearTimeout(bbThemaWarte); }
 async function bbThemaSuche(text) {
+  clearTimeout(bbThemaWarte);
   text = (text ?? $("#bbEingabe").value).trim();
   if (!$("#bbWahl").classList.contains("offen")) bbWahl("buch");
   document.querySelectorAll("#bbReiter button").forEach(x => x.classList.remove("an"));
   BB.themaModus = true;
+  const nr = BB.thNr = (BB.thNr || 0) + 1;
   const g = $("#bbGitter");
   if (!text) { g.innerHTML = '<div class="muted small">Gib oben ein Thema ein, z. B. Angst, Liebe, Müdigkeit, Trost, Einsamkeit – die passenden Bibelstellen erscheinen hier.</div>'; return; }
   const r = await hx("bibel_themen", {text});
+  if (nr !== BB.thNr || !BB.themaModus) return;            // inzwischen neue Eingabe oder Ansicht verlassen
   if (!r || r.error) { g.textContent = (r && r.error) || "Keine Verbindung."; return; }
   if (!r.themen.length) { g.innerHTML = `<div class="muted small">Zu „${esc(text)}“ kenne ich kein Thema. Versuch ein anderes Wort oder die Wortsuche 🔎.</div>`; return; }
   g.innerHTML = `<b style="text-transform:none;letter-spacing:0;color:inherit;font-size:15px">Themen zu „${esc(text)}“</b>
-    <div class="kmChips">${r.themen.map((t, i) => `<button class="ghost" data-th="${i}">${esc(t.name)} (${t.n})</button>`).join("")}</div><div id="thErg"></div>`;
+    <div class="kmChips">${r.themen.map((t, i) => `<button class="ghost" data-th="${i}" data-id="${esc(t.id)}">${esc(t.name)} (${t.n})</button>`).join("")}</div><div id="thErg"></div>`;
   g.querySelectorAll("[data-th]").forEach(k => k.onclick = () => bbThema(r.themen[+k.dataset.th].id));
   bbThema(r.themen[0].id);
 }
 async function bbThema(id) {
-  const g = $("#bbGitter");
+  const nr = BB.thNr = (BB.thNr || 0) + 1;
   const r = await hx("bibel_thema", {id, uebersetzung: BB.ue});
-  const ziel = $("#thErg") || g;
+  const ziel = $("#thErg");
+  if (nr !== BB.thNr || !BB.themaModus || !ziel) return;   // veraltete Antwort: nichts überschreiben
   if (!r || r.error) { ziel.textContent = (r && r.error) || "Keine Verbindung."; return; }
-  g.querySelectorAll("[data-th]").forEach(k => k.classList.toggle("an", k.textContent.startsWith(r.name + " (")));
+  $("#bbGitter").querySelectorAll("[data-id]").forEach(k => k.classList.toggle("an", k.dataset.id === r.id));
   ziel.innerHTML = `<b style="text-transform:none;letter-spacing:0;color:inherit;font-size:15px">Thema „${esc(r.name)}“: ${r.verse.length} Stellen</b>
     <div class="vtTreffer">${r.verse.map((t, i) => `<button class="bbQv" data-t="${i}"><b>${esc(t.stelle)}</b><span>${esc(t.text)}</span></button>`).join("")}</div>
     ${!r.verse.length ? '<div class="muted small">Diese Bibel enthält keine der Stellen zu diesem Thema. Wähle oben eine vollständige Bibel.</div>' : ""}
     ${r.verwandt.length ? `<b style="text-transform:none;letter-spacing:0;color:inherit;font-size:14px">Verwandte Themen</b><div class="kmChips">${r.verwandt.map((v, i) => `<button class="ghost" data-vw="${i}">${esc(v.name)}</button>`).join("")}</div>` : ""}
     <div class="small muted">Themen: OpenBible.info (CC BY)</div>`;
-  ziel.querySelectorAll("[data-t]").forEach(k => k.onclick = () => { const t = r.verse[+k.dataset.t]; BB.wahlCode = ""; BB.zurueck = null; bbWahlZu(); bbLese(t.code, t.kap, t.vers); });
+  ziel.querySelectorAll("[data-t]").forEach(k => k.onclick = () => { const t = r.verse[+k.dataset.t]; bbThemaAus(); BB.wahlCode = ""; BB.zurueck = null; bbWahlZu(); bbLese(t.code, t.kap, t.vers); });
   ziel.querySelectorAll("[data-vw]").forEach(k => k.onclick = () => bbThema(r.verwandt[+k.dataset.vw].id));
 }
 async function bbGehe() {
+  bbThemaAus();
   const text = $("#bbEingabe").value.trim(); if (!text) return;
   const r = await hx("bibel_springen", {text});
   if (!r || r.error || !bbBuch(r.code)) { return bbWortSuche(text); }
   $("#bbEingabe").value = ""; BB.wahlCode = ""; BB.zurueck = null; bbLese(r.code, r.kapitel, r.vers);
 }
-$("#bbOrt").onclick = () => { if (!BB.inhalt) return; BB.themaModus = false; if ($("#bbWahl").classList.contains("offen")) { bbWahlZu(); BB.wahlCode = ""; } else { BB.wahlCode = ""; bbWahl("buch"); } };
-document.querySelectorAll("#bbReiter button").forEach(x => x.onclick = () => { BB.themaModus = false; bbWahl(x.dataset.r); });
+$("#bbOrt").onclick = () => { if (!BB.inhalt) return; bbThemaAus(); if ($("#bbWahl").classList.contains("offen")) { bbWahlZu(); BB.wahlCode = ""; } else { BB.wahlCode = ""; bbWahl("buch"); } };
+document.querySelectorAll("#bbReiter button").forEach(x => x.onclick = () => { bbThemaAus(); bbWahl(x.dataset.r); });
 $("#bbGehe").onclick = bbGehe;
 $("#bbWortSuche").onclick = () => bbWortSuche();
 $("#bbThema").onclick = () => bbThemaSuche();
-let bbThemaWarte; $("#bbEingabe").addEventListener("input", () => { if (!BB.themaModus || !$("#bbWahl").classList.contains("offen")) return; clearTimeout(bbThemaWarte); bbThemaWarte = setTimeout(() => bbThemaSuche(), 300); });
-$("#bbEingabe").onkeydown = e => { if (e.key === "Enter") bbGehe(); };
+$("#bbEingabe").addEventListener("input", () => { if (!BB.themaModus || !$("#bbWahl").classList.contains("offen")) return; clearTimeout(bbThemaWarte); bbThemaWarte = setTimeout(() => { if (BB.themaModus) bbThemaSuche(); }, 300); });
+$("#bbEingabe").onkeydown = e => { if (e.key === "Enter") { if (BB.themaModus) bbThemaSuche(); else bbGehe(); } };
 $("#bbVor").onclick = () => BB.inhalt && bbNaechstes();
 $("#bbZurueck").onclick = () => BB.inhalt && bbVoriges();
 $("#bbFassung").onchange = async e => { BB.ue = e.target.value; localStorage.setItem("bbUe", BB.ue); BB.inhalt = null; await bbInhaltLaden(); bbLese(BB.code, BB.kap, BB.vers); };

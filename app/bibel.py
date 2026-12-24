@@ -11,6 +11,7 @@ import json
 import math
 import os
 import re
+import threading
 from pathlib import Path
 
 import orte
@@ -511,6 +512,7 @@ def querverweise(code, kap, vers, ue=None, anzahl=40):
 
 # ---- Themen (25.12.2026): OpenBible.info Topical Bible, CC BY 4.0 – nur Thema→Stelle, deutsche Namen eigene Arbeit ----
 _TH = {}
+_TH_SPERRE = threading.Lock()
 
 
 def _th_norm(t):
@@ -521,21 +523,21 @@ def _th_norm(t):
 
 
 def _th_laden():
-    if not _TH:
-        try:
-            liste = json.loads(gzip.decompress((ORDNER / "themen.json.gz").read_bytes()).decode("utf-8"))
-        except (OSError, ValueError):
-            liste = []
-        _TH["liste"] = liste
-        _TH["id"] = {x["id"]: x for x in liste}
-        # deutsche Namen (fehlt die Übersetzung, steht dort der englische Name – der zählt dann nur als englisch)
-        _TH["namen"] = [(x, [_th_norm(n) for n in x["de"] if n != x["id"]] + [_th_norm(x["id"])]) for x in liste]
-        vers = {}
-        for x in liste:
-            for st in x["stellen"]:
-                vers.setdefault(tuple(st[:3]), set()).add(x["id"])
-        _TH["vers"] = vers
-    return _TH
+    with _TH_SPERRE:                               # Server beantwortet Anfragen parallel: erst ganz bauen, dann setzen
+        if not _TH:
+            try:
+                liste = json.loads(gzip.decompress((ORDNER / "themen.json.gz").read_bytes()).decode("utf-8"))
+            except (OSError, ValueError, EOFError):
+                liste = []
+            vers = {}
+            for x in liste:
+                for st in x["stellen"]:
+                    vers.setdefault(tuple(st[:3]), set()).add(x["id"])
+            _TH.update({"liste": liste, "id": {x["id"]: x for x in liste},
+                        # deutsche Namen (fehlt die Übersetzung, steht dort der englische Name – der zählt nur als englisch)
+                        "namen": [(x, [_th_norm(n) for n in x["de"] if n != x["id"]] + [_th_norm(x["id"])]) for x in liste],
+                        "vers": vers})
+        return _TH
 
 
 def themen_suche(text, anzahl=12):
@@ -548,7 +550,7 @@ def themen_suche(text, anzahl=12):
     for x, namen in _th_laden()["namen"]:
         letzt = len(namen) - 1                     # der letzte Name ist der englische: nicht mitten im Wort suchen
         rang = min((0 if n == q and i == 0 else 0.5 if n == q else 1 if n.startswith(q) else 2 if (" " + q) in (" " + n)
-                    else 3 if q in n and i < letzt else 9) for i, n in enumerate(namen))
+                    else 3 if q in n and i < letzt and len(q) >= 3 else 9) for i, n in enumerate(namen))
         if rang < 9:
             treffer.append((rang, -x["stimmen"], x))
     treffer.sort(key=lambda t: (t[0], t[1]))
@@ -565,7 +567,13 @@ def thema(tid, ue=None, anzahl=20):
     ue = ue or STANDARD
     texte = _versmap(ue)
     verse = []
+    gesehen = set()
     for zc, k1, v1, k2, v2, stimmen in x["stellen"][:anzahl]:
+        if (zc, k1, v1) in gesehen:
+            continue                                  # gleicher Anfangsvers schon gezeigt (z. B. Ps 23,1-4 und 23,1)
+        gesehen.add((zc, k1, v1))
+        if k2 - k1 > 1:
+            k2, v2 = k1, v1                           # Riesenbereich (Daten-Unsinn wie Mk 7,32-16,20) -> nur Anfangsvers
         verse_l = [(zc, k1, n) for n in range(v1, (v2 if k2 == k1 else v1 + 30) + 1)][:4]
         stellen = [s for vl in verse_l for s in von_luther(ue, *vl)]
         stellen = [s for s in stellen if texte.get(s, "").strip()]
@@ -574,7 +582,8 @@ def thema(tid, ue=None, anzahl=20):
         a, b = stellen[0], stellen[-1]
         name = f"{BUCHNAME[zc]} {a[1]},{a[2]}" + (f"-{b[2]}" if b != a and b[1] == a[1] else "")
         if k2 != k1:
-            name = f"{BUCHNAME[zc]} {a[1]},{a[2]}-{k2},{v2}"
+            ende = (von_luther(ue, zc, k2, v2) or [(zc, k2, v2)])[-1]
+            name = f"{BUCHNAME[zc]} {a[1]},{a[2]}-{ende[1]},{ende[2]}"
         verse.append({"stelle": name, "code": zc, "kap": a[1], "vers": a[2],
                       "text": " ".join(texte[s] for s in stellen), "stimmen": stimmen})
     gemeinsam = {}

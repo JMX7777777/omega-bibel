@@ -79,6 +79,11 @@ def bauen(quelle):
             liste.append({"id": k, "de": hand.get(k) or ki.get(k) or [k], "stimmen": sum(e[0] for e in alle[k]),
                           "stellen": stellen})
     liste.sort(key=lambda x: -x["stimmen"])
+    vergeben = set()
+    for x in sorted(liste, key=lambda x: x["id"] not in hand):   # doppelter Name -> englisch dazu (Hand-Liste zuerst)
+        if x["de"][0].lower() in vergeben:
+            x["de"][0] = f"{x['de'][0]} ({x['id']})"
+        vergeben.add(x["de"][0].lower())
     ZIEL.write_bytes(gzip.compress(json.dumps(liste, ensure_ascii=False, separators=(",", ":")).encode("utf-8")))
     print(len(liste), "Themen,", sum(1 for x in liste if x["id"] in hand), "von Hand,",
           sum(1 for x in liste if x["id"] not in hand and x["id"] in ki), "von KI")
@@ -99,6 +104,8 @@ def _ollama(themen):
         roh = json.loads(antwort)
     except ValueError:
         return {}
+    if not isinstance(roh, dict):
+        return {}
     return {k: str(v).strip().replace("|", "/").replace("\t", " ") for k, v in roh.items()
             if k in themen and isinstance(v, str) and v.strip()}
 
@@ -115,7 +122,7 @@ def uebersetzen(quelle, block=25):
         teil = offen[i:i + block]
         try:
             neu = _ollama(teil)
-        except OSError as e:
+        except (OSError, ValueError) as e:
             print("Ollama-Fehler:", e, flush=True)
             continue
         with KI.open("a", encoding="utf-8") as f:

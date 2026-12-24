@@ -64,7 +64,9 @@ def test_thema_teilbibel_ohne_leere_verse():
 def test_thema_bereich_ueber_kapitelgrenze():
     import gzip as _g, json as _j
     alle = _j.loads(_g.decompress(DATEI.read_bytes()).decode("utf-8"))
-    tid, st = next((x["id"], s) for x in alle for s in x["stellen"] if s[3] != s[1])
+    def erste(x, s):
+        return next(t for t in x["stellen"] if t[:3] == s[:3]) is s
+    tid, st = next((x["id"], s) for x in alle for s in x["stellen"] if s[3] == s[1] + 1 and erste(x, s))
     v = next(v for v in bibel.thema(tid, "luther")["verse"] if v["code"] == st[0] and v["kap"] == st[1] and v["vers"] == st[2] and v["stimmen"] == st[5])
     assert v["stelle"].endswith(f"{st[1]},{st[2]}-{st[3]},{st[4]}")
 
@@ -84,3 +86,55 @@ def test_seite_hat_thema_knopf():
 def test_englischer_name_nur_am_wortanfang():
     # „Angs“ fand „gangs“ (Nutzertest 25.12.2026)
     assert "gangs" not in [t["id"] for t in bibel.themen_suche("Angs")]
+
+
+def test_keine_doppelten_startverse():
+    for tid in ("fear", "babylon"):
+        starts = [(v["code"], v["kap"], v["vers"]) for v in bibel.thema(tid, "luther")["verse"]]
+        assert len(starts) == len(set(starts)), tid
+
+
+def test_riesenbereich_wird_einzelvers():
+    alle = _themen()
+    tid, st = next((x["id"], s) for x in alle for s in x["stellen"] if s[3] - s[1] > 1)
+    namen = [v["stelle"] for v in bibel.thema(tid, "luther")["verse"]]
+    assert not any(n.endswith(f"-{st[3]},{st[4]}") for n in namen)
+
+
+def test_laden_kaputte_datei_und_parallel(tmp_path, monkeypatch):
+    import threading
+    (tmp_path / "themen.json.gz").write_bytes(gzip.compress(b"[]")[:10])     # abgeschnitten
+    monkeypatch.setattr(bibel, "ORDNER", tmp_path)
+    bibel._TH.clear()
+    assert bibel.themen_suche("Liebe") == []
+    monkeypatch.undo()
+    bibel._TH.clear()
+    fehler = []
+    def suche():
+        try:
+            bibel.themen_suche("Liebe")
+        except Exception as e:      # noqa: BLE001
+            fehler.append(e)
+    th = [threading.Thread(target=suche) for _ in range(8)]
+    [t.start() for t in th]; [t.join() for t in th]
+    assert not fehler
+
+
+def test_seite_thema_ohne_wettlauf_und_enter():
+    # Prüfer-Funde 25.12.2026: veraltete Antworten, nachlaufender Timer, Enter machte Wortsuche
+    html = (Path(__file__).resolve().parent.parent / "app" / "omega.html").read_text(encoding="utf-8")
+    assert "function bbThemaAus()" in html and "clearTimeout(bbThemaWarte)" in html
+    assert "nr !== BB.thNr" in html and '$("#thErg") || g' not in html
+    assert 'if (e.key === "Enter") { if (BB.themaModus)' in html
+    assert "data-id=" in html
+
+
+def test_kurze_eingabe_nicht_mitten_im_wort():
+    assert "Buße" not in [t["name"] for t in bibel.themen_suche("ß")]      # „ss“ nur mitten im Wort
+
+
+def test_namen_eindeutig():
+    t = {x["id"]: x["de"][0] for x in _themen()}
+    assert t["grief"] == "Trauer"            # Hand-Übersetzung gewinnt gegen KI-Namen
+    namen = [x["de"][0].lower() for x in _themen()]
+    assert len(namen) == len(set(namen))
