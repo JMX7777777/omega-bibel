@@ -94,6 +94,8 @@ AKTIONEN = {
     "bibel_register": lambda d: {"markierungen": bibel.register(_ue(d))},
     "bibel_markieren": _markieren,
     "bibel_volltext": lambda d: bibel.volltext(_s(d, "text"), _ue(d), _s(d, "bereich")),
+    "bibel_themen": lambda d: {"themen": bibel.themen_suche(_s(d, "text"))},
+    "bibel_thema": lambda d: bibel.thema(_s(d, "id"), _ue(d)),
     "schule_lektionen": lambda d: schule.lektionen(),
     "schule_laden": lambda d: schule.lektion_laden(_s(d, "id")),
     "schule_speichern": lambda d: schule.lektion_speichern(_s(d, "id"), d.get("lektion")),

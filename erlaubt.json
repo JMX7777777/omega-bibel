@@ -186,5 +186,9 @@
   "app/daten/bibel/offenebibel_zuordnung.txt.gz": {
     "quelle": "Selbst berechnet (GerOffBiSt -> Luther-Zählung)",
     "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/themen.json.gz": {
+    "lizenz": "CC BY 4.0",
+    "quelle": "OpenBible.info Topical Bible (https://www.openbible.info/topics/), nur Thema→Stelle und Stimmen; deutsche Themennamen eigene Arbeit (CC BY-SA 4.0)"
   }
 }
