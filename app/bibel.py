@@ -528,7 +528,8 @@ def _th_laden():
             liste = []
         _TH["liste"] = liste
         _TH["id"] = {x["id"]: x for x in liste}
-        _TH["namen"] = [(x, [_th_norm(n) for n in x["de"]] + [_th_norm(x["id"])]) for x in liste]
+        # deutsche Namen (fehlt die Übersetzung, steht dort der englische Name – der zählt dann nur als englisch)
+        _TH["namen"] = [(x, [_th_norm(n) for n in x["de"] if n != x["id"]] + [_th_norm(x["id"])]) for x in liste]
         vers = {}
         for x in liste:
             for st in x["stellen"]:
@@ -545,8 +546,9 @@ def themen_suche(text, anzahl=12):
         return []
     treffer = []
     for x, namen in _th_laden()["namen"]:
+        letzt = len(namen) - 1                     # der letzte Name ist der englische: nicht mitten im Wort suchen
         rang = min((0 if n == q and i == 0 else 0.5 if n == q else 1 if n.startswith(q) else 2 if (" " + q) in (" " + n)
-                    else 3 if q in n else 9) for i, n in enumerate(namen))
+                    else 3 if q in n and i < letzt else 9) for i, n in enumerate(namen))
         if rang < 9:
             treffer.append((rang, -x["stimmen"], x))
     treffer.sort(key=lambda t: (t[0], t[1]))

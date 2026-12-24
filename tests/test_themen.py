@@ -79,3 +79,8 @@ def test_seite_hat_thema_knopf():
     assert 'id="bbThema"' in html and '"bibel_themen"' in html and '"bibel_thema"' in html
     ueber = (Path(__file__).resolve().parent.parent / "app" / "ueber.html").read_text(encoding="utf-8")
     assert "Topical Bible" in ueber
+
+
+def test_englischer_name_nur_am_wortanfang():
+    # „Angs“ fand „gangs“ (Nutzertest 25.12.2026)
+    assert "gangs" not in [t["id"] for t in bibel.themen_suche("Angs")]
