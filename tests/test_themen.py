@@ -138,3 +138,14 @@ def test_namen_eindeutig():
     assert t["grief"] == "Trauer"            # Hand-Übersetzung gewinnt gegen KI-Namen
     namen = [x["de"][0].lower() for x in _themen()]
     assert len(namen) == len(set(namen))
+
+
+def test_openrouter_namen_vor_lokaler_ki():
+    tsv = Path(__file__).resolve().parent.parent / "tools" / "themen_de_or.tsv"
+    zeilen = [z.split("\t") for z in tsv.read_text(encoding="utf-8").splitlines() if z and not z.startswith("#")]
+    hand = {z.split("\t")[0] for z in (tsv.parent / "themen_de_hand.tsv").read_text(encoding="utf-8").splitlines()}
+    t = {x["id"]: x["de"][0] for x in _themen()}
+    ki = dict(z.split("\t", 1) for z in (tsv.parent / "themen_de_ki.tsv").read_text(encoding="utf-8").splitlines()
+              if "\t" in z and not z.startswith("#"))
+    en, de = next(z for z in zeilen if z[0] not in hand and z[0] in t and ki.get(z[0]) and ki[z[0]] != z[1])
+    assert t[en].startswith(de.split("|")[0])

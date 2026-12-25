@@ -1,7 +1,8 @@
 """Baut app/daten/bibel/themen.json.gz aus der OpenBible.info Topical Bible (CC BY 4.0).
 
 Übernommen wird nur, welche Bibelstellen zu welchem Thema gehören (mit Stimmen) – nie fremder Bibeltext.
-Deutsche Namen: tools/themen_de_hand.tsv (von Hand) vor tools/themen_de_ki.tsv (lokale KI, Ollama).
+Deutsche Namen: tools/themen_de_hand.tsv (von Hand) vor tools/themen_de_or.tsv (OpenRouter-Gratismodell)
+vor tools/themen_de_ki.tsv (lokale KI, Ollama).
 
     python tools/themen_holen.py uebersetzen <topic-votes.txt>   # fehlende Namen mit Ollama (wiederaufnehmbar)
     python tools/themen_holen.py bauen <topic-votes.txt>
@@ -19,6 +20,7 @@ import bibel  # noqa: E402
 
 HAND = WURZEL / "tools" / "themen_de_hand.tsv"
 KI = WURZEL / "tools" / "themen_de_ki.tsv"
+OR = WURZEL / "tools" / "themen_de_or.tsv"        # OpenRouter-Gratismodell: übersetzt bzw. prüft die lokale KI
 ZIEL = WURZEL / "app" / "daten" / "bibel" / "themen.json.gz"
 ANZAHL = 2500
 STELLEN = 20
@@ -61,7 +63,7 @@ def namen_lesen(datei):
 
 def bauen(quelle):
     alle = stimmen_lesen(quelle)
-    hand, ki = namen_lesen(HAND), namen_lesen(KI)
+    hand, ki, orr = namen_lesen(HAND), namen_lesen(KI), namen_lesen(OR)
     liste = []
     for k in beste(alle):
         eintraege = sorted(alle[k], key=lambda e: -e[0])[:STELLEN]
@@ -76,7 +78,7 @@ def bauen(quelle):
                 k2, v2 = k1, v1
             stellen.append([c1, k1, v1, k2, v2, s])
         if stellen:
-            liste.append({"id": k, "de": hand.get(k) or ki.get(k) or [k], "stimmen": sum(e[0] for e in alle[k]),
+            liste.append({"id": k, "de": hand.get(k) or orr.get(k) or ki.get(k) or [k], "stimmen": sum(e[0] for e in alle[k]),
                           "stellen": stellen})
     liste.sort(key=lambda x: -x["stimmen"])
     vergeben = set()
@@ -86,7 +88,8 @@ def bauen(quelle):
         vergeben.add(x["de"][0].lower())
     ZIEL.write_bytes(gzip.compress(json.dumps(liste, ensure_ascii=False, separators=(",", ":")).encode("utf-8")))
     print(len(liste), "Themen,", sum(1 for x in liste if x["id"] in hand), "von Hand,",
-          sum(1 for x in liste if x["id"] not in hand and x["id"] in ki), "von KI")
+          sum(1 for x in liste if x["id"] not in hand and x["id"] in orr), "OpenRouter,",
+          sum(1 for x in liste if x["id"] not in hand and x["id"] not in orr and x["id"] in ki), "lokale KI")
 
 
 def _ollama(themen):
