@@ -553,7 +553,7 @@ const ORTSARTEN = {City: "Stadt", Settlement: "Ortschaft", Water: "Gewässer", M
 const sicherLink = u => /^https:\/\//.test(u || "") ? esc(u) : "";
 function belegHtml(f, sprung) {
   const l = sicherLink(f.link);
-  return `<div class="hgBeleg"><b>${esc(f.titel)}</b><span class="hgJahr">${esc(f.jahr)}${f.offen ? ' <i class="hgOffen">nicht sicher</i>' : ""}</span><div>${esc(f.text)}</div>
+  return `<div class="hgBeleg"><b>${esc(f.titel)}</b><span class="hgJahr">${esc(f.jahr)}${f.offen ? ' <i class="hgOffen">Einordnung offen</i>' : ""}</span><div>${esc(f.text)}</div>
     <div class="small muted">Quelle: ${esc(f.quelle)}${l ? ` · <a href="${l}" target="_blank" rel="noopener noreferrer">mehr dazu</a>` : ""}${sprung ? ` · ${esc(f.stelle.stelle)}` : ""}</div></div>`;
 }
 function bbSprung(q) {
