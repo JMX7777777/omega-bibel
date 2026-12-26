@@ -20,9 +20,11 @@ def test_seite_ohne_walter_reste():
         assert rest not in t, rest
 
 
-def test_seite_hat_schalter():
+def test_seite_zeigt_fakten_statt_kommentare():
     t = _text()
-    assert 'id="bbSprache"' in t and "omega_sprache" in t and "Omega-Bibel" in t
+    assert 'data-a="hg"' in t and "bbHintergrund" in t and "Omega-Bibel" in t
+    for rest in ("bbKommentar", "bibel_kommentare", "Easton", "Ussher", "kiEinfuegen", "omega_sprache", "Watson"):
+        assert rest not in t, rest
 
 
 def test_js_syntax():
@@ -65,7 +67,9 @@ def test_seite_hat_zusatzmodule():
 
 def test_ueber_im_selben_fenster():
     # ein neues Fenster (target=_blank) hätte kein Sitzungs-Cookie -> 401
-    assert 'target="_blank"' not in _text()
+    # erlaubt ist es nur bei den Quellen-Links der Belege: die führen ins Internet und öffnen im normalen Browser
+    zeilen = [z for z in _text().split("\n") if 'target="_blank"' in z]
+    assert len(zeilen) == 1 and 'href="${l}"' in zeilen[0] and "sicherLink" in _text()
     assert 'href="/"' in (SEITE.parent / "ueber.html").read_text(encoding="utf-8")
 
 

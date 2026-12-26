@@ -118,7 +118,7 @@ def test_abgebrochener_download(monkeypatch):
     def bricht_ab(mod_id):
         raise http.client.IncompleteRead(b"x", 100)
     monkeypatch.setattr(module, "_herunterladen", bricht_ab)
-    assert module.holen("GerKingComments", True)["error"].startswith("Der Download wurde abgebrochen")
+    assert module.holen("GerSch", True)["error"].startswith("Der Download wurde abgebrochen")
 
 
 def test_modul_bei_crosswire_weg(monkeypatch):
@@ -127,7 +127,7 @@ def test_modul_bei_crosswire_weg(monkeypatch):
     def weg(mod_id):
         raise urllib.error.HTTPError("u", 404, "Not Found", {}, None)
     monkeypatch.setattr(module, "_herunterladen", weg)
-    assert "nicht mehr" in module.holen("GerKingComments", True)["error"]
+    assert "nicht mehr" in module.holen("GerSch", True)["error"]
 
 
 # Datenverlust: gesperrte Datei darf beim nächsten Speichern nicht leer überschrieben werden
@@ -146,11 +146,8 @@ def test_gesperrte_datei_wird_nicht_ueberschrieben(monkeypatch):
     assert any("erste Notiz" in json.dumps(n, ensure_ascii=False) for n in bibel.notizen("JOH", 3, ue="luther"))
 
 
-def test_versfeld_scrollbar_und_einfuegefeld_sichtbar():
-    # Nutzertest 23.12.2026: in einem niedrigen Fenster lag „Speichern“ unerreichbar unter dem Fensterrand,
-    # und das Einfüge-Feld öffnete sich außerhalb des Sichtbaren
+def test_versfeld_scrollbar():
+    # Nutzertest 23.12.2026: in einem niedrigen Fenster lag „Speichern“ unerreichbar unter dem Fensterrand
     s = (Path(__file__).resolve().parents[1] / "app" / "omega.html").read_text(encoding="utf-8")
     regel = s.split("#bbMark.offen{", 1)[1].split("}", 1)[0]
     assert "overflow-y:auto" in regel and "max-height" in regel
-    ein = s.split("function kiEinfuegen", 1)[1].split("\n}", 1)[0]
-    assert "scrollIntoView" in ein

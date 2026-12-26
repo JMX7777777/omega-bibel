@@ -7,7 +7,6 @@ from pathlib import Path
 import pytest
 
 import bibel
-import bibliothek
 import module
 import orte
 
@@ -31,17 +30,22 @@ def aus_cache(monkeypatch):
     monkeypatch.setattr(module, "_herunterladen", lambda mod_id: _zip(mod_id))
 
 
+def test_keine_kommentare_im_katalog():
+    # Wunsch 26.12.2026: Fakten statt Meinungen -> auch keine Kommentare zum Nachladen
+    assert {m["art"] for m in module.KATALOG} == {"bibel", "lexikon"}
+
+
 def test_katalog():
     ids = {m["id"] for m in module.KATALOG}
-    assert ids == {"GerKingComments", "GerStrongsGreek", "GerSch", "GerNeUe", "GerLeoNA28"}
+    assert ids == {"GerStrongsGreek", "GerSch", "GerNeUe", "GerLeoNA28"}
     for m in module.liste():
         assert m["titel"] and m["lizenz"] and m["installiert"] in (True, False)
 
 
 def test_ohne_bestaetigung_fehler():
-    r = module.holen("GerKingComments", False)
+    r = module.holen("GerSch", False)
     assert "Lizenz" in r["error"]
-    assert not (orte.nutzer("module") / "GerKingComments").exists()
+    assert not (orte.nutzer("module") / "GerSch").exists()
 
 
 def test_unbekanntes_modul():
@@ -52,19 +56,9 @@ def test_offline_nichts_bleibt_liegen(monkeypatch):
     def kaputt(*a, **k):
         raise urllib.error.URLError("kein Netz")
     monkeypatch.setattr(urllib.request, "urlopen", kaputt)
-    r = module.holen("GerKingComments", True)
+    r = module.holen("GerSch", True)
     assert r["error"].startswith("Keine Verbindung zu CrossWire")
-    assert not (orte.nutzer("module") / "GerKingComments").exists()
-
-
-def test_kingcomments_laden_und_entfernen(aus_cache):
-    assert module.holen("GerKingComments", True) == {"ok": True}
-    k = [x for x in bibliothek.kommentare("JOH", 3, 16, "luther") if x["id"] == "GerKingComments"]
-    assert k and k[0]["sprache"] == "de" and len(k[0]["text"]) > 50
-    assert "persönlich" in k[0]["lizenz"]
-    assert any(m["id"] == "GerKingComments" and m["installiert"] for m in module.liste())
-    assert module.entfernen("GerKingComments") == {"ok": True}
-    assert not [x for x in bibliothek.kommentare("JOH", 3, 16, "luther") if x["id"] == "GerKingComments"]
+    assert not (orte.nutzer("module") / "GerSch").exists()
 
 
 def test_strong_lexikon(aus_cache):

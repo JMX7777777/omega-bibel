@@ -36,5 +36,5 @@ def test_skript_exitcode():
 
 def test_ueber_seite_nennt_alle_lizenzen():
     t = (WURZEL / "app" / "ueber.html").read_text(encoding="utf-8")
-    for wort in ("STEPBible", "OpenBible", "Theographic", "Tyndale", "CC BY-SA 4.0", "GNU General Public License", "KingComments"):
+    for wort in ("STEPBible", "OpenBible", "Theographic", "CC BY-SA 4.0", "GNU General Public License", "Schlachter"):
         assert wort in t, wort

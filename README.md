@@ -5,10 +5,9 @@ Eine freie Bibel-App für Windows, die **offline** läuft und **kein Konto** bra
 - Omega-Bibel (Lutherbibel 1912 in heutigem Deutsch), Lutherbibel 1912, Menge 1939 und weitere freie deutsche Bibeln
 - Worte Jesu rot, Markieren, Notizen, Querverweise, Bibeln nebeneinander
 - Hebräischer und griechischer Grundtext mit Lexikon (deutsch)
-- Kommentare, Personen und Orte, Karte, Zeitleiste
+- Hintergrund zum Vers: wann, wo, wer, Bedeutung der Namen, geschichtliche Belege mit Quelle (keine Kommentare)
+- Personen und Orte, Karte, Zeitleiste
 - Bibelschule: Lektionen, Arbeitsblätter, Folien, Lesepläne
-- Englische Texte mit **EN | DE**-Schalter. Was noch nicht übersetzt ist, kopiert man mit einem Knopf in die eigene
-  KI (ChatGPT, Gemini, Claude …) und fügt die Übersetzung wieder ein. Sie bleibt dann gespeichert.
 
 ## Installieren
 

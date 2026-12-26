@@ -34,16 +34,14 @@ Die Verszählung der CrossWire-Bibeln wurde selbst auf die Luther-Zählung abgeg
 | Querverweise | OpenBible.info „Bible Cross References“ | CC BY 4.0 |
 | Worte Jesu (rot) | eBible.org King James Version (eng-kjv2006), übertragen | gemeinfrei |
 
-## Kommentare und Bibliothek
+## Hintergrund, Personen und Orte
 
 | Werk | Quelle | Lizenz |
 |---|---|---|
-| Carl Heinrich Rieger, Betrachtungen | CrossWire / bible.helloao.org | gemeinfrei |
-| Kommentar von Matthias Ansorg | CrossWire / bible.helloao.org | laut CrossWire gemeinfrei |
-| Matthew Henry, Jamieson-Fausset-Brown, Keil & Delitzsch | bible.helloao.org | gemeinfrei |
-| Tyndale Open Study Notes | © Tyndale House Publishers, tyndaleopenresources.com | CC BY-SA 4.0 |
-| Personen, Orte, Ereignisse, Easton's Bible Dictionary (1897) | Theographic Bible Metadata, Robert Rouse | CC BY-SA 4.0 |
-| Deutsche Übersetzung des Easton-Lexikons, deutsche Namen | Übersetzung der Theographic-Daten | CC BY-SA 4.0 |
+| Zeit der Bücher, geschichtliche Belege | eigene Texte; die Quelle steht bei jedem Beleg | CC BY-SA 4.0 |
+| Bedeutung der Namen | STEPBible-Data (TBESH), übersetzt und gekürzt; neutestamentliche Namen eigene Ergänzung | CC BY 4.0 |
+| Personen, Orte, Ereignisse | Theographic Bible Metadata, Robert Rouse | CC BY-SA 4.0 |
+| Deutsche Namen | Übersetzung der Theographic-Daten | CC BY-SA 4.0 |
 | Karte | Natural Earth 1:10m | gemeinfrei |
 
 Änderungen an CC-BY-SA-Daten (Auszüge, Übersetzungen) stehen unter derselben Lizenz.
@@ -52,7 +50,7 @@ Die Verszählung der CrossWire-Bibeln wurde selbst auf die Luther-Zählung abgeg
 
 Einige Werke dürfen nur privat und nicht-kommerziell benutzt werden. Sie sind **nicht** Teil dieses Projekts.
 Jeder Nutzer kann sie in der App unter „Zusatz-Module“ selbst bei CrossWire herunterladen, nachdem er die Lizenz
-gelesen und bestätigt hat. Dazu gehören KingComments (deutsch) und das Griechisch-Strong-Lexikon (Gerhard Kautz).
+gelesen und bestätigt hat. Dazu gehören die Schlachter-Bibel 1951 und das Griechisch-Strong-Lexikon (Gerhard Kautz).
 
 ## Programm
 
