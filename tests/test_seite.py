@@ -75,3 +75,21 @@ def test_ueber_im_selben_fenster():
 
 def test_keine_popup_fenster():
     assert "window.open" not in _text()
+
+
+def test_lesemodus_zeigt_nur_text_und_zwei_knoepfe():
+    """26.12.2026, Wunsch Jim: Vollbild, unten nur Vorheriges und Nächstes."""
+    s = (Path(__file__).resolve().parents[1] / "app" / "omega.html").read_text(encoding="utf-8")
+    unten = s.split('<div id="bbUnten">')[1].split("</div>")[0]
+    assert unten.count("<button") == 3 and "Vorheriges" in unten and "Nächstes" in unten and "bbLesenAus" in unten
+    assert "#bibelSeite.lesen>header,#bibelSeite.lesen #bbLeiste" in s and "if (bbLiest()) return;" in s
+
+
+def test_lesefenster_schaltet_nur_bei_aenderung():
+    import omega as m
+    rufe = []
+    f = m.Lesefenster()
+    assert f.vollbild(True) is False                 # noch kein Fenster
+    f._fenster = type("F", (), {"toggle_fullscreen": lambda self: rufe.append(1)})()
+    assert f.vollbild(True) is True and f.vollbild(True) is True and f.vollbild(False) is False
+    assert len(rufe) == 2
