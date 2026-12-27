@@ -93,3 +93,10 @@ def test_lesefenster_schaltet_nur_bei_aenderung():
     f._fenster = type("F", (), {"toggle_fullscreen": lambda self: rufe.append(1)})()
     assert f.vollbild(True) is True and f.vollbild(True) is True and f.vollbild(False) is False
     assert len(rufe) == 2
+
+
+def test_belege_ohne_wikipedia():
+    """27.12.2026, Wunsch Jim: keine Wikipedia als Quelle."""
+    import json
+    for p in SEITE.parent.rglob("geschichte.json"):
+        assert "wikipedia" not in p.read_text(encoding="utf-8").lower() and len(json.loads(p.read_text(encoding="utf-8"))["fakten"]) == 64
