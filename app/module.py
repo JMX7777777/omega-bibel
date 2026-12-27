@@ -19,7 +19,6 @@ import zlib
 from pathlib import Path
 
 import bibel
-import bibliothek
 import orte
 import sword
 import zld
@@ -27,9 +26,6 @@ import zld
 URL = "https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/{}.zip"
 PERSOENLICH = "nur persönlich – nicht weitergeben"
 KATALOG = [
-    {"id": "GerKingComments", "art": "kommentar", "titel": "KingComments (deutsch) – Kommentar zur ganzen Bibel",
-     "lizenz": "Copyrighted; Free non-commercial distribution",
-     "hinweis": "Ger de Koning, Vers-für-Vers-Kommentar in heutigem Deutsch. Nur für den persönlichen, nicht-kommerziellen Gebrauch."},
     {"id": "GerStrongsGreek", "art": "lexikon", "titel": "Griechisch-Strong-Lexikon (Gerhard Kautz)",
      "lizenz": "Creative Commons: BY-NC-ND 4.0",
      "hinweis": "Ausführliche deutsche Erklärungen zu jedem griechischen Wort. Nicht kommerziell, nicht verändern."},
@@ -77,33 +73,6 @@ def _herunterladen(mod_id):
 
 
 # ---------- Umwandeln ----------
-def _kommentar(tmp, conf, ziel):
-    from pysword.bible import SwordBible
-    daten = Path(tmp) / conf["DataPath"].lstrip("./").rstrip("/")
-    enc = "utf-8" if conf.get("Encoding", "").upper() == "UTF-8" else "cp1252"
-    # zCom hat dasselbe Dateiformat wie zText (pysword kennt nur den Namen ztext)
-    b = SwordBible(str(daten), module_type="ztext", versification=(conf.get("Versification") or "KJV").lower(), encoding=enc)
-    kapitel = {}
-    for teil in b.get_structure().get_books().values():
-        for buch in teil:
-            code = sword.OSIS.get(buch.osis_name)
-            if not code:
-                continue
-            for k in range(1, buch.num_chapters + 1):
-                for v in range(1, buch.chapter_lengths[k - 1] + 1):
-                    try:
-                        t = sword._sauber(b.get(books=[buch.osis_name], chapters=[k], verses=[v], clean=True))
-                    except Exception:            # noqa: BLE001 – kaputter Eintrag: auslassen
-                        continue
-                    liste = kapitel.setdefault(f"{code} {k}", [])
-                    if t and (not liste or liste[-1][1] != t):     # Abschnitt über mehrere Verse nur einmal speichern
-                        liste.append([v, t])
-    kapitel = {k: v for k, v in kapitel.items() if v}
-    if not kapitel:
-        raise ValueError("Das Modul enthält keinen lesbaren Kommentar.")
-    (ziel / "kommentar.json.gz").write_bytes(gzip.compress(json.dumps({"kapitel": kapitel}, ensure_ascii=False).encode("utf-8")))
-
-
 def _bibel(tmp, conf, ziel):
     from zaehlung import zuordnung
     zeilen = list(sword.bibel_zeilen(tmp, conf))
@@ -158,7 +127,7 @@ def holen(mod_id, bestaetigt):
             return {"error": "Der Download war unvollständig – bitte noch einmal versuchen."}
         if conf.get("DistributionLicense", "").strip() != m["lizenz"]:
             return {"error": f"Die Lizenz bei CrossWire hat sich geändert („{conf.get('DistributionLicense')}“) – nicht geladen."}
-        {"kommentar": _kommentar, "bibel": _bibel, "lexikon": _lexikon}[m["art"]](tmp, conf, ziel)
+        {"bibel": _bibel, "lexikon": _lexikon}[m["art"]](tmp, conf, ziel)
         info = {"id": mod_id, "art": m["art"], "titel": m["titel"], "lizenz": m["lizenz"],
                 "version": conf.get("Version", ""), "about": conf.get("About", "")[:4000]}
         (ziel / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -198,12 +167,6 @@ def anmelden():
                                     "gruppe": "selbst geladen", "zuordnung": str(o / "zuordnung.txt.gz")}
         bibel.TITEL[i["id"]] = bibel.FASSUNGEN[i["id"]]["titel"]
         bibel.DATEI[i["id"]] = bibel.FASSUNGEN[i["id"]]["datei"]
-    bibliothek.ZUSATZ_KOMMENTARE.clear()
-    for i in installiert("kommentar"):
-        bibliothek.ZUSATZ_KOMMENTARE[i["id"]] = {"id": i["id"], "name": i["titel"], "sprache": "de", "lizenz": PERSOENLICH,
-                                                  "selbst_geladen": True, "pfad": str(_ordner() / i["id"] / "kommentar.json.gz")}
-    for k in [k for k in bibliothek._C if isinstance(k, str) and k.startswith("zusatz:")]:
-        bibliothek._C.pop(k)
     bibel.ZUSATZ_LEXIKA.clear()
     for i in installiert("lexikon"):
         bibel.ZUSATZ_LEXIKA["kautz"] = _ordner() / i["id"] / "lexikon.json.gz"

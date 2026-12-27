@@ -63,41 +63,17 @@
     "quelle": "Theographic Bible Metadata (Robert Rouse), Easton 1897",
     "lizenz": "CC BY-SA 4.0"
   },
-  "app/daten/uebersetzt/bibliothek_de.json": {
-    "quelle": "Übersetzung von Easton's Bible Dictionary aus Theographic",
-    "lizenz": "CC BY-SA 4.0"
+  "app/daten/bibel/geschichte.json": {
+    "quelle": "Eigene Texte (Zeit der Bücher, geschichtliche Belege mit Quellenangabe)",
+    "lizenz": "Eigene Arbeit"
+  },
+  "app/daten/bibel/namen_fakten.json.gz": {
+    "quelle": "STEPBible-Data TBESH (übersetzt, gekürzt), neutestamentliche Namen eigene Ergänzung",
+    "lizenz": "CC BY 4.0"
   },
   "app/daten/bibel/karte.json.gz": {
     "quelle": "Natural Earth 1:10m",
     "lizenz": "Gemeinfrei"
-  },
-  "app/daten/bibel/kommentare/verzeichnis.json": {
-    "quelle": "Eigene Arbeit (Verzeichnis)",
-    "lizenz": "Eigene Arbeit"
-  },
-  "app/daten/bibel/kommentare/rieger.json.gz": {
-    "quelle": "CrossWire / bible.helloao.org, Rieger",
-    "lizenz": "Gemeinfrei"
-  },
-  "app/daten/bibel/kommentare/mak.json.gz": {
-    "quelle": "CrossWire / bible.helloao.org, Matthias Ansorg",
-    "lizenz": "Gemeinfrei (laut CrossWire)"
-  },
-  "app/daten/bibel/kommentare/matthew-henry.json.gz": {
-    "quelle": "bible.helloao.org, Matthew Henry",
-    "lizenz": "Gemeinfrei"
-  },
-  "app/daten/bibel/kommentare/jamieson-fausset-brown.json.gz": {
-    "quelle": "bible.helloao.org, Jamieson-Fausset-Brown",
-    "lizenz": "Gemeinfrei"
-  },
-  "app/daten/bibel/kommentare/keil-delitzsch.json.gz": {
-    "quelle": "bible.helloao.org, Keil & Delitzsch",
-    "lizenz": "Gemeinfrei"
-  },
-  "app/daten/bibel/kommentare/tyndale.json.gz": {
-    "quelle": "Tyndale Open Study Notes",
-    "lizenz": "CC BY-SA 4.0"
   },
   "app/daten/bibel/elb1871.txt.gz": {
     "quelle": "CrossWire SWORD-Modul GerElb1871",

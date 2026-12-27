@@ -98,6 +98,6 @@ def test_module_aktionen(laufend):
     port, pfad = laufend
     ck = _anmelden(port, pfad)
     d = json.loads(_req(port, "POST", "/api/module_liste", {}, ck)[2])
-    assert {m["id"] for m in d["module"]} >= {"GerKingComments", "GerStrongsGreek"}
-    d = json.loads(_req(port, "POST", "/api/module_holen", {"id": "GerKingComments"}, ck)[2])
+    assert {m["id"] for m in d["module"]} >= {"GerSch", "GerStrongsGreek"}
+    d = json.loads(_req(port, "POST", "/api/module_holen", {"id": "GerSch"}, ck)[2])
     assert "Lizenz" in d["error"]          # ohne Bestätigung nichts laden

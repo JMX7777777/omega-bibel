@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Omega-Bibel</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
 <script>try { const d = localStorage.getItem("omegaDesign"); if (d === "hell" || d === "dunkel") document.documentElement.dataset.design = d; } catch (e) {}</script>
 <style>
 :root{
@@ -162,35 +163,68 @@ footer.hatText #gBtn{display:none}
 .c1{background:linear-gradient(135deg,#5b8cff,#3b5bdb)}.c2{background:linear-gradient(135deg,#a274ff,#7048e8)}.c3{background:linear-gradient(135deg,#ffb347,#f76707)}.c4{background:linear-gradient(135deg,#3dd5f3,#0b7285)}
 .c5{background:linear-gradient(135deg,#ffd43b,#e8a400)}.c6{background:linear-gradient(135deg,#ff8787,#e03131)}.c7{background:linear-gradient(135deg,#63e6be,#0ca678)}.c8{background:linear-gradient(135deg,#f783ac,#c2255c)}.c9{background:linear-gradient(135deg,#74c0fc,#7950f2)}
 /* Bibel-Leser (22.12.2026): Wählregister Buch -> Kapitel -> Vers */
-#bibelSeite{position:fixed;inset:0;z-index:8;display:none;flex-direction:column;max-width:780px;margin:0 auto;background:var(--bg);background-image:inherit;animation:hoch .3s cubic-bezier(.2,.8,.2,1)}
+#bibelSeite{position:fixed;inset:0;z-index:8;display:flex;flex-direction:column;background:var(--bg);background-image:inherit;animation:hoch .3s cubic-bezier(.2,.8,.2,1)}
 #bbLeiste{display:flex;gap:5px;align-items:center;padding:8px 10px;border-bottom:1px solid var(--line)}
 #bbLeiste #bbOrt{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700;font-size:15px;padding:10px 6px;border-radius:14px}
 #bbLeiste .pfeil{width:34px;flex:none;padding:10px 0;border-radius:14px}
 #bbFassung{width:auto;max-width:27%;flex:none;font-size:13px;padding-left:8px}
 #bbWahl{display:none;flex-direction:column;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);max-height:62vh;overflow-y:auto}
 #bbWahl.offen{display:flex}
-#bbReiter{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+#bbReiter{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
 #bbReiter button{padding:10px 1px;border-radius:12px;font-weight:600;font-size:11.5px}
 #bbReiter button.an{background:var(--accentSoft);border-color:rgba(109,139,255,.65)}
-#bbSuche{display:flex;gap:6px}#bbSuche input{flex:1}
 #bbGitter b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:8px 2px 6px}
 .bbBuecher{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
 .bbBuecher button{padding:10px 6px;border-radius:12px;font-size:13px;line-height:1.2;text-align:center;word-break:break-word}
 .bbZahlen{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
 .bbZahlen button{padding:11px 0;border-radius:12px;font-size:15px;font-weight:600}
 #bbGitter button.an{background:var(--accentSoft);border-color:rgba(109,139,255,.65)}
-#bbText{flex:1;overflow-y:auto;padding:18px 18px calc(40px + env(safe-area-inset-bottom));font-family:Georgia,"Times New Roman",serif;font-size:19px;line-height:1.7}
+#bbText{flex:1;overflow-y:auto;padding:18px 18px calc(40px + env(safe-area-inset-bottom));font-family:Georgia,"Times New Roman",serif;font-size:var(--schrift,19px);line-height:1.7}
 #bbText h2{font-family:inherit;font-size:15px;font-weight:normal;color:var(--muted);text-align:center;margin:0 0 14px}
 #bbText p{margin:0;text-align:justify}
 #bbText span{border-radius:4px;transition:background 1.5s}
 #bbText span.ziel{background:rgba(255,200,60,.35)}
-.jw{color:var(--jesus)}#bbRot.an{color:var(--jesus);border-color:var(--jesus)}
+.jw{color:var(--jesus)}
 .f-gelb{background:rgba(255,213,74,.45)}.f-gruen{background:rgba(110,214,90,.42)}.f-blau{background:rgba(96,184,255,.42)}
 .f-rosa{background:rgba(255,128,190,.42)}.f-orange{background:rgba(255,160,70,.45)}.f-lila{background:rgba(170,140,255,.45)}
 #bbText .v.sel{text-decoration:underline dotted 2px;text-underline-offset:5px}
 #bbText .w.selw{text-decoration:underline 3px;text-decoration-color:var(--accent);text-underline-offset:5px}
 #bbMark{display:none;flex-direction:column;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line2);background:var(--bg2)}
 #bbMark.offen{display:flex;max-height:72vh;overflow-y:auto;flex-shrink:1;min-height:0}
+/* Ein Menü für alles (27.12.2026, Wunsch Jim): am Laptop fest links, auf schmalen Fenstern zum Aufklappen */
+#bibelSeite>header{flex-wrap:wrap;gap:10px;flex:none}#bbLogo{flex:none;width:38px;height:38px}#bbLogo svg{width:38px;height:38px;display:block}
+#bbMenuAn,#bibelSeite>header #bbLesenAn{width:auto;padding:0 13px;display:flex;align-items:center;gap:7px;font-size:14px;font-weight:600;white-space:nowrap}
+#bbSuche{display:flex;gap:6px;order:5;flex:1 0 100%}#bbSuche input{flex:1;min-width:0;padding:9px 13px;font-size:15px;border-radius:13px}#bibelSeite #bbGehe{width:auto;padding:0 15px;font-size:14px;font-weight:600}
+#bbMenu{position:fixed;left:0;top:0;bottom:0;z-index:12;width:min(270px,84vw);display:none;flex-direction:column;gap:2px;padding:12px 10px 24px;overflow-y:auto;background:var(--bg2);border-right:1px solid var(--line2);box-shadow:var(--shadow)}
+#bbMenu.offen{display:flex}#bbMenuDunkel{display:none;position:fixed;inset:0;z-index:11;background:rgba(0,0,0,.5)}#bbMenu.offen+#bbMenuDunkel{display:block}
+#bbMenu h4{margin:10px 10px 3px;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:650;color:var(--muted)}#bbMenu h4:first-child{margin-top:0}
+#bbMenu>button,#bbMenu>a{display:flex;align-items:center;gap:11px;width:100%;flex:none;padding:7px 10px;border:1px solid transparent;border-radius:11px;background:none;color:var(--text);font-size:14.5px;font-weight:500;text-align:left;text-decoration:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+#bbMenu>button:hover,#bbMenu>a:hover{background:var(--glass2)}#bbMenu>button.an:not(.schalter){background:var(--accentSoft);border-color:rgba(109,139,255,.65);font-weight:650}
+#bbMenu svg.i{color:var(--accentText)}#bbMenu span{flex:1}
+.schalter i{flex:none;width:36px;height:21px;border-radius:99px;background:var(--line2);position:relative;transition:background .2s}.schalter i:after{content:"";position:absolute;left:3px;top:3px;width:15px;height:15px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.4);transition:transform .2s}
+.schalter.an i{background:var(--accent)}.schalter.an i:after{transform:translateX(15px)}
+.groesse{display:flex;align-items:center;gap:6px;padding:4px 10px;font-size:14.5px;font-weight:500}.groesse button{padding:4px 12px;border-radius:9px;font-size:14px}
+#bbWahl .kopf{display:flex;align-items:center;gap:8px}#bbWahl .kopf b{flex:1;font-size:17px;letter-spacing:-.01em}
+#bibelSeite :focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+@media(min-width:900px){
+  #bibelSeite:not(.lesen){display:grid;grid-template:"kopf kopf kopf kopf" auto "menu leiste leiste leiste" auto "menu wahl text mark" minmax(0,1fr) / auto auto minmax(0,1fr) auto}
+  #bibelSeite>header{grid-area:kopf;flex-wrap:nowrap}#bibelSeite>header b{flex:none;min-width:150px}#bbSuche{order:0;flex:1;max-width:560px;margin:0 auto}
+  #bbMenu{grid-area:menu;position:static;display:flex;width:236px;box-shadow:none;background:none;border-right:1px solid var(--line)}
+  #bbMenu.offen+#bbMenuDunkel{display:none}#bibelSeite.ohneMenu #bbMenu,#bibelSeite.lesen #bbMenu{display:none}
+  #bbLeiste{grid-area:leiste;justify-content:center;padding:7px 14px}#bbLeiste #bbOrt{flex:0 1 300px}#bbLeiste .pfeil{width:44px}#bbFassung{max-width:230px;padding-right:38px}
+  #bbWahl{grid-area:wahl;width:clamp(330px,33vw,460px);max-height:none;border-bottom:0;border-right:1px solid var(--line);padding:14px 16px 24px}
+  #bbText{grid-area:text;padding:24px max(26px,calc(50% - 370px)) 40px}#bbText p{text-align:left;hyphens:manual}
+  #bbMark{grid-area:mark;width:clamp(330px,31vw,430px);border-top:0;border-left:1px solid var(--line2);padding:14px 16px 24px}#bbMark.offen{max-height:none}
+  #bibelSeite ::-webkit-scrollbar{width:10px}#bibelSeite ::-webkit-scrollbar-thumb{background:var(--line2);border-radius:9px;border:2px solid transparent;background-clip:padding-box}
+}
+@media(max-height:860px){#bbMenu{padding:8px 10px 10px;gap:0}#bbMenu h4{margin:6px 10px 1px}#bbMenu>button,#bbMenu>a{padding:4px 10px;font-size:14px}#bbMenu svg.i{width:18px;height:18px}.groesse{padding:2px 10px}.groesse button{padding:2px 11px}}
+@media(min-width:900px) and (max-width:1499px){#bibelSeite:has(#bbMark.offen) #bbWahl{display:none}}
+/* Lesemodus (26.12.2026, Wunsch Jim): nur der Bibeltext, unten Vorheriges und Nächstes */
+#bbUnten{display:none}#bbText .lk{display:none}
+#bibelSeite.lesen>header,#bibelSeite.lesen #bbLeiste,#bibelSeite.lesen #bbWahl,#bibelSeite.lesen #bbMark,#bibelSeite.lesen .weiter,#bibelSeite.lesen .zurueck,#bibelSeite.lesen .nz{display:none}
+#bibelSeite.lesen #bbText{padding:calc(22px + env(safe-area-inset-top)) max(20px,calc(50% - 360px)) 30px}#bibelSeite.lesen #bbText .lk{display:inline}
+#bibelSeite.lesen #bbUnten{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;padding:8px max(12px,calc(50% - 370px)) calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+#bbUnten button{padding:13px 6px;border-radius:14px;font-size:15px;font-weight:600}#bbUnten button:disabled{opacity:.3}#bbUnten #bbLesenAus{padding:13px 15px;color:var(--muted)}
 #bbMark .kopf{display:flex;align-items:center;gap:8px}#bbMark .kopf b{flex:1;font-size:15px}
 #bbModus{display:grid;grid-template-columns:1fr 1fr;gap:6px}#bbModus button{padding:9px 4px;border-radius:12px;font-size:14px;font-weight:600}
 #bbModus button.an{background:var(--accentSoft);border-color:rgba(109,139,255,.65)}
@@ -215,11 +249,10 @@ footer.hatText #gBtn{display:none}
 .bbQv b{font-size:14px}.bbQv span{font-family:Georgia,serif;font-size:14px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 #bbText .nz{font-family:system-ui,sans-serif;font-size:13px;color:var(--accent);cursor:pointer;padding:0 3px;vertical-align:super}
 #bbText .zurueck{display:block;margin:0 auto 12px;font-family:system-ui,sans-serif}
-#bbPar,#bbRot{width:34px;flex:none;padding:10px 0;border-radius:14px;font-size:15px}#bbPar.an{background:var(--accentSoft);border-color:rgba(109,139,255,.65)}
 .parZeile{display:grid;gap:4px 14px;padding:10px 0;border-bottom:1px solid var(--line)}
 .parZeile div{text-align:left}.parZeile small{display:block;font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
 @media(min-width:700px){.parZeile{grid-template-columns:repeat(var(--n),1fr)}}
-#bbText.par{font-size:16px;line-height:1.55}
+#bbText.par{font-size:calc(var(--schrift,19px) - 3px);line-height:1.55}
 .gtWort{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:baseline;text-align:left;padding:9px 11px;border-radius:12px;font-weight:400}
 .gtWort .ur{grid-row:span 2;font-size:24px;line-height:1.2;min-width:3.2em;text-align:center;font-family:"SBL Hebrew","Ezra SIL","Times New Roman",serif}
 .gtWort .ur.hebr{direction:rtl}.gtWort b{font-size:15px}.gtWort .kl{font-size:12px;color:var(--muted)}
@@ -230,6 +263,9 @@ footer.hatText #gBtn{display:none}
 .gtErkl div{white-space:pre-wrap;font-size:13px;line-height:1.45;color:var(--muted);max-height:30vh;overflow-y:auto}
 .vtTreffer{display:flex;flex-direction:column;gap:6px}.vtTreffer .bbQv span{display:block;-webkit-line-clamp:unset;overflow:visible}.vtTreffer mark{background:rgba(255,214,90,.45);color:inherit;border-radius:3px;padding:0 1px}
 .kmChips{display:flex;flex-wrap:wrap;gap:6px}.kmChips button{padding:6px 11px;border-radius:999px;font-size:13px;font-weight:600}
+.hgTeil{display:flex;flex-direction:column;gap:6px}.hgTeil h4{margin:6px 0 0;font-size:12.5px;letter-spacing:.02em;color:var(--muted);font-weight:600}
+.hgNamen{display:flex;flex-wrap:wrap;gap:6px}.hgName{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:7px 12px;border-radius:14px;text-align:left;max-width:100%}.hgName b{font-size:14px}.hgName small{font-weight:400;color:var(--muted);font-size:12px}
+.hgBeleg{border-left:3px solid var(--accent);padding:2px 0 2px 11px;margin:4px 0 8px;font-size:14.5px;line-height:1.45;display:flex;flex-direction:column;gap:3px}.hgBeleg a{color:inherit}.hgJahr{font-size:12.5px;color:var(--muted)}.hgOffen{font-style:normal;border:1px solid var(--line2);border-radius:999px;padding:0 7px;font-size:11.5px;white-space:nowrap}
 .kmBox{border:1px solid var(--line2);border-radius:14px;padding:0 12px}
 .kmBox summary{cursor:pointer;padding:11px 0;font-weight:600;font-size:14px;list-style:none;display:flex;gap:8px;align-items:center}
 .kmBox summary small{font-weight:400;color:var(--muted);font-size:12px}
@@ -245,7 +281,7 @@ footer.hatText #gBtn{display:none}
 #bbExtra #kaBox{height:38vh}
 #kaBox svg{width:100%;height:100%;display:block}
 #kaBox .zoom{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
-#kaBox .zoom button{width:38px;height:38px;border-radius:10px;font-size:20px;padding:0}
+#kaBox .zoom button{background:rgba(20,24,34,.82);color:#fff;width:38px;height:38px;border-radius:10px;font-size:20px;padding:0}
 .skEdit{display:flex;flex-direction:column;gap:6px}.skEdit label{font-size:12.5px;color:var(--muted);margin-top:6px}
 .skEdit input,.skEdit textarea{width:100%;padding:9px;border-radius:10px;font-size:14.5px;line-height:1.4;font-family:inherit}.skEdit textarea{min-height:90px;resize:vertical}
 .skAbs{border:1px solid var(--line2);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:6px}
@@ -321,27 +357,46 @@ input[type=checkbox]{width:22px!important;height:22px;accent-color:var(--accent)
 </head>
 <body>
 <div id="bibelSeite">
-  <header><span style="font-size:26px;font-weight:700;color:var(--accent2,#8ab4ff);width:34px;text-align:center">Ω</span><b>Omega-Bibel<small id="bbTitel">…</small></b><a id="bbUeber" href="/ueber" class="ghost small" title="Quellen und Lizenzen">ⓘ</a></header>
+  <header><button id="bbMenuAn" title="Menü"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menü</span></button><span id="bbLogo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3a8f"/><stop offset="1" stop-color="#150f3d"/></linearGradient><linearGradient id="lgB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#e9a93a"/></linearGradient></defs><rect x="1" y="1" width="62" height="62" rx="15" fill="url(#lgA)"/><path d="M18.5 37.5h8.2v-1.6c-4-2.5-6.4-6.6-6.4-11.4a11.7 11.7 0 0 1 23.4 0c0 4.8-2.4 8.9-6.4 11.4v1.6h8.2" fill="none" stroke="url(#lgB)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 54.5c-5.6-4-13-5.2-22-4.2v-6.6c9-1 16.4.2 22 4.2 5.6-4 13-5.2 22-4.2v6.6c-9-1-16.4.2-22 4.2z" fill="#fff"/><path d="M32 48v6.3" stroke="#2b3a8f" stroke-width="1.6"/></svg></span><b>Omega-Bibel<small id="bbTitel">…</small></b>
+    <div id="bbSuche"><input id="bbEingabe" placeholder="Stelle (Hos 1,8) oder Wort (Gnade)" autocomplete="off"><button id="bbGehe">Suchen</button></div>
+    <button id="bbLesenAn" title="Nur den Text lesen, im Vollbild">📖 Lesen</button></header>
+  <nav id="bbMenu">
+    <h4>Lesen</h4>
+    <button data-r="stelle"><svg class="i" viewBox="0 0 24 24"><path d="M12 6c-2-1.6-5-2-8-1.6v14c3-.4 6 0 8 1.6 2-1.6 5-2 8-1.6v-14c-3-.4-6 0-8 1.6zM12 6v14"/></svg><span>Bibelstelle wählen</span></button><button data-r="lesen"><svg class="i" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Nur lesen (Vollbild)</span></button><button data-r="fassung"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h9M8.500 3v2M11 5c-1 4-3.500 7-7 8.500M6 8c1 2.500 3 4.500 6 5.500M12.500 21l4-10 4 10M14 17.500h5"/></svg><span>Übersetzung wählen</span></button>
+    <button data-r="module"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span>Zusatzbibeln</span></button>
+    <h4>Suchen und verstehen</h4>
+    <button data-r="wort"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M20 20l-4.300-4.300"/></svg><span>Wort suchen</span></button><button data-r="thema"><svg class="i" viewBox="0 0 24 24"><path d="M12 20s-7.500-4.600-7.500-10A4.300 4.300 0 0 1 12 7.300 4.300 4.300 0 0 1 19.500 10c0 5.400-7.500 10-7.500 10z"/></svg><span>Thema suchen</span></button><button data-r="lexikon"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20c.5-4 3-6 6.500-6s6 2 6.500 6M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.500c2 .8 3.200 2.700 3.500 5.500"/></svg><span>Personen und Orte</span></button>
+    <button data-r="zeit"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/></svg><span>Zeitleiste</span></button><button data-r="karte"><svg class="i" viewBox="0 0 24 24"><path d="M9 4L3.500 6.500v13L9 17l6 2.500 5.500-2.500V4L15 6.500 9 4zM9 4v13M15 6.500v13"/></svg><span>Karte</span></button>
+    <h4>Meine Sachen und Schule</h4>
+    <button data-r="markiert"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1-4.500L16 4.500l3.500 3.500L8.500 19 4 20zM13.500 7l3.500 3.500"/></svg><span>Markiert und Notizen</span></button>
+    <button data-r="lek"><svg class="i" viewBox="0 0 24 24"><path d="M12 5L2 9.500 12 14l10-4.500L12 5zM6 11.500V16c2 2 10 2 12 0v-4.500"/></svg><span>Lektionen</span></button><button data-r="plan"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="5.500" width="16" height="15" rx="2.500"/><path d="M4 10h16M8.500 3v4M15.500 3v4M9 15l2 2 4-4"/></svg><span>Lesepläne</span></button>
+    <h4>Ansicht</h4>
+    <button class="schalter" id="bbPar" title="Übersetzungen nebeneinander"><span>Nebeneinander</span><i></i></button>
+    <button class="schalter" id="bbRot" title="Worte Jesu rot hervorheben"><span>Worte Jesu rot</span><i></i></button>
+    <button class="schalter" id="bbDunkel" title="Heller oder dunkler Bildschirm"><span>Dunkel</span><i></i></button>
+    <div class="groesse"><span>Schrift</span><button id="bbKlein" title="Schrift kleiner">A−</button><button id="bbGross" title="Schrift größer">A+</button></div>
+    <a id="bbUeber" href="/ueber"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 11v5M12 8v.1"/></svg><span>Quellen</span></a>
+  </nav>
+  <div id="bbMenuDunkel"></div>
   <div id="bbLeiste">
     <button class="ghost pfeil" id="bbZurueck" title="Voriges Kapitel">‹</button>
     <button id="bbOrt" title="Buch, Kapitel und Vers wählen">…</button>
     <button class="ghost pfeil" id="bbVor" title="Nächstes Kapitel">›</button>
     <select id="bbFassung" title="Übersetzung"></select>
-    <button class="ghost" id="bbPar" title="Übersetzungen nebeneinander">⇆</button>
-    <button class="ghost" id="bbRot" title="Worte Jesu rot hervorheben">✝</button>
   </div>
   <div id="bbWahl">
-    <div id="bbReiter"><button data-r="buch">Buch</button><button data-r="kapitel">Kapitel</button><button data-r="vers">Vers</button><button data-r="markiert">Markiert</button><button data-r="lexikon">Lexikon</button><button data-r="schule">Schule</button><button data-r="module">Zusatz</button></div>
-    <div id="bbSuche"><input id="bbEingabe" placeholder="Stelle (Hos 1,8) oder Wort (Gnade)" autocomplete="off"><button id="bbGehe">Gehe</button><button id="bbWortSuche" class="ghost" title="Wort in der ganzen Bibel suchen">🔎</button><button id="bbThema" class="ghost" title="Bibelstellen zu einem Thema (z. B. Angst, Liebe, Müdigkeit)">Thema</button></div>
+    <div class="kopf"><b id="bbWahlTitel"></b><button class="ghost small" id="bbWahlAus" title="Schließen">✕</button></div>
+    <div id="bbReiter"><button data-r="buch">Buch</button><button data-r="kapitel">Kapitel</button><button data-r="vers">Vers</button></div>
     <div id="bbGitter"></div>
   </div>
   <div id="bbText"></div>
+  <div id="bbUnten"><button class="ghost" id="bbUZ">‹ Vorheriges</button><button class="ghost" id="bbLesenAus" title="Lesemodus beenden">✕</button><button class="ghost" id="bbUV">Nächstes ›</button></div>
   <div id="bbMark">
     <div class="kopf"><b id="bbMarkOrt"></b><button class="ghost small" id="bbMarkZu" title="Schließen">✕</button></div>
     <div id="bbModus"><button data-m="vers">Ganzer Vers</button><button data-m="wort">Nur Wörter</button></div>
     <div class="small muted" id="bbMarkTipp"></div>
     <div id="bbFarben"><button class="punkt gelb" data-f="gelb" title="Gelb"></button><button class="punkt gruen" data-f="gruen" title="Grün"></button><button class="punkt blau" data-f="blau" title="Blau"></button><button class="punkt rosa" data-f="rosa" title="Rosa"></button><button class="punkt orange" data-f="orange" title="Orange"></button><button class="punkt lila" data-f="lila" title="Lila"></button><button class="ghost weg" id="bbMarkWeg">Entfernen</button></div>
-    <div id="bbAktionen"><button data-a="qv">🔗 Querverweise</button><button data-a="notiz">✎ Notiz</button><button data-a="grund">א Ω Grundtext</button><button data-a="komm">📖 Kommentar</button></div>
+    <div id="bbAktionen"><button data-a="hg">🧭 Hintergrund</button><button data-a="qv">🔗 Querverweise</button><button data-a="notiz">✎ Notiz</button><button data-a="grund">א Ω Grundtext</button></div>
     <div id="bbExtra"></div>
   </div>
 </div>
@@ -360,10 +415,10 @@ const BB = {inhalt: null, ue: localStorage.getItem("bbUe") || "", code: "", kap:
 try { Object.assign(BB, JSON.parse(localStorage.getItem("bbOrt") || "{}")); } catch (e) {}
 const bbBuch = c => (BB.inhalt || []).find(b => b.code === c);
 async function bibelOeffnen() {
-  $("#bibelSeite").style.display = "flex";
   if (!BB.inhalt) await bbInhaltLaden();
   if (!BB.inhalt) return;
   if (!bbBuch(BB.code)) { BB.code = "JOH"; BB.kap = 1; BB.vers = 1; }
+  if (sessionStorage.getItem("bbLesen")) $("#bibelSeite").classList.add("lesen");
   bbLese(BB.code, BB.kap, BB.vers);
 }
 async function bbInhaltLaden() {
@@ -390,6 +445,7 @@ async function bbLese(code, kap, vers) {
   localStorage.setItem("bbOrt", JSON.stringify({code, kap, vers: BB.vers}));
   $("#bbOrt").textContent = `${b.name} ${kap}` + (vers > 1 ? `,${vers}` : "") + " ▾";
   const t = $("#bbText");
+  bbEnden();
   bbZeichne();
   bbWahlZu();
   const ziel = vers > 1 && t.querySelector("#bv" + vers);
@@ -423,7 +479,7 @@ function bbZeichne() {
   if (BB.par) return bbParZeichnen();
   t.classList.remove("par");
   const zur = BB.zurueck ? `<button class="ghost small zurueck" id="bbZur">‹ zurück zu ${esc(BB.zurueck.name)}</button>` : "";
-  t.innerHTML = `${zur}<h2>${esc(b.name)}</h2><p>${BB.verse.map(bbVersHtml).join(" ")}</p>
+  t.innerHTML = `${zur}<h2>${esc(b.name)}<span class="lk"> ${BB.kap}</span></h2><p>${BB.verse.map(bbVersHtml).join(" ")}</p>
     <div class="weiter"><button class="ghost small" id="bbZ2">‹ Voriges Kapitel</button><button class="ghost small" id="bbV2">Nächstes Kapitel ›</button></div>`;
   t.scrollTop = oben;
   $("#bbZ2").onclick = bbVoriges; $("#bbV2").onclick = bbNaechstes;
@@ -445,7 +501,7 @@ async function bbParZeichnen() {
 $("#bbRot").classList.toggle("an", BB.rot);
 $("#bbRot").onclick = () => { BB.rot = !BB.rot; localStorage.setItem("bbRot", BB.rot ? "1" : "0"); $("#bbRot").classList.toggle("an", BB.rot);
   toast(BB.rot ? "Worte Jesu werden rot hervorgehoben" : "Worte Jesu nicht mehr hervorgehoben"); bbZeichne(); };
-$("#bbPar").onclick = () => { BB.par = !BB.par; $("#bbPar").classList.toggle("an", BB.par); bbMarkZu(); bbZeichne(); };
+$("#bbPar").onclick = () => { if (!BB.inhalt) return; BB.par = !BB.par; $("#bbPar").classList.toggle("an", BB.par); bbMarkZu(); bbZeichne(); };
 // Markieren (Wunsch Jim, 22.12.2026): Vers antippen -> Farbleiste; ganzer Vers oder nur Wörter, Farbe nach Wahl
 function bbMarkZeigen() {
   const b = bbBuch(BB.code), s = BB.sel;
@@ -457,6 +513,7 @@ function bbMarkZeigen() {
 }
 function bbMarkZu() { BB.sel = null; $("#bbMark").classList.remove("offen"); $("#bbExtra").innerHTML = ""; document.querySelectorAll("#bbAktionen button").forEach(x => x.classList.remove("an")); }
 $("#bbText").onclick = e => {
+  if (bbLiest()) return;                          // im Lesemodus stört kein Antippen
   const nz = e.target.closest(".nz");
   if (nz) { const vers = +nz.dataset.nz; BB.sel = {vers, w: [1, 1], modus: "vers", erstesWort: 1}; bbZeichne(); bbMarkZeigen(); bbNotiz(); return; }
   const w = e.target.closest(".w"), v = e.target.closest(".v");
@@ -538,101 +595,68 @@ async function bbLexikon(w, hebr) {
     bbLese(q.code, q.kap, q.vers);
   });
 }
-// Stufe 3: Bibliothek – Kommentare zum Vers, Personen und Orte im Vers, Lexikon
-// Eigene KI (23.12.2026, Wunsch Jim): Text + Anweisung kopieren, Übersetzung wieder einfügen und für immer speichern
+// Text in die Zwischenablage (Lektionen mit der eigenen KI)
 async function inAblage(text) {
   try { await navigator.clipboard.writeText(text); return true; } catch (e) {
     const t = document.createElement("textarea"); t.value = text; t.style.position = "fixed"; t.style.opacity = "0";
     document.body.appendChild(t); t.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e2) {} t.remove(); return ok;
   }
 }
-async function kiKopieren(schluessel, knopf) {
-  const r = await hx("bibel_kopiervorlage", {schluessel});
-  if (!r || r.error) { knopf.textContent = (r && r.error) || "Fehler"; return; }
-  const ok = await inAblage(r.text);
-  const alt = knopf.textContent;
-  knopf.textContent = ok ? "✓ Kopiert – jetzt in deine KI einfügen" : "Kopieren ging nicht";
-  setTimeout(() => { knopf.textContent = alt; }, 3500);
+// Stufe 3: Hintergrund zum Vers (26.12.2026, Wunsch Jim: Fakten statt Prediger-Meinungen) – wo, wann, wer, Namen, Belege
+const ORTSARTEN = {City: "Stadt", Settlement: "Ortschaft", Water: "Gewässer", Mountain: "Berg", Region: "Gegend", Landmark: "Wegmarke / Bauwerk", Valley: "Tal", Island: "Insel", Path: "Weg"};
+const sicherLink = u => /^https:\/\//.test(u || "") ? esc(u) : "";
+function belegHtml(f, sprung) {
+  const l = sicherLink(f.link);
+  return `<div class="hgBeleg"><b>${esc(f.titel)}</b><span class="hgJahr">${esc(f.jahr)}${f.offen ? ' <i class="hgOffen">Einordnung offen</i>' : ""}</span><div>${esc(f.text)}</div>
+    <div class="small muted">Quelle: ${esc(f.quelle)}${l ? ` · <a href="${l}" target="_blank" rel="noopener noreferrer">mehr dazu</a>` : ""}${sprung ? ` · ${esc(f.stelle.stelle)}` : ""}</div></div>`;
 }
-function kiEinfuegen(schluessel, box, nachher) {
-  if (box.querySelector(".kiFeld")) return;
-  const f = document.createElement("div"); f.className = "kiFeld";
-  f.innerHTML = `<textarea placeholder="Hier die deutsche Übersetzung aus deiner KI einfügen" style="width:100%;min-height:120px"></textarea>
-    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:6px"><button class="ghost small" data-k="weg">Abbrechen</button><button class="primary small" data-k="ok">Speichern</button></div><div class="small muted" data-k="msg"></div>`;
-  box.appendChild(f);
-  f.scrollIntoView({block: "nearest"});             // sonst öffnet es sich unsichtbar unter dem Rand (Nutzertest 23.12.)
-  f.querySelector("textarea").focus({preventScroll: true});
-  f.querySelector('[data-k="weg"]').onclick = () => f.remove();
-  f.querySelector('[data-k="ok"]').onclick = async () => {
-    const r = await hx("bibel_eigene_uebersetzung", {schluessel, text: f.querySelector("textarea").value});
-    if (!r || r.error) { f.querySelector('[data-k="msg"]').textContent = (r && r.error) || "Fehler"; return; }
-    nachher();
-  };
+function bbSprung(q) {
+  if (BB.sel) { const b = bbBuch(BB.code); BB.zurueck = {code: BB.code, kap: BB.kap, vers: BB.sel.vers, name: `${b.name} ${BB.kap},${BB.sel.vers}`}; }
+  BB.wahlCode = ""; bbLese(q.code, q.kap, q.vers);
 }
-const kiKnoepfe = i => `<button class="small ghost" data-kk="${i}" title="Text mit Anweisung kopieren – in ChatGPT, Gemini, Claude … einfügen">📋 Für eigene KI kopieren</button><button class="small ghost" data-ke="${i}" title="Antwort deiner KI hier einfügen und speichern">📥 Übersetzung einfügen</button>`;
-const herkunftText = k => k.sprache === "de" ? "deutsch" : !zeigeDe() || !k.text_de ? "englisch" : k.selbst ? "selbst übersetzt" : "übersetzt";
-// EN | DE (23.12.2026): englische Texte auf Knopfdruck deutsch – aus den gespeicherten Übersetzungen, offline
-const zeigeDe = () => localStorage.getItem("omega_sprache") !== "en";
-const textVon = k => k.sprache === "de" ? k.text : (zeigeDe() && k.text_de) || k.text_en || k.text;
-const spracheSchalter = nachher => { const t = document.createElement("template");
-  t.innerHTML = `<div id="bbSprache" class="lxTabs"><span class="small muted">Englische Texte:</span><button class="ghost ${zeigeDe() ? "" : "an"}" data-l="en">EN</button><button class="ghost ${zeigeDe() ? "an" : ""}" data-l="de">DE</button></div>`;
-  const d = t.content.firstElementChild;
-  d.querySelectorAll("button").forEach(b => b.onclick = () => { localStorage.setItem("omega_sprache", b.dataset.l); nachher(); });
-  return d; };
-async function bbKommentar() {
+async function bbHintergrund() {
   const s = BB.sel; if (!s) return;
   const x = $("#bbExtra"); x.innerHTML = '<div class="muted small">Lade …</div>';
-  document.querySelectorAll("#bbAktionen button").forEach(k => k.classList.toggle("an", k.dataset.a === "komm"));
-  const r = await hx("bibel_kommentare", {code: BB.code, kapitel: BB.kap, vers: s.vers, uebersetzung: BB.ue});
+  document.querySelectorAll("#bbAktionen button").forEach(k => k.classList.toggle("an", k.dataset.a === "hg"));
+  const ort = {code: BB.code, kapitel: BB.kap, vers: s.vers, uebersetzung: BB.ue};
+  const r = await hx("bibel_hintergrund", ort);
+  if (BB.sel !== s) return;
   if (!r || r.error) { x.textContent = (r && r.error) || "Keine Verbindung."; return; }
-  const b = bbBuch(BB.code);
-  let html = "";
-  if (r.im_vers.length) html += `<div class="small muted">In diesem Vers:</div><div class="kmChips">${r.im_vers.map((p, i) => `<button class="ghost" data-p="${i}">${p.art === "p" ? "👤" : "📍"} ${esc(p.name)}</button>`).join("")}</div>`;
-  if (!r.kommentare.length) html += '<div class="muted small">Zu diesem Vers gibt es keinen Kommentar.</div>';
-  html += r.kommentare.map((k, i) => `<details class="kmBox" ${i === 0 ? "open" : ""}><summary>${esc(k.name)} <small>${k.ab > 1 ? "ab Vers " + k.ab + " · " : ""}${herkunftText(k)}</small></summary>
-    <div class="kmText" data-t="${i}">${esc(textVon(k))}</div>
-    <div class="kmFuss">${k.sprache === "de" || (zeigeDe() && k.text_de) ? "" : kiKnoepfe(i)}<span>${esc(k.lizenz)}</span></div></details>`).join("");
-  x.innerHTML = html + '<div class="small muted" style="opacity:.7">Quellen: bible.helloao.org (Kommentare), Theographic Bible Metadata (Personen und Orte, CC BY-SA 4.0).</div>';
-  if (r.kommentare.some(k => k.sprache !== "de")) x.prepend(spracheSchalter(bbKommentar));
-  x.querySelectorAll("[data-p]").forEach(k => k.onclick = () => { const p = r.im_vers[+k.dataset.p]; bbEintrag(p.art, p.id, x, bbKommentar); });
-  x.querySelectorAll("[data-kk]").forEach(k => k.onclick = () => kiKopieren(r.kommentare[+k.dataset.kk].schluessel, k));
-  x.querySelectorAll("[data-ke]").forEach(k => k.onclick = () => kiEinfuegen(r.kommentare[+k.dataset.ke].schluessel, k.closest(".kmBox"), bbKommentar));
+  const knopf = (p, art, i) => `<button class="ghost hgName" data-${art}="${i}"><b>${art === "p" ? "👤" : "📍"} ${esc(p.name)}</b>${p.bedeutung ? `<small>${esc(p.bedeutung)}</small>` : ""}${p.heute ? `<small>heute: ${esc(p.heute)}</small>` : ""}</button>`;
+  let html = `<div class="hgTeil"><h4>Wann</h4><div>${esc(r.zeit)}</div><div class="small muted">${esc(r.zeit_grund)}</div>${r.ereignisse.length ? `<div class="small">${r.ereignisse.map(e => esc(e.titel)).join(" · ")}</div>` : ""}</div>`;
+  if (r.orte.length) html += `<div class="hgTeil"><h4>${r.orte_im_kapitel ? "Wo (Orte in diesem Kapitel)" : "Wo"}</h4><div class="hgNamen">${r.orte.map((p, i) => knopf(p, "o", i)).join("")}</div></div>`;
+  if (r.personen.length) html += `<div class="hgTeil"><h4>Wer</h4><div class="hgNamen">${r.personen.map((p, i) => knopf(p, "p", i)).join("")}</div></div>`;
+  if (r.belege.length) html += `<div class="hgTeil"><h4>In der Geschichte belegt</h4>${r.belege.map(f => belegHtml(f)).join("")}</div>`;
+  if (r.belege_kapitel.length) html += `<details class="kmBox"><summary>Weitere Belege zu diesem Kapitel <small>${r.belege_kapitel.length}</small></summary><div style="padding-bottom:10px">${r.belege_kapitel.map(f => belegHtml(f, true)).join("")}</div></details>`;
+  x.innerHTML = html + '<div class="small muted" style="opacity:.7">Personen und Orte: Theographic Bible Metadata (CC BY-SA 4.0). Namen: STEPBible (CC BY 4.0); alte Namensbedeutungen sind nicht immer sicher.</div>';
+  x.querySelectorAll("[data-p]").forEach(k => k.onclick = () => bbEintrag("p", r.personen[+k.dataset.p].id, x, bbHintergrund));
+  x.querySelectorAll("[data-o]").forEach(k => k.onclick = () => bbEintrag("o", r.orte[+k.dataset.o].id, x, bbHintergrund));
 }
 async function bbEintrag(art, id, x, zurueck) {
   x.innerHTML = '<div class="muted small">Lade …</div>';
   const r = await hx("bibel_eintrag", {art, id, uebersetzung: BB.ue});
   if (!r || r.error) { x.textContent = (r && r.error) || "Keine Verbindung."; return; }
   const info = [];
-  if (r.englisch && r.englisch !== r.name) info.push("engl.: " + r.englisch);
-  if (r.auch) info.push("auch: " + r.auch);
-  if (r.geboren || r.gestorben) info.push((r.geboren ? "geb. um " + r.geboren : "") + (r.gestorben ? (r.geboren ? ", " : "") + "gest. um " + r.gestorben : ""));
-  const ARTEN = {City: "Stadt", Settlement: "Ortschaft", Water: "Gewässer", Mountain: "Berg", Region: "Gegend", Landmark: "Wegmarke / Bauwerk", Valley: "Tal", Island: "Insel", Path: "Weg"};
-  if (r.ortsart) info.push(ARTEN[r.ortsart] || r.ortsart);
-  if (r.hinweis) info.push(r.hinweis);
+  if (r.wort) info.push(r.wort + (r.umschrift ? " (" + r.umschrift + ")" : ""));
+  if (r.ortsart) info.push(ORTSARTEN[r.ortsart] || r.ortsart);
+  if (r.heute) info.push("heute: " + r.heute);
   const karte = r.lat != null ? `<button class="ghost small" id="lxKarte" style="align-self:flex-start">🗺 Auf der Karte zeigen</button>` : "";
   x.innerHTML = `${zurueck ? '<button class="ghost small" id="lxZur" style="align-self:flex-start">‹ zurück</button>' : ""}
-    <div class="lxKopf"><b>${r.art === "p" ? "👤" : r.art === "o" ? "📍" : "📘"} ${esc(r.name)}</b><div class="kl">${esc(info.join(" · "))}</div></div>
+    <div class="lxKopf"><b>${r.art === "p" ? "👤" : "📍"} ${esc(r.name)}</b><div class="kl">${esc(info.join(" · "))}</div></div>
+    ${r.bedeutung ? `<div><b>Name:</b> ${esc(r.bedeutung)}</div>` : ""}
+    ${r.fakt ? `<div style="white-space:pre-line">${esc(r.fakt)}</div>` : ""}
     ${(r.verwandt || []).length ? `<div class="kmChips">${r.verwandt.map((v, i) => `<button class="ghost" data-v="${i}">${esc(v.rolle)}: ${esc(v.name)}</button>`).join("")}</div>` : ""}
     ${karte}
-    ${r.text ? `<details class="kmBox" open><summary>Easton-Bibellexikon <small>${herkunftText(r)}</small></summary><div class="kmText" id="lxText">${esc(textVon(r))}</div>
-      <div class="kmFuss">${zeigeDe() && r.text_de ? "" : kiKnoepfe("lx")}<span>gemeinfrei (1897)</span></div></details>` : ""}
     ${r.stellen && r.stellen.length ? `<div class="small muted">Kommt in ${r.anzahl} Versen vor${r.anzahl > r.stellen.length ? `, die ersten ${r.stellen.length}` : ""}. Tippe eine Stelle an, um hinzuspringen.</div>` +
       r.stellen.map((q, i) => `<button class="bbQv" data-q="${i}"><b>${esc(q.stelle)}</b><span>${esc(q.text)}</span></button>`).join("") : ""}`;
   if (zurueck) $("#lxZur").onclick = () => zurueck(x);
   const kk = x.querySelector("#lxKarte"); if (kk) kk.onclick = () => bbKarte(x, id);
   x.querySelectorAll("[data-v]").forEach(k => k.onclick = () => bbEintrag("p", r.verwandt[+k.dataset.v].id, x, () => bbEintrag(art, id, x, zurueck)));
-  const box = x.querySelector(".kmBox"); if (box) box.before(spracheSchalter(() => bbEintrag(art, id, x, zurueck)));
-  const kiK = x.querySelector('[data-kk="lx"]'); if (kiK) kiK.onclick = () => kiKopieren(r.schluessel, kiK);
-  const ke = x.querySelector('[data-ke="lx"]'); if (ke) ke.onclick = () => kiEinfuegen(r.schluessel, ke.closest(".kmBox"), () => bbEintrag(art, id, x, zurueck));
-  x.querySelectorAll("[data-q]").forEach(k => k.onclick = () => {
-    const q = r.stellen[+k.dataset.q];
-    if (BB.sel) { const b = bbBuch(BB.code); BB.zurueck = {code: BB.code, kap: BB.kap, vers: BB.sel.vers, name: `${b.name} ${BB.kap},${BB.sel.vers}`}; }
-    BB.wahlCode = ""; bbLese(q.code, q.kap, q.vers);
-  });
+  x.querySelectorAll("[data-q]").forEach(k => k.onclick = () => bbSprung(r.stellen[+k.dataset.q]));
 }
 function toast(text) {                       // kurzer Hinweis unten (verschwindet von selbst)
   let t = document.getElementById("bbToast");
-  if (!t) { t = document.createElement("div"); t.id = "bbToast"; t.style.cssText = "position:fixed;left:50%;bottom:22px;transform:translateX(-50%);max-width:90vw;padding:10px 16px;border-radius:12px;background:rgba(20,24,34,.95);color:#fff;font-size:14px;z-index:9999;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:opacity .3s"; document.body.append(t); }
+  if (!t) { t = document.createElement("div"); t.id = "bbToast"; t.style.cssText = "position:fixed;left:50%;bottom:22px;transform:translateX(-50%);max-width:90vw;padding:10px 16px;border-radius:12px;background:rgba(20,24,34,.95);color:#fff;font-size:14px;z-index:9999;pointer-events:none;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:opacity .3s"; document.body.append(t); }
   t.textContent = text; t.style.opacity = "1"; clearTimeout(t._u); t._u = setTimeout(() => t.style.opacity = "0", 3500);
 }
 // Stufe 4: Bibelschule – Lektionen (Lehrer-Seite, Arbeitsblatt, Folien) und Lesepläne
@@ -658,18 +682,12 @@ function skHerunterladen(aktion, daten) {
     const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([r.html], {type: "text/html"})); a.download = r.dateiname; a.click();
   });
 }
-function bbSchuleTabs(g, an) {
-  const t = document.createElement("div"); t.className = "lxTabs";
-  t.innerHTML = [["lek", "🎓 Lektionen"], ["plan", "📅 Lesepläne"]].map(([k, n]) => `<button class="ghost ${k === an ? "an" : ""}" data-s="${k}">${n}</button>`).join("");
-  t.querySelectorAll("button").forEach(k => k.onclick = () => k.dataset.s === "lek" ? bbSchule(g) : bbLeseplaene(g));
-  g.prepend(t);
-}
 let skUhr = null;
 async function bbSchule(g) {
   clearTimeout(skUhr);
-  if (BB.reiter !== "schule" || !$("#bbWahl").classList.contains("offen")) return;
+  if (BB.ansicht !== "lek" || !$("#bbWahl").classList.contains("offen")) return;
   const r = await hx("schule_lektionen", {});
-  if (BB.reiter !== "schule") return;
+  if (BB.ansicht !== "lek") return;
   const alt = g.querySelector("#skEin");
   const eingabe = alt ? alt.value : (BB.skEingabe || (BB.code ? `${bbBuch(BB.code).name} ${BB.kap}` : ""));
   g.innerHTML = `<div class="skForm"><b>Neue Lektion vorbereiten</b>
@@ -677,11 +695,10 @@ async function bbSchule(g) {
     <div class="skReihe"><select id="skZiel"><option>Erwachsene in der Bibelschule</option><option>Jugendliche</option><option>Kinder (8–12 Jahre)</option><option>Neue im Glauben</option><option>Hauskreis</option></select>
     <select id="skDauer"><option value="45">45 Minuten</option><option value="60" selected>60 Minuten</option><option value="90">90 Minuten</option></select></div>
     <button id="skLos">📋 1. Für eigene KI kopieren</button>
-    <div class="small muted">Die App sammelt Bibeltext, Grundtext, Querverweise und gemeinfreie Kommentare und kopiert sie mit einer Anweisung. Füge alles in deine KI ein (ChatGPT, Gemini, Claude …).</div>
+    <div class="small muted">Die App sammelt Bibeltext, Grundtext, Querverweise, Zeit und geschichtliche Belege und kopiert sie mit einer Anweisung. Füge alles in deine KI ein (ChatGPT, Gemini, Claude …).</div>
     <textarea id="skAntwort" placeholder="2. Hier die ganze Antwort deiner KI einfügen" style="min-height:110px"></textarea>
     <button id="skEinfuegen">📥 2. Als Lektion speichern</button></div>
     <b>Meine Lektionen</b><div id="skListe" style="display:flex;flex-direction:column;gap:8px"></div>`;
-  bbSchuleTabs(g, "lek");
   if (BB.skZiel) $("#skZiel").value = BB.skZiel;
   if (BB.skDauer) $("#skDauer").value = BB.skDauer;
   $("#skLos").onclick = async () => {
@@ -775,9 +792,9 @@ async function bbLektionBearbeiten(g, id) {
 // ---------- Zusatz-Module (23.12.2026): nicht freie Werke selbst bei CrossWire laden, nur für den persönlichen Gebrauch ----------
 async function bbModule(g) {
   const r = await hx("module_liste", {});
-  if (BB.reiter !== "module") return;
+  if (BB.ansicht !== "module") return;
   if (!r || r.error) { g.textContent = (r && r.error) || "Keine Verbindung."; return; }
-  const art = {kommentar: "Kommentar", bibel: "Bibel", lexikon: "Lexikon"};
+  const art = {bibel: "Bibel", lexikon: "Lexikon"};
   g.innerHTML = `<div class="small muted">Diese Werke sind <b>nicht frei</b> und deshalb nicht in der Omega-Bibel enthalten. Du kannst sie selbst bei CrossWire herunterladen – nur für deinen persönlichen Gebrauch, nicht zum Weitergeben oder Verkaufen.</div>` +
     r.module.map((m, i) => `<div class="skKarte"><span class="tt">${esc(m.titel)}</span><span class="kl">${art[m.art]} · Lizenz: ${esc(m.lizenz)}</span>
       <span class="kl">${esc(m.hinweis)}</span>
@@ -806,14 +823,14 @@ async function bbModule(g) {
 async function bbLeseplaene(g, offen) {
   clearTimeout(skUhr);
   const r = await hx("schule_plaene", {});
+  if (BB.ansicht !== "plan") return;
   const p = (r && r.plaene) || [];
-  g.innerHTML = `<b>Lesepläne</b>` + p.map((x, i) => `<div class="skKarte"><span class="tt">${esc(x.name)}</span>
+  g.innerHTML = p.map((x, i) => `<div class="skKarte"><span class="tt">${esc(x.name)}</span>
     ${x.aktiv ? `<span class="kl">Begonnen am ${esc(x.start.split("-").reverse().join("."))} · heute Tag ${x.heute} von ${x.tage} · ${x.erledigt} Tage gelesen${x.rueckstand ? ` · ${x.rueckstand} Tage nachzuholen` : ""}</span>
       <div class="lpHeute">${(() => { const t = x.tage_liste[x.heute - 1]; return `<b style="text-transform:none;letter-spacing:0;color:inherit;font-size:14px;margin:4px 0">Heute: ${esc(t.lesen)}</b>`; })()}</div>
       <div class="skKn"><button class="ghost" data-lesen="${i}">📖 Heute lesen</button><button class="ghost" data-alle="${i}">${offen === x.id ? "Tage ausblenden" : "Alle Tage"}</button><button class="ghost" data-druck="${i}">🖨 Zum Austeilen</button><button class="ghost" data-ende="${i}">Beenden</button></div>
       ${offen === x.id ? `<div>${x.tage_liste.map(t => `<div class="lpTag ${t.tag === x.heute ? "heute" : ""}" id="lp${x.id}${t.tag}"><input type="checkbox" data-plan="${x.id}" data-tag="${t.tag}" ${t.fertig ? "checked" : ""}><span class="t">Tag ${t.tag}</span><button data-sprung="${i}" data-tag="${t.tag}">${esc(t.lesen)}</button></div>`).join("")}</div>` : ""}`
     : `<span class="kl">${x.tage} Tage</span><div class="skKn"><button class="ghost" data-start="${i}">▶ Beginnen</button><button class="ghost" data-druck="${i}">🖨 Zum Austeilen</button></div>`}</div>`).join("");
-  bbSchuleTabs(g, "plan");
   const sprung = (x, tag) => { const t = x.tage_liste[tag - 1]; BB.leseplan = {plan: x.id, tag, kapitel: t.kapitel, i: 0}; BB.wahlCode = ""; bbWahlZu(); bbLese(t.kapitel[0][0], t.kapitel[0][1], 1);
     toast(`${x.name}, Tag ${tag}: ${t.lesen}`); };
   g.querySelectorAll("[data-start]").forEach(k => k.onclick = async () => { await hx("schule_plan_start", {plan: p[+k.dataset.start].id}); bbLeseplaene(g, p[+k.dataset.start].id); });
@@ -826,30 +843,29 @@ async function bbLeseplaene(g, offen) {
   g.querySelectorAll("[data-sprung]").forEach(k => k.onclick = () => sprung(p[+k.dataset.sprung], +k.dataset.tag));
   g.querySelectorAll("input[data-plan]").forEach(k => k.onchange = () => hx("schule_plan_haken", {plan: k.dataset.plan, tag: +k.dataset.tag, fertig: k.checked}));
 }
-function bbLexTabs(g, an) {
-  const t = document.createElement("div"); t.className = "lxTabs";
-  t.innerHTML = [["suche", "🔎 Suche"], ["zeit", "🕰 Zeitleiste"], ["karte", "🗺 Karte"]].map(([k, n]) => `<button class="ghost ${k === an ? "an" : ""}" data-l="${k}">${n}</button>`).join("");
-  t.querySelectorAll("button").forEach(k => k.onclick = () => (k.dataset.l === "suche" ? bbLexSuche : k.dataset.l === "zeit" ? bbZeitleiste : bbKarte)(g));
-  g.prepend(t);
-}
+// Im Seitenfeld den Titel und den Menüpunkt mitführen; im Vers-Feld (#bbExtra) bleibt alles, wie es ist
+const bbImFeld = (g, k) => { if (g.id === "bbGitter") bbAnsicht(k); };
+const bbVeraltet = (g, k) => g.id === "bbGitter" && BB.ansicht !== k;
 async function bbZeitleiste(g) {
-  g.innerHTML = '<div class="muted small">Lade Zeitleiste …</div>'; bbLexTabs(g, "zeit");
+  g.innerHTML = '<div class="muted small">Lade Zeitleiste …</div>'; bbImFeld(g, "zeit");
   if (!BB.zeit) { const r = await hx("bibel_zeitleiste", {uebersetzung: BB.ue}); BB.zeit = (r && r.ereignisse) || []; }
+  if (bbVeraltet(g, "zeit")) return;
   const z = BB.zeit; let epo = "", html = "";
   const epochen = [...new Set(z.map(e => e.epoche))];
   html += `<div class="kmChips">${epochen.map((e, i) => `<button class="ghost" data-e="${i}">${esc(e)}</button>`).join("")}</div>`;
   z.forEach((e, i) => {
-    if (e.epoche !== epo) { epo = e.epoche; html += `<div class="zlEpo" id="zlE${epochen.indexOf(epo)}">${esc(epo)}</div>`; }
-    html += `<button class="zlRow" data-z="${i}"><span class="j">${esc(e.jahr)}</span><span class="t">${esc(e.titel)}<small>${e.stelle ? esc(e.stelle.stelle) : ""}${e.personen.length ? " · " + e.personen.map(p => esc(p.name)).join(", ") : ""}</small></span></button>`;
+    if (e.epoche !== epo) { epo = e.epoche; html += `<div class="zlEpo" id="zlE${epochen.indexOf(epo)}">${esc(epo)}<small style="display:block;font-weight:400;opacity:.75">${esc(e.zeitraum)}</small></div>`; }
+    html += `<button class="zlRow" data-z="${i}"><span class="j">${esc(e.jahr)}</span><span class="t">${e.beleg ? "🏺 " : ""}${esc(e.titel)}<small>${e.beleg ? "Quelle: " + esc(e.quelle) + " · " : ""}${e.stelle ? esc(e.stelle.stelle) : ""}${e.personen.length ? " · " + e.personen.map(p => esc(p.name)).join(", ") : ""}</small></span></button>`;
   });
-  html += '<div class="small muted" style="opacity:.7;padding-top:8px">Jahreszahlen sind ungefähr und folgen der überlieferten Zeitrechnung (nach Ussher). Daten: Theographic Bible Metadata, CC BY-SA 4.0.</div>';
+  html += '<div class="small muted" style="opacity:.7;padding-top:8px">🏺 = außerhalb der Bibel belegt oder aus belegten Daten berechnet, mit Quelle. Die anderen Ereignisse stehen in biblischer Reihenfolge und ohne Jahr, weil sich ihr Jahr nicht belegen lässt. Ereignisse: Theographic Bible Metadata, CC BY-SA 4.0.</div>';
   g.querySelector(".muted").outerHTML = `<div id="zlListe" style="display:flex;flex-direction:column">${html}</div>`;
   g.querySelectorAll("[data-e]").forEach(k => k.onclick = () => document.getElementById("zlE" + k.dataset.e).scrollIntoView({behavior: "smooth", block: "start"}));
   g.querySelectorAll("[data-z]").forEach(k => k.onclick = () => { const e = z[+k.dataset.z]; if (!e.stelle) return; BB.wahlCode = ""; bbWahlZu(); bbLese(e.stelle.code, e.stelle.kap, e.stelle.vers); });
 }
 async function bbKarte(g, fokus) {
-  g.innerHTML = '<div class="muted small">Lade Karte …</div>'; bbLexTabs(g, "karte");
+  g.innerHTML = '<div class="muted small">Lade Karte …</div>'; bbImFeld(g, "karte");
   if (!BB.karte) BB.karte = await hx("bibel_karte", {});
+  if (bbVeraltet(g, "karte") || !g.querySelector(".muted")) return;
   const K = BB.karte; if (!K || !K.land) { g.querySelector(".muted").textContent = "Karte nicht verfügbar."; return; }
   const [x0, y0, x1, y1] = K.box, cx = Math.cos(32 * Math.PI / 180);
   const X = lon => (lon - x0) * cx * 100, Y = lat => (y1 - lat) * 100;
@@ -937,22 +953,22 @@ async function bbKarte(g, fokus) {
   requestAnimationFrame(zeichne);
 }
 function bbLexSuche(g) {
-  g.innerHTML = `<b>Personen, Orte und Begriffe</b><div style="display:flex;gap:6px"><input id="lxEin" style="flex:1" placeholder="z. B. Abraham, Bethlehem, Versöhnung" autocomplete="off" value="${esc(BB.lexQ || "")}"></div><div id="lxListe" class="bbReg"></div>`;
+  bbImFeld(g, "lexikon");
+  g.innerHTML = `<div style="display:flex;gap:6px"><input id="lxEin" style="flex:1" placeholder="z. B. Abraham, Bethlehem" autocomplete="off" value="${esc(BB.lexQ || "")}"></div><div id="lxListe" class="bbReg"></div>`;
   const suchen = async () => {
     const q = $("#lxEin").value.trim(); BB.lexQ = q;
     if (q.length < 2) { $("#lxListe").innerHTML = '<div class="muted small">Mindestens 2 Buchstaben eingeben.</div>'; return; }
     const r = await hx("bibel_lexsuche", {text: q});
     const t = (r && r.treffer) || [];
-    $("#lxListe").innerHTML = t.length ? t.map((e, i) => `<button data-i="${i}"><span>${e.art === "p" ? "👤" : e.art === "o" ? "📍" : "📘"}</span><span><span class="rk"><b>${esc(e.name)}</b><span>${e.art === "p" ? "Person" : e.art === "o" ? "Ort" : "Begriff"}${e.anzahl ? " · " + e.anzahl + " Verse" : ""}${e.englisch !== e.name ? " · engl. " + esc(e.englisch) : ""}</span></span></span></button>`).join("")
+    $("#lxListe").innerHTML = t.length ? t.map((e, i) => `<button data-i="${i}"><span>${e.art === "p" ? "👤" : "📍"}</span><span><span class="rk"><b>${esc(e.name)}</b><span>${e.art === "p" ? "Person" : "Ort"}${e.anzahl ? " · " + e.anzahl + " Verse" : ""}${e.bedeutung ? " · " + esc(e.bedeutung) : ""}</span></span></span></button>`).join("")
       : '<div class="muted small">Nichts gefunden.</div>';
     $("#lxListe").querySelectorAll("[data-i]").forEach(k => k.onclick = () => { const e = t[+k.dataset.i]; bbEintrag(e.art, e.id, g, () => bbLexSuche(g)); });
   };
   let warte; $("#lxEin").oninput = () => { clearTimeout(warte); warte = setTimeout(suchen, 300); };
-  if (BB.lexQ) suchen(); else $("#lxListe").innerHTML = '<div class="muted small">Über 3.000 Personen, 1.300 Orte und 4.000 Begriffe aus dem Easton-Bibellexikon.</div>';
-  bbLexTabs(g, "suche");
+  if (BB.lexQ) suchen(); else $("#lxListe").innerHTML = '<div class="muted small">Über 3.000 Personen und 1.300 Orte mit Namensbedeutung, Familie, Karte und Bibelstellen.</div>';
   setTimeout(() => $("#lxEin").focus(), 50);
 }
-document.querySelectorAll("#bbAktionen button").forEach(k => k.onclick = () => k.dataset.a === "qv" ? bbQuerverweise() : k.dataset.a === "grund" ? bbGrundtext() : k.dataset.a === "komm" ? bbKommentar() : bbNotiz());
+document.querySelectorAll("#bbAktionen button").forEach(k => k.onclick = () => k.dataset.a === "qv" ? bbQuerverweise() : k.dataset.a === "grund" ? bbGrundtext() : k.dataset.a === "hg" ? bbHintergrund() : bbNotiz());
 async function bbMarkSetzen(farbe) {
   const s = BB.sel; if (!s) return;
   const r = await hx("bibel_markieren", {code: BB.code, kapitel: BB.kap, vers: s.vers, farbe, w: s.modus === "wort" ? s.w : null, uebersetzung: BB.ue});
@@ -972,17 +988,106 @@ function bbVoriges() {
   if (BB.kap > 1) bbLese(BB.code, BB.kap - 1, 1);
   else if (BB.inhalt[i - 1]) bbLese(BB.inhalt[i - 1].code, BB.inhalt[i - 1].verse.length, 1);
 }
-function bbWahlZu() { $("#bbWahl").classList.remove("offen"); }
-function bbWahl(reiter) {
+// Lesemodus (26.12.2026, Wunsch Jim): Vollbild, nur der Text und unten Vorheriges / Nächstes
+const bbLiest = () => $("#bibelSeite").classList.contains("lesen");
+function bbVollbild(an) {
+  if (bbLiest() === an) return;
+  if (an) { bbMarkZu(); bbWahlZu(); bbZeichne(); }
+  $("#bibelSeite").classList.toggle("lesen", an);
+  if (an) sessionStorage.setItem("bbLesen", "1"); else sessionStorage.removeItem("bbLesen");
+  const fenster = window.pywebview && window.pywebview.api && window.pywebview.api.vollbild;   // Programmfenster am Laptop
+  if (fenster) { fenster(an); return; }
+  if (an && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen({navigationUI: "hide"}).catch(() => {});
+  if (!an && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+}
+function bbEnden() {                               // am Anfang und am Ende der Bibel geht es nicht weiter
+  const i = BB.inhalt.findIndex(b => b.code === BB.code);
+  $("#bbUZ").disabled = i === 0 && BB.kap === 1;
+  $("#bbUV").disabled = i === BB.inhalt.length - 1 && BB.kap === BB.inhalt[i].verse.length;
+}
+$("#bbLesenAn").onclick = () => BB.inhalt && bbVollbild(true);
+$("#bbLesenAus").onclick = () => bbVollbild(false);
+$("#bbUZ").onclick = bbVoriges; $("#bbUV").onclick = bbNaechstes;
+document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement) bbVollbild(false); });   // Zurück-Taste / Esc
+document.addEventListener("keydown", e => {
+  const feld = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName), liest = bbLiest();
+  if (!liest && e.ctrlKey && e.key.toLowerCase() === "f") { e.preventDefault(); $("#bbEingabe").focus(); $("#bbEingabe").select(); return; }
+  if (e.key === "Escape") {
+    if (liest) bbVollbild(false);
+    else if ($("#bbMenu").classList.contains("offen")) bbMenuZu();
+    else if (feld) e.target.blur();                  // eine angefangene Notiz bleibt stehen
+    else if (BB.sel) { bbMarkZu(); bbZeichne(); }
+    else bbWahlAus();
+    return;
+  }
+  if (feld || e.ctrlKey || e.altKey || !BB.inhalt) return;
+  if (e.key === "ArrowRight") bbNaechstes(); else if (e.key === "ArrowLeft") bbVoriges();
+});
+// Das Menü: jeder Punkt öffnet das Seitenfeld neben dem Text (auf schmalen Fenstern darüber)
+const BB_TITEL = {stelle: "Bibelstelle wählen", fassung: "Übersetzung wählen", wort: "Wort suchen", thema: "Thema suchen", lexikon: "Personen und Orte", zeit: "Zeitleiste", karte: "Karte",
+  markiert: "Markiert und Notizen", lek: "Lektionen", plan: "Lesepläne", module: "Zusatzbibeln"};
+const bbBreit = () => matchMedia("(min-width:900px)").matches;
+function bbAnsicht(k) {
+  BB.ansicht = k;
+  $("#bbWahl").classList.add("offen");
+  $("#bbWahlTitel").textContent = BB_TITEL[k];
+  $("#bbReiter").style.display = k === "stelle" ? "" : "none";
+  $("#bbEingabe").placeholder = k === "thema" ? "Thema, z. B. Trost" : k === "wort" ? "Wort, z. B. Gnade" : "Stelle (Hos 1,8) oder Wort (Gnade)";
+  document.querySelectorAll("#bbMenu [data-r]").forEach(x => x.classList.toggle("an", x.dataset.r === k));
+}
+function bbWahlAus() {
+  bbThemaAus(); clearTimeout(skUhr); BB.wahlCode = ""; BB.ansicht = "";
+  $("#bbWahl").classList.remove("offen");
+  document.querySelectorAll("#bbMenu [data-r]").forEach(x => x.classList.remove("an"));
+  $("#bbEingabe").placeholder = "Stelle (Hos 1,8) oder Wort (Gnade)";
+}
+// nach einem Sprung: am Laptop bleibt die Liste neben dem Text stehen, sonst macht sie dem Text Platz
+function bbWahlZu() { if (!bbBreit() || !BB.ansicht || BB.ansicht === "stelle") bbWahlAus(); }
+function bbMenuZu() { $("#bbMenu").classList.remove("offen"); }
+function bbVersZu() { if (BB.sel) { bbMarkZu(); bbZeichne(); } }
+function bbBeispiele(g, text, woerter, los) {
+  g.innerHTML = `<div class="muted small">${text}</div><div class="kmChips" style="margin-top:10px">${woerter.map(w => `<button class="ghost">${w}</button>`).join("")}</div>`;
+  g.querySelectorAll("button").forEach(k => k.onclick = () => { $("#bbEingabe").value = k.textContent; los(k.textContent); });
+}
+function bbFassungen(g) {
+  g.innerHTML = '<div class="bbReg">' + [...$("#bbFassung").options].map((o, i) => `<button data-i="${i}" class="${o.value === BB.ue ? "an" : ""}">${esc(o.textContent)}</button>`).join("") + "</div>";
+  g.querySelectorAll("[data-i]").forEach(k => k.onclick = async () => { const s = $("#bbFassung"); s.selectedIndex = +k.dataset.i; await s.onchange({target: s}); if (BB.ansicht === "fassung") bbFassungen(g); });
+}
+function bbMenuWahl(k) {
+  if (!BB.inhalt) return;
+  bbMenuZu();
+  if (k === "lesen") return bbVollbild(true);
+  bbVersZu(); bbThemaAus();
+  const g = $("#bbGitter"), feld = () => { $("#bbEingabe").value = ""; $("#bbEingabe").focus(); };
+  $("#bbWahl").scrollTop = 0;
+  if (k === "stelle") { BB.wahlCode = ""; return bbWahl("buch"); }
+  bbAnsicht(k); g.innerHTML = '<div class="muted small">Lade …</div>';
+  if (k === "wort") { feld(); return bbBeispiele(g, "Schreib oben ein Wort und drücke Enter. Oder probier eins von diesen:", ["Gnade", "Glaube", "Hoffnung", "Friede", "Heiliger Geist"], w => bbWortSuche(w)); }
+  if (k === "thema") { feld(); BB.themaModus = true; return bbBeispiele(g, "Schreib oben ein Thema. Oder probier eins von diesen:", ["Liebe", "Angst", "Trost", "Heilung", "Vergebung", "Gebet"], w => bbThemaSuche(w)); }
+  return ({fassung: bbFassungen, lexikon: bbLexSuche, zeit: bbZeitleiste, karte: bbKarte, markiert: bbRegister, lek: bbSchule, plan: bbLeseplaene, module: bbModule})[k](g);
+}
+document.querySelectorAll("#bbMenu [data-r]").forEach(x => x.onclick = () => bbMenuWahl(x.dataset.r));
+$("#bbMenuAn").onclick = () => {
+  if (!bbBreit()) return $("#bbMenu").classList.toggle("offen");
+  localStorage.setItem("bbOhneMenu", $("#bibelSeite").classList.toggle("ohneMenu") ? "1" : "0");
+};
+$("#bibelSeite").classList.toggle("ohneMenu", localStorage.getItem("bbOhneMenu") === "1");
+$("#bbMenuDunkel").onclick = bbMenuZu;
+$("#bbWahlAus").onclick = bbWahlAus;
+// Hell/Dunkel und Schriftgröße
+const bbIstDunkel = () => { const d = document.documentElement.dataset.design; return d ? d === "dunkel" : !matchMedia("(prefers-color-scheme: light)").matches; };
+$("#bbDunkel").classList.toggle("an", bbIstDunkel());
+$("#bbDunkel").onclick = () => { const d = bbIstDunkel() ? "hell" : "dunkel"; document.documentElement.dataset.design = d; localStorage.setItem("omegaDesign", d); $("#bbDunkel").classList.toggle("an", d === "dunkel"); };
+let bbSchrift = Math.min(34, Math.max(14, +localStorage.getItem("bbSchrift") || 19));
+function bbSchriftSetzen(n) { bbSchrift = Math.min(34, Math.max(14, n)); localStorage.setItem("bbSchrift", bbSchrift); document.documentElement.style.setProperty("--schrift", bbSchrift + "px"); }
+bbSchriftSetzen(bbSchrift);
+$("#bbKlein").onclick = () => bbSchriftSetzen(bbSchrift - 2); $("#bbGross").onclick = () => bbSchriftSetzen(bbSchrift + 2);
+function bbWahl(reiter) {                          // Buch -> Kapitel -> Vers
   BB.reiter = reiter;
   if (!BB.wahlCode) { BB.wahlCode = BB.code; BB.wahlKap = BB.kap; }
-  $("#bbWahl").classList.add("offen");
+  bbAnsicht("stelle");
   document.querySelectorAll("#bbReiter button").forEach(x => x.classList.toggle("an", x.dataset.r === reiter));
   const g = $("#bbGitter"), b = bbBuch(BB.wahlCode);
-  if (reiter === "markiert") return bbRegister(g);
-  if (reiter === "lexikon") return bbLexSuche(g);
-  if (reiter === "schule") return bbSchule(g);
-  if (reiter === "module") return bbModule(g);
   if (reiter === "buch") {
     const NT = "MAT MAR LUK JOH ACT ROM 1CO 2CO GAL EPH PHI COL 1TH 2TH 1TI 2TI TIT PHM HEB JAM 1PE 2PE 1JO 2JO 3JO JUD REV".split(" ");
     const at = BB.inhalt.filter(x => !NT.includes(x.code)), nt = BB.inhalt.filter(x => NT.includes(x.code));   // auch Teil-Bibeln ohne Matthäus
@@ -1007,6 +1112,7 @@ function bbWahl(reiter) {
 async function bbRegister(g) {
   g.innerHTML = '<div class="muted small">Lade …</div>';
   const r = await hx("bibel_register", {uebersetzung: BB.ue});
+  if (BB.ansicht !== "markiert") return;
   if (!r || r.error) { g.textContent = (r && r.error) || "Keine Verbindung."; return; }
   const liste = r.markierungen || [];
   if (!liste.length) { g.innerHTML = '<div class="muted small">Noch nichts markiert und keine Notizen. Tippe im Text auf ein Wort, um einen Vers zu markieren oder eine Notiz zu schreiben.</div>'; return; }
@@ -1038,10 +1144,11 @@ async function bbWortSuche(text, bereich) {
   bbThemaAus();
   text = (text ?? $("#bbEingabe").value).trim(); if (!text) return;
   BB.vtText = text; BB.vtBereich = bereich || "";
-  if (!$("#bbWahl").classList.contains("offen")) bbWahl("buch");
-  document.querySelectorAll("#bbReiter button").forEach(x => x.classList.remove("an"));
+  bbVersZu(); bbAnsicht("wort");
   const g = $("#bbGitter"); g.innerHTML = '<div class="muted small">Suche …</div>';
+  const nr = BB.vtNr = (BB.vtNr || 0) + 1;
   const r = await hx("bibel_volltext", {text, bereich: BB.vtBereich, uebersetzung: BB.ue});
+  if (nr !== BB.vtNr || BB.ansicht !== "wort") return;
   if (!r || r.error) { g.textContent = (r && r.error) || "Keine Verbindung."; return; }
   const woerter = r.woerter || [];
   const norm = w => w.toLowerCase().replace(/ß/g, "ss").replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue");
@@ -1061,8 +1168,7 @@ function bbThemaAus() { BB.themaModus = false; BB.thNr = (BB.thNr || 0) + 1; cle
 async function bbThemaSuche(text) {
   clearTimeout(bbThemaWarte);
   text = (text ?? $("#bbEingabe").value).trim();
-  if (!$("#bbWahl").classList.contains("offen")) bbWahl("buch");
-  document.querySelectorAll("#bbReiter button").forEach(x => x.classList.remove("an"));
+  bbVersZu(); bbAnsicht("thema");
   BB.themaModus = true;
   const nr = BB.thNr = (BB.thNr || 0) + 1;
   const g = $("#bbGitter");
@@ -1070,7 +1176,7 @@ async function bbThemaSuche(text) {
   const r = await hx("bibel_themen", {text});
   if (nr !== BB.thNr || !BB.themaModus) return;            // inzwischen neue Eingabe oder Ansicht verlassen
   if (!r || r.error) { g.textContent = (r && r.error) || "Keine Verbindung."; return; }
-  if (!r.themen.length) { g.innerHTML = `<div class="muted small">Zu „${esc(text)}“ kenne ich kein Thema. Versuch ein anderes Wort oder die Wortsuche 🔎.</div>`; return; }
+  if (!r.themen.length) { g.innerHTML = `<div class="muted small">Zu „${esc(text)}“ kenne ich kein Thema. Versuch ein anderes Wort oder im Menü „Wort suchen“.</div>`; return; }
   g.innerHTML = `<b style="text-transform:none;letter-spacing:0;color:inherit;font-size:15px">Themen zu „${esc(text)}“</b>
     <div class="kmChips">${r.themen.map((t, i) => `<button class="ghost" data-th="${i}" data-id="${esc(t.id)}">${esc(t.name)} (${t.n})</button>`).join("")}</div><div id="thErg"></div>`;
   g.querySelectorAll("[data-th]").forEach(k => k.onclick = () => bbThema(r.themen[+k.dataset.th].id));
@@ -1096,15 +1202,15 @@ async function bbGehe() {
   const text = $("#bbEingabe").value.trim(); if (!text) return;
   const r = await hx("bibel_springen", {text});
   if (!r || r.error || !bbBuch(r.code)) { return bbWortSuche(text); }
-  $("#bbEingabe").value = ""; BB.wahlCode = ""; BB.zurueck = null; bbLese(r.code, r.kapitel, r.vers);
+  $("#bbEingabe").value = ""; $("#bbEingabe").blur(); BB.wahlCode = ""; BB.zurueck = null; bbLese(r.code, r.kapitel, r.vers);
 }
-$("#bbOrt").onclick = () => { if (!BB.inhalt) return; bbThemaAus(); if ($("#bbWahl").classList.contains("offen")) { bbWahlZu(); BB.wahlCode = ""; } else { BB.wahlCode = ""; bbWahl("buch"); } };
+$("#bbOrt").onclick = () => BB.ansicht === "stelle" && !BB.sel ? bbWahlAus() : bbMenuWahl("stelle");
 document.querySelectorAll("#bbReiter button").forEach(x => x.onclick = () => { bbThemaAus(); bbWahl(x.dataset.r); });
-$("#bbGehe").onclick = bbGehe;
-$("#bbWortSuche").onclick = () => bbWortSuche();
-$("#bbThema").onclick = () => bbThemaSuche();
+// eine Bibelstelle (mit Zahl) geht immer, sonst sucht das Feld das, was gerade offen ist
+const bbLos = () => { const w = $("#bbEingabe").value; if (BB.inhalt) (BB.themaModus && !/\d/.test(w) ? bbThemaSuche : BB.ansicht === "wort" && !/\d/.test(w) ? bbWortSuche : bbGehe)(); };
+$("#bbGehe").onclick = bbLos;
 $("#bbEingabe").addEventListener("input", () => { if (!BB.themaModus || !$("#bbWahl").classList.contains("offen")) return; clearTimeout(bbThemaWarte); bbThemaWarte = setTimeout(() => { if (BB.themaModus) bbThemaSuche(); }, 300); });
-$("#bbEingabe").onkeydown = e => { if (e.key === "Enter") { if (BB.themaModus) bbThemaSuche(); else bbGehe(); } };
+$("#bbEingabe").onkeydown = e => { if (e.key === "Enter") bbLos(); };
 $("#bbVor").onclick = () => BB.inhalt && bbNaechstes();
 $("#bbZurueck").onclick = () => BB.inhalt && bbVoriges();
 $("#bbFassung").onchange = async e => { BB.ue = e.target.value; localStorage.setItem("bbUe", BB.ue); BB.inhalt = null; await bbInhaltLaden(); bbLese(BB.code, BB.kap, BB.vers); };
