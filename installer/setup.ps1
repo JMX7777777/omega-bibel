@@ -39,12 +39,12 @@ try {
     $sh = New-Object -ComObject WScript.Shell
     $lnk = $sh.CreateShortcut((Join-Path ([Environment]::GetFolderPath("Programs")) "Omega-Bibel.lnk"))
     $lnk.TargetPath = Join-Path $Ziel ".venv\Scripts\pythonw.exe"; $lnk.Arguments = '"' + (Join-Path $Ziel "omega.py") + '"'
-    $lnk.WorkingDirectory = $Ziel; $lnk.Description = "Omega-Bibel – freie Bibel offline"; $lnk.Save()
+    $lnk.WorkingDirectory = $Ziel; $lnk.Description = "Omega-Bibel – freie Bibel offline"; $lnk.IconLocation = (Join-Path $Ziel "app\omega.ico") + ",0"; $lnk.Save()
     $key = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\OmegaBibel"
     New-Item $key -Force | Out-Null
     $un = 'powershell.exe -NoProfile -ExecutionPolicy Bypass -File "' + (Join-Path $Ziel "deinstallieren.ps1") + '"'
     @{ DisplayName = "Omega-Bibel"; DisplayVersion = $Version; Publisher = "Omega-Bibel"; InstallLocation = $Ziel
-       UninstallString = $un; NoModify = 1; NoRepair = 1 }.GetEnumerator() | ForEach-Object { Set-ItemProperty $key $_.Key $_.Value }
+       UninstallString = $un; DisplayIcon = (Join-Path $Ziel "app\omega.ico"); NoModify = 1; NoRepair = 1 }.GetEnumerator() | ForEach-Object { Set-ItemProperty $key $_.Key $_.Value }
     Write-Host "Fertig! „Omega-Bibel“ steht jetzt im Startmenü."
 } catch {
     Write-Host "Die Installation hat nicht geklappt: $($_.Exception.Message)" -ForegroundColor Red

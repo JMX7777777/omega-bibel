@@ -114,7 +114,8 @@ AKTIONEN = {
     "module_entfernen": lambda d: module.entfernen(_s(d, "id")),
 }
 
-DATEIEN = {"/": ("omega.html", "text/html; charset=utf-8"), "/ueber": ("ueber.html", "text/html; charset=utf-8")}
+DATEIEN = {"/": ("omega.html", "text/html; charset=utf-8"), "/ueber": ("ueber.html", "text/html; charset=utf-8"),
+           "/logo.svg": ("logo.svg", "image/svg+xml")}
 
 
 def _handler(eintritte, sitzungen):

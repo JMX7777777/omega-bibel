@@ -78,7 +78,7 @@ def test_server_aktionen():
 
 def test_seite_hat_thema_knopf():
     html = (Path(__file__).resolve().parent.parent / "app" / "omega.html").read_text(encoding="utf-8")
-    assert 'id="bbThema"' in html and '"bibel_themen"' in html and '"bibel_thema"' in html
+    assert 'data-r="thema"' in html and '"bibel_themen"' in html and '"bibel_thema"' in html
     ueber = (Path(__file__).resolve().parent.parent / "app" / "ueber.html").read_text(encoding="utf-8")
     assert "Topical Bible" in ueber
 
@@ -125,7 +125,7 @@ def test_seite_thema_ohne_wettlauf_und_enter():
     html = (Path(__file__).resolve().parent.parent / "app" / "omega.html").read_text(encoding="utf-8")
     assert "function bbThemaAus()" in html and "clearTimeout(bbThemaWarte)" in html
     assert "nr !== BB.thNr" in html and '$("#thErg") || g' not in html
-    assert 'if (e.key === "Enter") { if (BB.themaModus)' in html
+    assert 'if (e.key === "Enter") bbLos();' in html and "bbLos = () =>" in html and "BB.themaModus && !" in html
     assert "data-id=" in html
 
 

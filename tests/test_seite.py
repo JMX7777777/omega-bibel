@@ -100,3 +100,26 @@ def test_belege_ohne_wikipedia():
     import json
     for p in SEITE.parent.rglob("geschichte.json"):
         assert "wikipedia" not in p.read_text(encoding="utf-8").lower() and len(json.loads(p.read_text(encoding="utf-8"))["fakten"]) == 64
+
+
+def test_ein_menue_fuer_alles():
+    """27.12.2026, Wunsch Jim: jede Funktion steht im Menü, keine versteckten Unter-Reiter."""
+    s = SEITE.read_text(encoding="utf-8")
+    menue = s.split('<nav id="bbMenu">')[1].split("</nav>")[0]
+    for k in ("stelle", "lesen", "fassung", "wort", "thema", "lexikon", "zeit", "karte", "markiert", "lek", "plan", "module"):
+        assert f'data-r="{k}"' in menue, k
+        assert k == "lesen" or f'{k}: "' in s.split("const BB_TITEL")[1].split("};")[0], k
+    for k in ("bbPar", "bbRot", "bbDunkel", "bbKlein", "bbGross", "bbUeber"):
+        assert f'id="{k}"' in menue and s.count(f'id="{k}"') == 1, k
+
+
+def test_logo_und_nur_ein_fenster(monkeypatch):
+    import omega as m
+    import server
+    assert (SEITE.parent / server.DATEIEN["/logo.svg"][0]).is_file()
+    ico = m.LOGO.read_bytes()
+    assert ico[:4] == b"\x00\x00\x01\x00" and ico[4] >= 6          # mehrere Größen
+    b, h = m.fenstergroesse()
+    assert 420 <= b <= 1280 and 500 <= h <= 860
+    monkeypatch.setattr(m, "schon_offen", lambda: True)
+    assert m.main() is None                                        # zweiter Start öffnet kein Fenster
